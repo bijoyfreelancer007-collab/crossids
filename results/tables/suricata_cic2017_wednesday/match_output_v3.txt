@@ -1,0 +1,162 @@
+﻿test_matching passed
+Flows: 496,641   alerts: 2,309,917   tolerance: 1.0s
+
+Alert matching by signature tier:
+   tier  alerts  matched_to_a_flow  unmatched
+anomaly   17738              17714         24
+   info    1456               1456          0
+  noise 2290717            2283035       7682
+ threat       6                  6          0
+
+Alerts by matching rule:
+how      contained  flow_timeout  unmatched
+tier                                       
+anomaly      16607          1107         24
+info          1456             0          0
+noise      2283035             0       7682
+threat           2             4          0
+
+Flows with at least one alert, by label (T1 threat; T2 threat or anomaly; T3 any):
+                       Label  flows  T1   T2     T3  T1_rate  T2_rate  T3_rate
+                      BENIGN 319120   0 5934  44815  0.00000  0.01859  0.14043
+                    DoS Hulk 158468   0 2177 158441  0.00000  0.01374  0.99983
+               DoS GoldenEye   7567   0   96   7558  0.00000  0.01269  0.99881
+               DoS Slowloris   3859   0  278    278  0.00000  0.07204  0.07204
+DoS Slowhttptest - Attempted   3368   0    1    421  0.00000  0.00030  0.12500
+   DoS Slowloris - Attempted   1847   0    1      4  0.00000  0.00054  0.00217
+            DoS Slowhttptest   1740   5  907   1151  0.00287  0.52126  0.66149
+        DoS Hulk - Attempted    581   0   24     25  0.00000  0.04131  0.04303
+   DoS GoldenEye - Attempted     80   0    0      0  0.00000  0.00000  0.00000
+                  Heartbleed     11   1    1     11  0.09091  0.09091  1.00000
+
+Connections with at least one alert, by label:
+                       Label  connections  flows  T1   T2    T3  T1_rate  T2_rate  T3_rate
+                      BENIGN       212659 319120   0 5823 43795  0.00000  0.02738  0.20594
+                    DoS Hulk        14108 158468   0 1983 14108  0.00000  0.14056  1.00000
+               DoS GoldenEye         7494   7567   0   96  7485  0.00000  0.01281  0.99880
+               DoS Slowloris         2093   3859   0  278   278  0.00000  0.13282  0.13282
+DoS Slowhttptest - Attempted         3368   3368   0    1   421  0.00000  0.00030  0.12500
+   DoS Slowloris - Attempted         1846   1847   0    1     4  0.00000  0.00054  0.00217
+            DoS Slowhttptest         1406   1740   5  907   911  0.00356  0.64509  0.64794
+        DoS Hulk - Attempted          431    581   0   24    25  0.00000  0.05568  0.05800
+   DoS GoldenEye - Attempted           80     80   0    0     0  0.00000  0.00000  0.00000
+                  Heartbleed            1     11   1    1     1  1.00000  1.00000  1.00000
+
+Attack episodes (gap > 300s starts a new one); delay = seconds from episode start to first alert:
+                       Label  episode               start  minutes  flows  connections  T1_flows  T2_flows  T3_flows  T1_delay_s  T2_delay_s
+               DoS GoldenEye        1 2017-07-05 14:10:03     10.1   7567         7494         0        96      7558         NaN       111.9
+   DoS GoldenEye - Attempted        1 2017-07-05 14:10:03      1.5     80           80         0         0         0         NaN         NaN
+                    DoS Hulk        1 2017-07-05 13:43:23     18.3 158468        14108         0      2177    158441         NaN         0.1
+        DoS Hulk - Attempted        1 2017-07-05 13:44:26     17.8    431          431         0        24        25         NaN        21.3
+        DoS Hulk - Attempted        2 2017-07-05 14:06:14      1.1    150          150         0         0         0         NaN         NaN
+            DoS Slowhttptest        1 2017-07-05 13:15:37     20.4   1740         1406         5       907      1151       256.4       256.4
+DoS Slowhttptest - Attempted        1 2017-07-05 13:15:38     11.5   2288         2288         0         1       225         NaN       620.3
+DoS Slowhttptest - Attempted        2 2017-07-05 13:32:49      5.0   1080         1080         0         0       196         NaN         NaN
+               DoS Slowloris        1 2017-07-05 12:48:54     22.1   3859         2093         0       278       278         NaN       300.1
+   DoS Slowloris - Attempted        1 2017-07-05 12:48:46     22.5   1847         1846         0         1         4         NaN      1308.3
+                  Heartbleed        1 2017-07-05 18:12:15     20.5     11            1         1         1        11         5.0         5.0
+
+Sources of the packets behind noise-tier alerts (top 8):
+       src_ip  alerts  flows  alerts_on_attack_flows  share_of_noise_alerts
+  13.107.4.50 1169101     15                       0                 0.5121
+192.168.10.50  381557 166990                  381206                 0.1671
+165.254.0.106  117736      3                       0                 0.0516
+151.101.44.65  103672     34                       0                 0.0454
+   23.15.4.16   81001     44                       0                 0.0355
+   23.15.4.19   33147     19                       0                 0.0145
+192.168.10.51   16992    880                   14862                 0.0074
+    23.15.4.9   13980     35                       0                 0.0061
+
+Unmatched non-noise alerts: 24; threat-tier ones:
+Empty DataFrame
+Columns: [time, tier, src_ip, src_port, dst_ip, dst_port, proto, sid, signature, same_endpoints_exist]
+Index: []
+
+Signatures on attack flows (top 25 by flows, noise tier left out):
+                       Label    tier  flows  alerts     sid                                                                                   signature
+                    DoS Hulk anomaly   2021    2021 2210044                                               SURICATA STREAM Packet with invalid timestamp
+                    DoS Hulk anomaly   1273    1273 2210046                                                    SURICATA STREAM SHUTDOWN RST invalid ack
+                    DoS Hulk anomaly   1273    1273 2210045                                                     SURICATA STREAM Packet with invalid ack
+            DoS Slowhttptest anomaly    904     904 2221036                                          SURICATA HTTP Response excessive header repetition
+               DoS Slowloris anomaly    278     278 2221035                                           SURICATA HTTP Request excessive header repetition
+                    DoS Hulk anomaly    128     128 2210010                                          SURICATA STREAM 3way handshake wrong seq wrong ack
+               DoS GoldenEye anomaly     96      96 2210044                                               SURICATA STREAM Packet with invalid timestamp
+               DoS GoldenEye anomaly     75      75 2210045                                                     SURICATA STREAM Packet with invalid ack
+               DoS GoldenEye anomaly     72      72 2210035                                                     SURICATA STREAM FIN2 FIN with wrong seq
+               DoS GoldenEye anomaly     72      72 2210036                                                            SURICATA STREAM FIN2 invalid ack
+        DoS Hulk - Attempted anomaly     24      24 2210044                                               SURICATA STREAM Packet with invalid timestamp
+            DoS Slowhttptest  threat      5       5 2014103               ET WEB_SERVER Unusually Fast HTTP Requests With Referer Url Matching DoS Tool
+               DoS GoldenEye anomaly      3       3 2210046                                                    SURICATA STREAM SHUTDOWN RST invalid ack
+DoS Slowhttptest - Attempted anomaly      1       1 2221036                                          SURICATA HTTP Response excessive header repetition
+   DoS Slowloris - Attempted anomaly      1       1 2221036                                          SURICATA HTTP Response excessive header repetition
+                  Heartbleed anomaly      1       2 2230014 SURICATA TLS invalid encrypted heartbeat encountered, possible exploit attempt (heartbleed)
+                  Heartbleed  threat      1       1 2018377   ET EXPLOIT Possible OpenSSL HeartBleed Large HeartBeat Response (Client Init Vuln Server)
+
+Most common non-noise signatures on BENIGN flows (top 10):
+   tier  flows  alerts     sid                                            signature
+anomaly   2897    7865 2221036   SURICATA HTTP Response excessive header repetition
+anomaly   1246    1329 2210016          SURICATA STREAM CLOSEWAIT FIN out of window
+anomaly    779     779 2210038                    SURICATA STREAM FIN out of window
+anomaly    342     531 2226001       SURICATA Kerberos 5 weak encryption parameters
+   info    294     294 2029340                        ET INFO TLS Handshake Failure
+anomaly    267     267 2221010    SURICATA HTTP unable to match response to request
+anomaly    200     200 2260002 SURICATA Applayer Detect protocol only one direction
+anomaly    154     154 2210054            SURICATA STREAM excessive retransmissions
+   info    127     198 2027758                             ET DNS Query for .cc TLD
+   info    123     207 2027863               ET INFO Observed DNS Query to .biz TLD
+
+MATCH_DONE
+tolerance 0 s done
+tolerance 5 s done
+tolerance 60 s done
+
+=== Comparison across tolerances ===
+Unmatched alerts by tier:
+tolerance_s  unmatched_anomaly  unmatched_info  unmatched_noise  unmatched_threat
+          0                 24               0             7682                 0
+          1                 24               0             7682                 0
+          5                 24               0             7682                 0
+         60                 24               0             7682                 0
+
+Flows detected at T1, by tolerance:
+                               flows  tol 0s  tol 1s  tol 5s  tol 60s
+Label                                                                
+BENIGN                        319120       0       0       0        0
+DoS Hulk                      158468       0       0       0        0
+DoS GoldenEye                   7567       0       0       0        0
+DoS Slowloris                   3859       0       0       0        0
+DoS Slowhttptest - Attempted    3368       0       0       0        0
+DoS Slowloris - Attempted       1847       0       0       0        0
+DoS Slowhttptest                1740       5       5       5        5
+DoS Hulk - Attempted             581       0       0       0        0
+DoS GoldenEye - Attempted         80       0       0       0        0
+Heartbleed                        11       1       1       1        1
+
+Flows detected at T2, by tolerance:
+                               flows  tol 0s  tol 1s  tol 5s  tol 60s
+Label                                                                
+BENIGN                        319120    5934    5934    5934     5934
+DoS Hulk                      158468    2177    2177    2177     2177
+DoS GoldenEye                   7567      96      96      96       96
+DoS Slowloris                   3859     278     278     278      278
+DoS Slowhttptest - Attempted    3368       1       1       2       12
+DoS Slowloris - Attempted       1847       1       1       1        1
+DoS Slowhttptest                1740     907     907     906      896
+DoS Hulk - Attempted             581      24      24      24       24
+DoS GoldenEye - Attempted         80       0       0       0        0
+Heartbleed                        11       1       1       1        1
+
+Flows detected at T3, by tolerance:
+                               flows  tol 0s  tol 1s  tol 5s  tol 60s
+Label                                                                
+BENIGN                        319120   44815   44815   44815    44815
+DoS Hulk                      158468  158441  158441  158441   158441
+DoS GoldenEye                   7567    7558    7558    7558     7558
+DoS Slowloris                   3859     278     278     278      278
+DoS Slowhttptest - Attempted    3368     421     421     421      423
+DoS Slowloris - Attempted       1847       4       4       4        4
+DoS Slowhttptest                1740    1151    1151    1150     1140
+DoS Hulk - Attempted             581      25      25      25       25
+DoS GoldenEye - Attempted         80       0       0       0        0
+Heartbleed                        11      11      11      11       11
+SENSITIVITY_DONE

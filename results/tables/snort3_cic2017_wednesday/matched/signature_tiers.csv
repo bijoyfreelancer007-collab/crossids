@@ -1,0 +1,74 @@
+sid,tier,signature
+1120000001,anomaly,(arp_spoof) unicast ARP request
+1160000408,anomaly,(ipv4) IPv4 packet from 'current net' source address
+1160000414,anomaly,(ipv4) IPv4 packet to broadcast dest address
+1160000442,anomaly,(icmp4) ICMP destination unreachable communication with destination host is administratively prohibited
+1160000444,anomaly,(ipv4) IPv4 option set
+1190000001,anomaly,(http_inspect) URI has percent-encoding of an unreserved character
+1190000002,anomaly,(http_inspect) URI contains double-encoded hexadecimal characters
+1190000006,anomaly,(http_inspect) URI has two-byte or three-byte UTF-8 encoding
+1190000008,anomaly,(http_inspect) URI path contains consecutive slash characters
+1190000009,anomaly,(http_inspect) backslash character appears in the path portion of a URI
+1190000013,anomaly,(http_inspect) HTTP start line or header line terminated by LF without a CR
+1190000015,anomaly,(http_inspect) URI path contains a segment that is longer than the oversize_dir_length parameter
+1190000031,anomaly,(http_inspect) HTTP request method is not known to Snort
+1190000034,anomaly,(http_inspect) HTTP connection has more than maximum_pipelined_requests simultaneous pipelined requests that have not been answered
+1190000104,anomaly,(http_inspect) HTTP response has UTF character set that failed to normalize
+1190000201,anomaly,(http_inspect) not HTTP traffic or unrecoverable HTTP protocol error
+1190000202,anomaly,(http_inspect) chunk length has excessive leading zeros
+1190000203,anomaly,(http_inspect) white space before or between HTTP messages
+1190000206,anomaly,(http_inspect) illegal extra whitespace in start line
+1190000209,anomaly,(http_inspect) format error in HTTP header
+1190000212,anomaly,(http_inspect) unrecognized type of percent encoding in URI
+1190000214,anomaly,(http_inspect) white space adjacent to chunk length
+1190000221,anomaly,(http_inspect) status code implying no body combined with Transfer-Encoding or nonzero Content-Length
+1190000226,anomaly,(http_inspect) unknown Content-Encoding used
+1190000228,anomaly,(http_inspect) server response before client request
+1190000241,anomaly,(http_inspect) Content-Transfer-Encoding used as HTTP header
+1190000260,anomaly,(http_inspect) HTTP Content-Length message body was truncated
+1190000261,anomaly,(http_inspect) HTTP chunked message body was truncated
+1190000279,anomaly,(http_inspect) invalid status line
+1190000281,anomaly,(http_inspect) invalid request line
+1190000284,anomaly,(http_inspect) partial start line
+1190000300,anomaly,(http_inspect) invalid HTTP request line format
+1190000304,anomaly,(http_inspect) unsafe character present in HTTP header
+1190000305,anomaly,(http_inspect) malformed HTTP header present
+1230000008,anomaly,(stream_ip) fragmentation overlap
+1290000001,anomaly,(stream_tcp) SYN on established session
+1290000003,anomaly,(stream_tcp) data sent on stream not accepting data
+1290000004,anomaly,(stream_tcp) TCP timestamp is outside of PAWS window
+1290000008,anomaly,(stream_tcp) data sent on stream after TCP reset sent
+1290000014,anomaly,(stream_tcp) TCP timestamp is missing
+1290000015,anomaly,(stream_tcp) reset outside window
+1290000016,anomaly,(stream_tcp) FIN number is greater than prior FIN
+1290000017,anomaly,(stream_tcp) ACK number is greater than prior FIN
+1290000018,anomaly,(stream_tcp) data sent on stream after TCP reset received
+1330000052,anomaly,(dce_smb) SMB - deprecated dialect negotiated
+1330000059,anomaly,(dce_smb) SMB - next command specified in SMB2 header is beyond payload boundary
+1370000001,anomaly,(ssl) invalid client HELLO after server HELLO detected
+1370000002,anomaly,(ssl) invalid server HELLO without client HELLO detected
+366,info,PROTOCOL-ICMP PING Unix
+382,info,PROTOCOL-ICMP PING Windows
+384,info,PROTOCOL-ICMP PING
+396,info,PROTOCOL-ICMP Destination Unreachable Fragmentation Needed and DF bit was set
+399,info,PROTOCOL-ICMP Destination Unreachable Host Unreachable
+402,info,PROTOCOL-ICMP destination unreachable port unreachable packet detected
+408,info,PROTOCOL-ICMP Echo Reply
+29456,info,PROTOCOL-ICMP Unusual PING detected
+1160000006,noise,(ipv4) IPv4 datagram length > captured length
+648,threat,INDICATOR-SHELLCODE x86 NOOP
+649,threat,INDICATOR-SHELLCODE x86 setgid 0
+1390,threat,INDICATOR-SHELLCODE x86 inc ebx NOOP
+1394,threat,INDICATOR-SHELLCODE x86 inc ecx NOOP
+23621,threat,INDICATOR-OBFUSCATION known packer routine with secondary obfuscation
+30788,threat,SERVER-OTHER OpenSSL TLSv1.2 large heartbeat response - possible ssl heartbleed attempt
+40063,threat,OS-LINUX Linux Kernel Challenge ACK provocation attempt
+1220000001,threat,(port_scan) TCP portscan
+1220000003,threat,(port_scan) TCP portsweep
+1220000005,threat,(port_scan) TCP filtered portscan
+1220000007,threat,(port_scan) TCP filtered portsweep
+1220000017,threat,(port_scan) UDP portscan
+1220000019,threat,(port_scan) UDP portsweep
+1220000021,threat,(port_scan) UDP filtered portscan
+1220000023,threat,(port_scan) UDP filtered portsweep
+1220000026,threat,(port_scan) ICMP filtered sweep

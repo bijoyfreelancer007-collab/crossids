@@ -1,0 +1,27 @@
+day,label,Suricata first T1on (s),Suricata first T2 (s),Snort first T1on (s),Snort first T2 (s)
+Tuesday,FTP-Patator,,3.6,,3.6
+Tuesday,FTP-Patator - Attempted,,,,
+Tuesday,SSH-Patator,,0.0,,1889.4
+Tuesday,SSH-Patator - Attempted,,,,
+Wednesday,DoS GoldenEye,,111.9,,0.0
+Wednesday,DoS GoldenEye - Attempted,,,,
+Wednesday,DoS Hulk,,0.1,,0.0
+Wednesday,DoS Hulk - Attempted,,21.3,,21.3
+Wednesday,DoS Slowhttptest,245.2,245.2,,0.0
+Wednesday,DoS Slowhttptest - Attempted,,620.3,,619.0
+Wednesday,DoS Slowloris,,300.1,,198.3
+Wednesday,DoS Slowloris - Attempted,,1308.3,,764.8
+Wednesday,Heartbleed,5.0,5.0,109.3,109.3
+Thursday,Infiltration,,42.7,,0.3
+Thursday,Infiltration - Attempted,,,,
+Thursday,Infiltration - Portscan,,0.0,0.0,0.0
+Thursday,Web Attack - Brute Force,,0.1,,1284.6
+Thursday,Web Attack - Brute Force - Attempted,,0.1,,
+Thursday,Web Attack - SQL Injection,,6.6,,373.3
+Thursday,Web Attack - SQL Injection - Attempted,,,,11.0
+Thursday,Web Attack - XSS,,0.0,,190.2
+Thursday,Web Attack - XSS - Attempted,,0.0,,
+Friday,Botnet,,171.2,,20.6
+Friday,Botnet - Attempted,,,,1140.1
+Friday,DDoS,,17.9,,0.1
+Friday,Portscan,68.7,68.7,19.1,19.1

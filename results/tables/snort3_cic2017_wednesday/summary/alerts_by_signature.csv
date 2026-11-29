@@ -1,0 +1,74 @@
+sid,alerts,severity,category,signature
+1160000006,2277958,3,none,(ipv4) IPv4 datagram length > captured length
+40063,175370,1,Attempted Administrator Privilege Gain,OS-LINUX Linux Kernel Challenge ACK provocation attempt
+1190000260,39728,3,none,(http_inspect) HTTP Content-Length message body was truncated
+1290000015,29585,3,none,(stream_tcp) reset outside window
+1120000001,17519,3,none,(arp_spoof) unicast ARP request
+1190000228,1248,3,none,(http_inspect) server response before client request
+1190000241,1200,3,none,(http_inspect) Content-Transfer-Encoding used as HTTP header
+1190000300,1130,3,none,(http_inspect) invalid HTTP request line format
+1190000031,993,3,none,(http_inspect) HTTP request method is not known to Snort
+1290000018,727,3,none,(stream_tcp) data sent on stream after TCP reset received
+1290000004,581,3,none,(stream_tcp) TCP timestamp is outside of PAWS window
+1220000023,337,3,none,(port_scan) UDP filtered portsweep
+1160000414,290,3,none,(ipv4) IPv4 packet to broadcast dest address
+1290000008,266,3,none,(stream_tcp) data sent on stream after TCP reset sent
+1220000021,209,3,none,(port_scan) UDP filtered portscan
+1290000003,182,3,none,(stream_tcp) data sent on stream not accepting data
+1190000305,174,3,none,(http_inspect) malformed HTTP header present
+1330000052,169,3,none,(dce_smb) SMB - deprecated dialect negotiated
+1190000201,146,3,none,(http_inspect) not HTTP traffic or unrecoverable HTTP protocol error
+1190000008,141,3,none,(http_inspect) URI path contains consecutive slash characters
+1190000002,137,3,none,(http_inspect) URI contains double-encoded hexadecimal characters
+1190000281,135,3,none,(http_inspect) invalid request line
+1220000003,120,3,none,(port_scan) TCP portsweep
+1190000006,71,3,none,(http_inspect) URI has two-byte or three-byte UTF-8 encoding
+1190000261,61,3,none,(http_inspect) HTTP chunked message body was truncated
+30788,53,2,Attempted Information Leak,SERVER-OTHER OpenSSL TLSv1.2 large heartbeat response - possible ssl heartbleed attempt
+29456,50,2,Information Leak,PROTOCOL-ICMP Unusual PING detected
+1290000001,44,3,none,(stream_tcp) SYN on established session
+1190000104,40,3,none,(http_inspect) HTTP response has UTF character set that failed to normalize
+399,37,3,Misc activity,PROTOCOL-ICMP Destination Unreachable Host Unreachable
+1190000001,35,3,none,(http_inspect) URI has percent-encoding of an unreserved character
+384,29,3,Misc activity,PROTOCOL-ICMP PING
+1160000442,26,3,none,(icmp4) ICMP destination unreachable communication with destination host is administratively prohibited
+382,24,3,Misc activity,PROTOCOL-ICMP PING Windows
+1160000444,20,3,none,(ipv4) IPv4 option set
+1290000014,20,3,none,(stream_tcp) TCP timestamp is missing
+1370000001,18,3,none,(ssl) invalid client HELLO after server HELLO detected
+1394,15,1,Executable code was detected,INDICATOR-SHELLCODE x86 inc ecx NOOP
+408,14,3,Misc activity,PROTOCOL-ICMP Echo Reply
+1290000017,13,3,none,(stream_tcp) ACK number is greater than prior FIN
+1190000284,12,3,none,(http_inspect) partial start line
+402,11,3,Misc activity,PROTOCOL-ICMP destination unreachable port unreachable packet detected
+1190000221,10,3,none,(http_inspect) status code implying no body combined with Transfer-Encoding or nonzero Content-Length
+1220000007,7,3,none,(port_scan) TCP filtered portsweep
+1190000203,7,3,none,(http_inspect) white space before or between HTTP messages
+1190000279,6,3,none,(http_inspect) invalid status line
+1190000015,6,3,none,(http_inspect) URI path contains a segment that is longer than the oversize_dir_length parameter
+1220000005,5,3,none,(port_scan) TCP filtered portscan
+1290000016,5,3,none,(stream_tcp) FIN number is greater than prior FIN
+366,5,3,Misc activity,PROTOCOL-ICMP PING Unix
+1190000212,4,3,none,(http_inspect) unrecognized type of percent encoding in URI
+23621,4,3,Misc activity,INDICATOR-OBFUSCATION known packer routine with secondary obfuscation
+1370000002,4,3,none,(ssl) invalid server HELLO without client HELLO detected
+1220000017,4,3,none,(port_scan) UDP portscan
+1330000059,3,3,none,(dce_smb) SMB - next command specified in SMB2 header is beyond payload boundary
+648,3,1,Executable code was detected,INDICATOR-SHELLCODE x86 NOOP
+1190000214,3,3,none,(http_inspect) white space adjacent to chunk length
+1190000034,2,3,none,(http_inspect) HTTP connection has more than maximum_pipelined_requests simultaneous pipelined requests that have not been answered
+1220000001,2,3,none,(port_scan) TCP portscan
+1390,2,1,Executable code was detected,INDICATOR-SHELLCODE x86 inc ebx NOOP
+1190000009,2,3,none,(http_inspect) backslash character appears in the path portion of a URI
+396,2,3,Misc activity,PROTOCOL-ICMP Destination Unreachable Fragmentation Needed and DF bit was set
+1190000304,2,3,none,(http_inspect) unsafe character present in HTTP header
+1190000209,2,3,none,(http_inspect) format error in HTTP header
+1190000226,2,3,none,(http_inspect) unknown Content-Encoding used
+1190000206,2,3,none,(http_inspect) illegal extra whitespace in start line
+1190000013,2,3,none,(http_inspect) HTTP start line or header line terminated by LF without a CR
+649,1,2,A system call was detected,INDICATOR-SHELLCODE x86 setgid 0
+1190000202,1,3,none,(http_inspect) chunk length has excessive leading zeros
+1230000008,1,3,none,(stream_ip) fragmentation overlap
+1220000019,1,3,none,(port_scan) UDP portsweep
+1220000026,1,3,none,(port_scan) ICMP filtered sweep
+1160000408,1,3,none,(ipv4) IPv4 packet from 'current net' source address

@@ -1,0 +1,82 @@
+variant,seed,Label,flows,flagged,model
+no_cwr_ece,2,BENIGN,1505826,13327,random_forest
+no_cwr_ece,2,Botnet,699,66,random_forest
+no_cwr_ece,2,Botnet - Attempted,3860,3717,random_forest
+no_cwr_ece,2,DDoS,90183,77579,random_forest
+no_cwr_ece,2,DoS GoldenEye,7177,2080,random_forest
+no_cwr_ece,2,DoS GoldenEye - Attempted,75,0,random_forest
+no_cwr_ece,2,DoS Hulk,149842,1852,random_forest
+no_cwr_ece,2,DoS Hulk - Attempted,552,0,random_forest
+no_cwr_ece,2,DoS Slowhttptest,1659,1457,random_forest
+no_cwr_ece,2,DoS Slowhttptest - Attempted,3204,0,random_forest
+no_cwr_ece,2,DoS Slowloris,3604,3578,random_forest
+no_cwr_ece,2,DoS Slowloris - Attempted,1760,3,random_forest
+no_cwr_ece,2,FTP-Patator,3782,0,random_forest
+no_cwr_ece,2,FTP-Patator - Attempted,12,0,random_forest
+no_cwr_ece,2,Heartbleed,11,0,random_forest
+no_cwr_ece,2,Infiltration,36,13,random_forest
+no_cwr_ece,2,Infiltration - Attempted,44,38,random_forest
+no_cwr_ece,2,Infiltration - Portscan,68155,27878,random_forest
+no_cwr_ece,2,Portscan,151202,108132,random_forest
+no_cwr_ece,2,SSH-Patator,2802,0,random_forest
+no_cwr_ece,2,SSH-Patator - Attempted,27,16,random_forest
+no_cwr_ece,2,Web Attack - Brute Force,70,0,random_forest
+no_cwr_ece,2,Web Attack - Brute Force - Attempted,1216,0,random_forest
+no_cwr_ece,2,Web Attack - SQL Injection,13,10,random_forest
+no_cwr_ece,2,Web Attack - SQL Injection - Attempted,5,0,random_forest
+no_cwr_ece,2,Web Attack - XSS,18,15,random_forest
+no_cwr_ece,2,Web Attack - XSS - Attempted,617,0,random_forest
+no_cwr_ece,2,BENIGN,1505826,16891,xgboost
+no_cwr_ece,2,Botnet,699,625,xgboost
+no_cwr_ece,2,Botnet - Attempted,3860,5,xgboost
+no_cwr_ece,2,DDoS,90183,88715,xgboost
+no_cwr_ece,2,DoS GoldenEye,7177,3934,xgboost
+no_cwr_ece,2,DoS GoldenEye - Attempted,75,0,xgboost
+no_cwr_ece,2,DoS Hulk,149842,99204,xgboost
+no_cwr_ece,2,DoS Hulk - Attempted,552,0,xgboost
+no_cwr_ece,2,DoS Slowhttptest,1659,776,xgboost
+no_cwr_ece,2,DoS Slowhttptest - Attempted,3204,394,xgboost
+no_cwr_ece,2,DoS Slowloris,3604,2374,xgboost
+no_cwr_ece,2,DoS Slowloris - Attempted,1760,113,xgboost
+no_cwr_ece,2,FTP-Patator,3782,0,xgboost
+no_cwr_ece,2,FTP-Patator - Attempted,12,0,xgboost
+no_cwr_ece,2,Heartbleed,11,0,xgboost
+no_cwr_ece,2,Infiltration,36,20,xgboost
+no_cwr_ece,2,Infiltration - Attempted,44,23,xgboost
+no_cwr_ece,2,Infiltration - Portscan,68155,65187,xgboost
+no_cwr_ece,2,Portscan,151202,73335,xgboost
+no_cwr_ece,2,SSH-Patator,2802,0,xgboost
+no_cwr_ece,2,SSH-Patator - Attempted,27,2,xgboost
+no_cwr_ece,2,Web Attack - Brute Force,70,52,xgboost
+no_cwr_ece,2,Web Attack - Brute Force - Attempted,1216,1,xgboost
+no_cwr_ece,2,Web Attack - SQL Injection,13,7,xgboost
+no_cwr_ece,2,Web Attack - SQL Injection - Attempted,5,1,xgboost
+no_cwr_ece,2,Web Attack - XSS,18,13,xgboost
+no_cwr_ece,2,Web Attack - XSS - Attempted,617,0,xgboost
+no_cwr_ece,2,BENIGN,1505826,14033,lightgbm
+no_cwr_ece,2,Botnet,699,467,lightgbm
+no_cwr_ece,2,Botnet - Attempted,3860,25,lightgbm
+no_cwr_ece,2,DDoS,90183,86299,lightgbm
+no_cwr_ece,2,DoS GoldenEye,7177,613,lightgbm
+no_cwr_ece,2,DoS GoldenEye - Attempted,75,0,lightgbm
+no_cwr_ece,2,DoS Hulk,149842,116717,lightgbm
+no_cwr_ece,2,DoS Hulk - Attempted,552,0,lightgbm
+no_cwr_ece,2,DoS Slowhttptest,1659,687,lightgbm
+no_cwr_ece,2,DoS Slowhttptest - Attempted,3204,397,lightgbm
+no_cwr_ece,2,DoS Slowloris,3604,2363,lightgbm
+no_cwr_ece,2,DoS Slowloris - Attempted,1760,109,lightgbm
+no_cwr_ece,2,FTP-Patator,3782,0,lightgbm
+no_cwr_ece,2,FTP-Patator - Attempted,12,0,lightgbm
+no_cwr_ece,2,Heartbleed,11,0,lightgbm
+no_cwr_ece,2,Infiltration,36,17,lightgbm
+no_cwr_ece,2,Infiltration - Attempted,44,0,lightgbm
+no_cwr_ece,2,Infiltration - Portscan,68155,67323,lightgbm
+no_cwr_ece,2,Portscan,151202,74221,lightgbm
+no_cwr_ece,2,SSH-Patator,2802,0,lightgbm
+no_cwr_ece,2,SSH-Patator - Attempted,27,2,lightgbm
+no_cwr_ece,2,Web Attack - Brute Force,70,52,lightgbm
+no_cwr_ece,2,Web Attack - Brute Force - Attempted,1216,1,lightgbm
+no_cwr_ece,2,Web Attack - SQL Injection,13,4,lightgbm
+no_cwr_ece,2,Web Attack - SQL Injection - Attempted,5,1,lightgbm
+no_cwr_ece,2,Web Attack - XSS,18,0,lightgbm
+no_cwr_ece,2,Web Attack - XSS - Attempted,617,0,lightgbm

@@ -1,0 +1,11 @@
+Label,flows,lightgbm,random_forest,xgboost
+BENIGN,3450658,0.0078,0.0008,0.0033
+Exploits,30951,0.0,0.0,0.0
+Fuzzers,29613,0.0001,0.0,0.0
+Reconnaissance,16735,0.0,0.0,0.0
+Generic,4632,0.0009,0.001,0.0
+DoS,4467,0.0,0.0001,0.0
+Shellcode,2102,0.0,0.0,0.0
+Backdoor,452,0.0,0.0,0.0
+Analysis,385,0.0,0.0,0.0
+Worms,246,0.0,0.0,0.0

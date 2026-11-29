@@ -1,0 +1,17 @@
+﻿== Python packages ==
+numpy        2.5.5
+pandas       3.1.1
+pyarrow      26.0.1
+sklearn      1.9.1
+xgboost      3.4.1
+lightgbm     4.7.0
+matplotlib   3.11.2
+== Suricata ==
+This is Suricata version 8.0.3 RELEASE
+== Snort 3 ==
+  o"  )~   Version 3.13.2.0
+           Using DAQ version 3.0.29.0
+== Zeek ==
+/opt/zeek/bin/zeek version 9.0.1
+== Disk ==
+ 490G  458G /

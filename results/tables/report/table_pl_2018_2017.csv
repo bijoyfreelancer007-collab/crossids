@@ -1,0 +1,28 @@
+Label,flows,lightgbm,random_forest,xgboost
+BENIGN,1582566,0.0091,0.0083,0.0071
+Portscan,159066,0.4906,0.7105,0.4877
+DoS Hulk,158468,0.9007,0.0184,0.7092
+DDoS,95144,0.0014,0.5494,0.1713
+Infiltration - Portscan,71767,0.9206,0.3234,0.6186
+DoS GoldenEye,7567,0.5258,0.1977,0.7134
+Botnet - Attempted,4067,0.0,0.9582,0.0
+FTP-Patator,3972,0.0,0.0,0.0
+DoS Slowloris,3859,0.7167,0.9829,0.7272
+DoS Slowhttptest - Attempted,3368,0.1166,0.0,0.1036
+SSH-Patator,2961,0.1022,0.0,0.0011
+DoS Slowloris - Attempted,1847,0.0724,0.0022,0.0704
+DoS Slowhttptest,1740,0.4768,0.6199,0.4374
+Web Attack - Brute Force - Attempted,1292,0.0015,0.0005,0.0015
+Botnet,736,0.2192,0.0399,0.5711
+Web Attack - XSS - Attempted,655,0.0005,0.0,0.001
+DoS Hulk - Attempted,581,0.0006,0.0,0.0006
+DoS GoldenEye - Attempted,80,0.0,0.0,0.0
+Web Attack - Brute Force,73,0.6986,0.0,0.3288
+Infiltration - Attempted,45,0.3556,0.8667,0.5333
+Infiltration,36,0.4537,0.3519,0.4537
+SSH-Patator - Attempted,27,0.0741,0.3333,0.0864
+Web Attack - XSS,18,0.5,0.3333,0.4444
+Web Attack - SQL Injection,13,0.5641,0.6923,0.7179
+FTP-Patator - Attempted,12,0.0,0.0,0.0
+Heartbleed,11,0.0,0.0,0.0
+Web Attack - SQL Injection - Attempted,5,0.2,0.0,0.2

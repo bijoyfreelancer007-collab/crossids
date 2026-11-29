@@ -1,0 +1,11 @@
+Label,available,sampled,sampling_fraction
+Analysis,385,385,1.0
+BENIGN,3450658,573865,0.2898
+Backdoor,452,452,1.0
+DoS,4467,4412,1.0
+Exploits,30951,30910,1.0
+Fuzzers,29613,26395,1.0
+Generic,4632,4496,1.0
+Reconnaissance,16735,12031,1.0
+Shellcode,2102,1848,1.0
+Worms,246,241,1.0

@@ -1,0 +1,25 @@
+﻿=== pkt_src values over all alerts ===
+2308775 "pkt_src":"wire/pcap"
+   1142 "pkt_src":"stream (flow timeout)"
+
+=== pkt_src for selected signatures ===
+2014103:       4 "pkt_src":"stream (flow timeout)"       1 "pkt_src":"wire/pcap" 
+2018377:       1 "pkt_src":"wire/pcap" 
+2221036:    7843 "pkt_src":"wire/pcap"     930 "pkt_src":"stream (flow timeout)" 
+2221035:     278 "pkt_src":"wire/pcap" 
+2221010:     206 "pkt_src":"stream (flow timeout)"      81 "pkt_src":"wire/pcap" 
+2210044:    2219 "pkt_src":"wire/pcap" 
+2200074: 2283035 "pkt_src":"wire/pcap" 
+
+=== all alerts of sid 2014103 (DoS tool rule), payload fields removed ===
+{"alert_time": "2017-07-05T13:19:54.319045+0000", "pkt_src": "wire/pcap", "src": "172.16.0.1:35488", "dst": "192.168.10.50:80", "flow_id": 1481574534739885, "flow_start": "2017-07-05T13:19:01.934779+0000", "flow_keys": ["bytes_toclient", "bytes_toserver", "dest_ip", "dest_port", "pkts_toclient", "pkts_toserver", "src_ip", "src_port", "start"], "top_keys": ["alert", "app_proto", "dest_ip", "dest_port", "direction", "event_type", "flow", "flow_id", "http", "ip_v", "metadata", "pcap_cnt", "pkt_src", "proto", "src_ip", "src_port", "tc_progress", "timestamp", "ts_progress", "tx_id"]}
+{"alert_time": "2017-07-05T13:29:31.824705+0000", "pkt_src": "stream (flow timeout)", "src": "172.16.0.1:37664", "dst": "192.168.10.50:80", "flow_id": 1255216512573845, "flow_start": "2017-07-05T13:25:48.882076+0000", "flow_keys": ["bytes_toclient", "bytes_toserver", "dest_ip", "dest_port", "pkts_toclient", "pkts_toserver", "src_ip", "src_port", "start"], "top_keys": ["alert", "app_proto", "dest_ip", "dest_port", "direction", "event_type", "flow", "flow_id", "http", "ip_v", "metadata", "pkt_src", "proto", "src_ip", "src_port", "tc_progress", "timestamp", "ts_progress", "tx_id"]}
+{"alert_time": "2017-07-05T13:33:42.933591+0000", "pkt_src": "stream (flow timeout)", "src": "172.16.0.1:37558", "dst": "192.168.10.50:80", "flow_id": 1090331105246936, "flow_start": "2017-07-05T13:22:43.843686+0000", "flow_keys": ["bytes_toclient", "bytes_toserver", "dest_ip", "dest_port", "pkts_toclient", "pkts_toserver", "src_ip", "src_port", "start"], "top_keys": ["alert", "app_proto", "dest_ip", "dest_port", "direction", "event_type", "flow", "flow_id", "http", "ip_v", "metadata", "pkt_src", "proto", "src_ip", "src_port", "tc_progress", "timestamp", "ts_progress", "tx_id"]}
+{"alert_time": "2017-07-05T13:38:29.255737+0000", "pkt_src": "stream (flow timeout)", "src": "172.16.0.1:39734", "dst": "192.168.10.50:80", "flow_id": 1761165812949563, "flow_start": "2017-07-05T13:28:14.016837+0000", "flow_keys": ["bytes_toclient", "bytes_toserver", "dest_ip", "dest_port", "pkts_toclient", "pkts_toserver", "src_ip", "src_port", "start"], "top_keys": ["alert", "app_proto", "dest_ip", "dest_port", "direction", "event_type", "flow", "flow_id", "http", "ip_v", "metadata", "pkt_src", "proto", "src_ip", "src_port", "tc_progress", "timestamp", "ts_progress", "tx_id"]}
+{"alert_time": "2017-07-05T13:39:40.244539+0000", "pkt_src": "stream (flow timeout)", "src": "172.16.0.1:39772", "dst": "192.168.10.50:80", "flow_id": 2039494934542669, "flow_start": "2017-07-05T13:29:11.016104+0000", "flow_keys": ["bytes_toclient", "bytes_toserver", "dest_ip", "dest_port", "pkts_toclient", "pkts_toserver", "src_ip", "src_port", "start"], "top_keys": ["alert", "app_proto", "dest_ip", "dest_port", "direction", "event_type", "flow", "flow_id", "http", "ip_v", "metadata", "pkt_src", "proto", "src_ip", "src_port", "tc_progress", "timestamp", "ts_progress", "tx_id"]}
+
+=== one alert of sid 2221036, same reduction ===
+{"alert_time": "2017-07-05T11:47:24.107419+0000", "pkt_src": "wire/pcap", "flow_start": "2017-07-05T11:47:24.009399+0000", "flow_id": 1166270465260066}
+{"alert_time": "2017-07-05T11:47:25.319963+0000", "pkt_src": "wire/pcap", "flow_start": "2017-07-05T11:47:24.009399+0000", "flow_id": 1166270465260066}
+{"alert_time": "2017-07-05T11:47:25.578060+0000", "pkt_src": "wire/pcap", "flow_start": "2017-07-05T11:47:25.511747+0000", "flow_id": 1634986924205530}
+INSPECT_DONE

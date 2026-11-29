@@ -1,0 +1,5 @@
+tier,alerts,matched_to_a_flow,unmatched
+anomaly,17738,17714,24
+info,1456,1456,0
+noise,2290717,2283035,7682
+threat,6,6,0

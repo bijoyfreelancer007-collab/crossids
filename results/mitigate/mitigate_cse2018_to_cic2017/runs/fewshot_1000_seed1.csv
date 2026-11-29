@@ -1,0 +1,82 @@
+variant,seed,Label,flows,flagged,model
+fewshot_1000,1,BENIGN,1505826,520,random_forest
+fewshot_1000,1,Botnet,699,19,random_forest
+fewshot_1000,1,Botnet - Attempted,3860,3701,random_forest
+fewshot_1000,1,DDoS,90183,90163,random_forest
+fewshot_1000,1,DoS GoldenEye,7177,6855,random_forest
+fewshot_1000,1,DoS GoldenEye - Attempted,75,0,random_forest
+fewshot_1000,1,DoS Hulk,149842,149769,random_forest
+fewshot_1000,1,DoS Hulk - Attempted,552,0,random_forest
+fewshot_1000,1,DoS Slowhttptest,1659,1436,random_forest
+fewshot_1000,1,DoS Slowhttptest - Attempted,3204,0,random_forest
+fewshot_1000,1,DoS Slowloris,3604,3573,random_forest
+fewshot_1000,1,DoS Slowloris - Attempted,1760,4,random_forest
+fewshot_1000,1,FTP-Patator,3782,3328,random_forest
+fewshot_1000,1,FTP-Patator - Attempted,12,0,random_forest
+fewshot_1000,1,Heartbleed,11,0,random_forest
+fewshot_1000,1,Infiltration,36,12,random_forest
+fewshot_1000,1,Infiltration - Attempted,44,38,random_forest
+fewshot_1000,1,Infiltration - Portscan,68155,65117,random_forest
+fewshot_1000,1,Portscan,151202,148657,random_forest
+fewshot_1000,1,SSH-Patator,2802,2744,random_forest
+fewshot_1000,1,SSH-Patator - Attempted,27,0,random_forest
+fewshot_1000,1,Web Attack - Brute Force,70,0,random_forest
+fewshot_1000,1,Web Attack - Brute Force - Attempted,1216,1,random_forest
+fewshot_1000,1,Web Attack - SQL Injection,13,10,random_forest
+fewshot_1000,1,Web Attack - SQL Injection - Attempted,5,0,random_forest
+fewshot_1000,1,Web Attack - XSS,18,16,random_forest
+fewshot_1000,1,Web Attack - XSS - Attempted,617,0,random_forest
+fewshot_1000,1,BENIGN,1505826,3583,xgboost
+fewshot_1000,1,Botnet,699,225,xgboost
+fewshot_1000,1,Botnet - Attempted,3860,0,xgboost
+fewshot_1000,1,DDoS,90183,90163,xgboost
+fewshot_1000,1,DoS GoldenEye,7177,7107,xgboost
+fewshot_1000,1,DoS GoldenEye - Attempted,75,0,xgboost
+fewshot_1000,1,DoS Hulk,149842,149842,xgboost
+fewshot_1000,1,DoS Hulk - Attempted,552,0,xgboost
+fewshot_1000,1,DoS Slowhttptest,1659,1261,xgboost
+fewshot_1000,1,DoS Slowhttptest - Attempted,3204,384,xgboost
+fewshot_1000,1,DoS Slowloris,3604,3281,xgboost
+fewshot_1000,1,DoS Slowloris - Attempted,1760,131,xgboost
+fewshot_1000,1,FTP-Patator,3782,1169,xgboost
+fewshot_1000,1,FTP-Patator - Attempted,12,0,xgboost
+fewshot_1000,1,Heartbleed,11,6,xgboost
+fewshot_1000,1,Infiltration,36,17,xgboost
+fewshot_1000,1,Infiltration - Attempted,44,23,xgboost
+fewshot_1000,1,Infiltration - Portscan,68155,66124,xgboost
+fewshot_1000,1,Portscan,151202,148378,xgboost
+fewshot_1000,1,SSH-Patator,2802,2707,xgboost
+fewshot_1000,1,SSH-Patator - Attempted,27,2,xgboost
+fewshot_1000,1,Web Attack - Brute Force,70,54,xgboost
+fewshot_1000,1,Web Attack - Brute Force - Attempted,1216,3,xgboost
+fewshot_1000,1,Web Attack - SQL Injection,13,11,xgboost
+fewshot_1000,1,Web Attack - SQL Injection - Attempted,5,1,xgboost
+fewshot_1000,1,Web Attack - XSS,18,16,xgboost
+fewshot_1000,1,Web Attack - XSS - Attempted,617,1,xgboost
+fewshot_1000,1,BENIGN,1505826,7169,lightgbm
+fewshot_1000,1,Botnet,699,19,lightgbm
+fewshot_1000,1,Botnet - Attempted,3860,0,lightgbm
+fewshot_1000,1,DDoS,90183,90163,lightgbm
+fewshot_1000,1,DoS GoldenEye,7177,6990,lightgbm
+fewshot_1000,1,DoS GoldenEye - Attempted,75,0,lightgbm
+fewshot_1000,1,DoS Hulk,149842,149832,lightgbm
+fewshot_1000,1,DoS Hulk - Attempted,552,0,lightgbm
+fewshot_1000,1,DoS Slowhttptest,1659,1123,lightgbm
+fewshot_1000,1,DoS Slowhttptest - Attempted,3204,383,lightgbm
+fewshot_1000,1,DoS Slowloris,3604,2483,lightgbm
+fewshot_1000,1,DoS Slowloris - Attempted,1760,191,lightgbm
+fewshot_1000,1,FTP-Patator,3782,1817,lightgbm
+fewshot_1000,1,FTP-Patator - Attempted,12,0,lightgbm
+fewshot_1000,1,Heartbleed,11,6,lightgbm
+fewshot_1000,1,Infiltration,36,18,lightgbm
+fewshot_1000,1,Infiltration - Attempted,44,23,lightgbm
+fewshot_1000,1,Infiltration - Portscan,68155,67132,lightgbm
+fewshot_1000,1,Portscan,151202,149159,lightgbm
+fewshot_1000,1,SSH-Patator,2802,2761,lightgbm
+fewshot_1000,1,SSH-Patator - Attempted,27,7,lightgbm
+fewshot_1000,1,Web Attack - Brute Force,70,54,lightgbm
+fewshot_1000,1,Web Attack - Brute Force - Attempted,1216,3,lightgbm
+fewshot_1000,1,Web Attack - SQL Injection,13,7,lightgbm
+fewshot_1000,1,Web Attack - SQL Injection - Attempted,5,1,lightgbm
+fewshot_1000,1,Web Attack - XSS,18,14,lightgbm
+fewshot_1000,1,Web Attack - XSS - Attempted,617,1,lightgbm

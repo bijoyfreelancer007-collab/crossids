@@ -1,0 +1,9 @@
+,,mcc,mcc,recall,recall,precision,precision,fpr,fpr
+,,mean,std,mean,std,mean,std,mean,std
+test,model,,,,,,,,
+cic2017 (within),lightgbm,0.9998,0.0,0.9998,0.0001,0.9999,0.0,0.0,0.0
+cic2017 (within),random_forest,0.9997,0.0,0.9997,0.0,0.9999,0.0001,0.0,0.0
+cic2017 (within),xgboost,0.9998,0.0,0.9998,0.0,0.9999,0.0,0.0,0.0
+cse2018,lightgbm,0.2475,0.0592,0.0866,0.0322,0.7822,0.0612,0.0013,0.0001
+cse2018,random_forest,0.1548,0.0564,0.0443,0.0218,0.6213,0.1219,0.0014,0.0
+cse2018,xgboost,0.1205,0.0302,0.0303,0.0106,0.5605,0.0702,0.0014,0.0001

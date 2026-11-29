@@ -1,0 +1,58 @@
+﻿test_matching passed
+test_snort_to_eve passed
+=== Signature map ===
+Signature map: 18 threat signatures (0 reviewed, 18 draft) -> /home/<user>/crossids/configs/signature_attack_map.csv
+
+Threat signatures that fired on attack flows:
+  engine        sid     family status                                                                                 signature                                                                                                                       seen_on
+  snort3      30788 Heartbleed  draft   SERVER-OTHER OpenSSL TLSv1.2 large heartbeat response - possible ssl heartbleed attempt                                                                                                               Heartbleed (10)
+  snort3 1220000001   Portscan  draft                                                                  (port_scan) TCP portscan                                                                                                      DoS Hulk - Attempted (1)
+  snort3 1220000005   Portscan  draft                                                         (port_scan) TCP filtered portscan                                                                              DoS Slowloris (1); DoS Slowloris - Attempted (1)
+  snort3      40063       none  draft                                   OS-LINUX Linux Kernel Challenge ACK provocation attempt DoS Hulk (80484); DoS Slowhttptest - Attempted (78); DoS Slowloris (77); DoS Slowloris - Attempted (14); DoS Slowhttptest (3)
+suricata    2014103   DoS;DDoS  draft             ET WEB_SERVER Unusually Fast HTTP Requests With Referer Url Matching DoS Tool                                                                                                          DoS Slowhttptest (5)
+suricata    2018377 Heartbleed  draft ET EXPLOIT Possible OpenSSL HeartBleed Large HeartBeat Response (Client Init Vuln Server)                                                                                                                Heartbleed (1)
+matched: /data/crossids/alerts/suricata/cic2017/wednesday (Signature map: /home/<user>/crossids/configs/signature_attack_map.csv; threat signatures on attack flows missing from the map: 0)
+matched: /data/crossids/alerts/snort3/cic2017/wednesday (Signature map: /home/<user>/crossids/configs/signature_attack_map.csv; threat signatures on attack flows missing from the map: 0)
+
+=== Suricata vs Snort 3, wednesday ===
+Connections with at least one alert (count):
+                              connections  Suricata T1on  Suricata T1  Suricata T2  Snort T1on  Snort T1  Snort T2
+Label                                                                                                             
+BENIGN                             212659              0            0         5823           0       632      4909
+DoS Hulk                            14108              0            0         1983           0     14104     14108
+DoS GoldenEye                        7494              0            0           96           0         0      1967
+DoS Slowhttptest - Attempted         3368              0            0            1           0        78       554
+DoS Slowloris                        2093              0            0          278           0        78        82
+DoS Slowloris - Attempted            1846              0            0            1           0        15        15
+DoS Slowhttptest                     1406              5            5          907           0         3       995
+DoS Hulk - Attempted                  431              0            0           24           0         1        49
+DoS GoldenEye - Attempted              80              0            0            0           0         0         0
+Heartbleed                              1              1            1            1           1         1         1
+
+The same as % of connections (BENIGN row = false-alarm rate):
+                              connections  Suricata T1on  Suricata T1  Suricata T2  Snort T1on  Snort T1  Snort T2
+Label                                                                                                             
+BENIGN                             212659           0.00         0.00         2.74         0.0      0.30      2.31
+DoS Hulk                            14108           0.00         0.00        14.06         0.0     99.97    100.00
+DoS GoldenEye                        7494           0.00         0.00         1.28         0.0      0.00     26.25
+DoS Slowhttptest - Attempted         3368           0.00         0.00         0.03         0.0      2.32     16.45
+DoS Slowloris                        2093           0.00         0.00        13.28         0.0      3.73      3.92
+DoS Slowloris - Attempted            1846           0.00         0.00         0.05         0.0      0.81      0.81
+DoS Slowhttptest                     1406           0.36         0.36        64.51         0.0      0.21     70.77
+DoS Hulk - Attempted                  431           0.00         0.00         5.57         0.0      0.23     11.37
+DoS GoldenEye - Attempted              80           0.00         0.00         0.00         0.0      0.00      0.00
+Heartbleed                              1         100.00       100.00       100.00       100.0    100.00    100.00
+
+Seconds from the start of each attack episode to the first alert:
+                              Suricata first T1on (s)  Suricata first T2 (s)  Snort first T1on (s)  Snort first T2 (s)
+Label                                                                                                                 
+DoS GoldenEye                                     NaN                  111.9                   NaN                 0.0
+DoS GoldenEye - Attempted                         NaN                    NaN                   NaN                 NaN
+DoS Hulk                                          NaN                    0.1                   NaN                 0.0
+DoS Hulk - Attempted                              NaN                   21.3                   NaN                21.3
+DoS Slowhttptest                                256.4                  256.4                   NaN                 0.0
+DoS Slowhttptest - Attempted                      NaN                  620.3                   NaN               619.0
+DoS Slowloris                                     NaN                  300.1                   NaN               198.3
+DoS Slowloris - Attempted                         NaN                 1308.3                   NaN               764.8
+Heartbleed                                        5.0                    5.0                 109.3               109.3
+COMPARE_DONE

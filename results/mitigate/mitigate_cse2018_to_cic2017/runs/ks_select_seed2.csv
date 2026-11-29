@@ -1,0 +1,82 @@
+variant,seed,Label,flows,flagged,model
+ks_select,2,BENIGN,1505826,8095,random_forest
+ks_select,2,Botnet,699,38,random_forest
+ks_select,2,Botnet - Attempted,3860,3701,random_forest
+ks_select,2,DDoS,90183,29401,random_forest
+ks_select,2,DoS GoldenEye,7177,1068,random_forest
+ks_select,2,DoS GoldenEye - Attempted,75,0,random_forest
+ks_select,2,DoS Hulk,149842,2369,random_forest
+ks_select,2,DoS Hulk - Attempted,552,0,random_forest
+ks_select,2,DoS Slowhttptest,1659,1447,random_forest
+ks_select,2,DoS Slowhttptest - Attempted,3204,0,random_forest
+ks_select,2,DoS Slowloris,3604,3568,random_forest
+ks_select,2,DoS Slowloris - Attempted,1760,3,random_forest
+ks_select,2,FTP-Patator,3782,0,random_forest
+ks_select,2,FTP-Patator - Attempted,12,0,random_forest
+ks_select,2,Heartbleed,11,0,random_forest
+ks_select,2,Infiltration,36,12,random_forest
+ks_select,2,Infiltration - Attempted,44,38,random_forest
+ks_select,2,Infiltration - Portscan,68155,24957,random_forest
+ks_select,2,Portscan,151202,94639,random_forest
+ks_select,2,SSH-Patator,2802,0,random_forest
+ks_select,2,SSH-Patator - Attempted,27,16,random_forest
+ks_select,2,Web Attack - Brute Force,70,0,random_forest
+ks_select,2,Web Attack - Brute Force - Attempted,1216,0,random_forest
+ks_select,2,Web Attack - SQL Injection,13,10,random_forest
+ks_select,2,Web Attack - SQL Injection - Attempted,5,0,random_forest
+ks_select,2,Web Attack - XSS,18,1,random_forest
+ks_select,2,Web Attack - XSS - Attempted,617,0,random_forest
+ks_select,2,BENIGN,1505826,9186,xgboost
+ks_select,2,Botnet,699,641,xgboost
+ks_select,2,Botnet - Attempted,3860,0,xgboost
+ks_select,2,DDoS,90183,40333,xgboost
+ks_select,2,DoS GoldenEye,7177,6630,xgboost
+ks_select,2,DoS GoldenEye - Attempted,75,0,xgboost
+ks_select,2,DoS Hulk,149842,146508,xgboost
+ks_select,2,DoS Hulk - Attempted,552,0,xgboost
+ks_select,2,DoS Slowhttptest,1659,657,xgboost
+ks_select,2,DoS Slowhttptest - Attempted,3204,396,xgboost
+ks_select,2,DoS Slowloris,3604,3111,xgboost
+ks_select,2,DoS Slowloris - Attempted,1760,3,xgboost
+ks_select,2,FTP-Patator,3782,0,xgboost
+ks_select,2,FTP-Patator - Attempted,12,0,xgboost
+ks_select,2,Heartbleed,11,0,xgboost
+ks_select,2,Infiltration,36,17,xgboost
+ks_select,2,Infiltration - Attempted,44,23,xgboost
+ks_select,2,Infiltration - Portscan,68155,44016,xgboost
+ks_select,2,Portscan,151202,74308,xgboost
+ks_select,2,SSH-Patator,2802,0,xgboost
+ks_select,2,SSH-Patator - Attempted,27,2,xgboost
+ks_select,2,Web Attack - Brute Force,70,0,xgboost
+ks_select,2,Web Attack - Brute Force - Attempted,1216,1,xgboost
+ks_select,2,Web Attack - SQL Injection,13,10,xgboost
+ks_select,2,Web Attack - SQL Injection - Attempted,5,1,xgboost
+ks_select,2,Web Attack - XSS,18,0,xgboost
+ks_select,2,Web Attack - XSS - Attempted,617,1,xgboost
+ks_select,2,BENIGN,1505826,11273,lightgbm
+ks_select,2,Botnet,699,159,lightgbm
+ks_select,2,Botnet - Attempted,3860,0,lightgbm
+ks_select,2,DDoS,90183,65,lightgbm
+ks_select,2,DoS GoldenEye,7177,3115,lightgbm
+ks_select,2,DoS GoldenEye - Attempted,75,0,lightgbm
+ks_select,2,DoS Hulk,149842,144496,lightgbm
+ks_select,2,DoS Hulk - Attempted,552,0,lightgbm
+ks_select,2,DoS Slowhttptest,1659,714,lightgbm
+ks_select,2,DoS Slowhttptest - Attempted,3204,262,lightgbm
+ks_select,2,DoS Slowloris,3604,3235,lightgbm
+ks_select,2,DoS Slowloris - Attempted,1760,9,lightgbm
+ks_select,2,FTP-Patator,3782,0,lightgbm
+ks_select,2,FTP-Patator - Attempted,12,0,lightgbm
+ks_select,2,Heartbleed,11,0,lightgbm
+ks_select,2,Infiltration,36,14,lightgbm
+ks_select,2,Infiltration - Attempted,44,23,lightgbm
+ks_select,2,Infiltration - Portscan,68155,67162,lightgbm
+ks_select,2,Portscan,151202,74227,lightgbm
+ks_select,2,SSH-Patator,2802,0,lightgbm
+ks_select,2,SSH-Patator - Attempted,27,2,lightgbm
+ks_select,2,Web Attack - Brute Force,70,0,lightgbm
+ks_select,2,Web Attack - Brute Force - Attempted,1216,1,lightgbm
+ks_select,2,Web Attack - SQL Injection,13,9,lightgbm
+ks_select,2,Web Attack - SQL Injection - Attempted,5,1,lightgbm
+ks_select,2,Web Attack - XSS,18,0,lightgbm
+ks_select,2,Web Attack - XSS - Attempted,617,1,lightgbm

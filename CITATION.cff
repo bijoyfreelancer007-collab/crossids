@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CrossIDS: cross-dataset evaluation of machine-learning and signature-based intrusion detection"
+type: software
+license: MIT
+version: "0.3.0"
+date-released: "2026-11-29"
+repository-code: "https://github.com/bijoyfreelancer007-collab/crossids"
+authors:
+  - family-names: "Chowdhury"
+    given-names: "Bijoy Kumer"
+    orcid: "https://orcid.org/0009-0001-1297-940X"
+    affiliation: "Fred Intelligence Limited"
+    email: "bijoy@fredbd.com"

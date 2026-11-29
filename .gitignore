@@ -1,0 +1,32 @@
+# datasets and large artefacts stay on the server
+data/**
+!data/README.md
+*.pcap
+*.pcapng
+*.parquet
+*.pkl
+*.joblib
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# logs
+*.log
+eve.json
+# release: keep result archives, internal notes and the unpublished manuscript out of the repository
+*.tgz
+results/tables/**/flows_*.csv
+docs/README-internal.md
+docs/server.md
+docs/sysinfo.txt
+docs/experiment-log.md
+docs/plan.md
+docs/literature.md
+docs/cic2017-*.txt
+docs/ids-packages.txt
+paper/
+*.aux
+*.bbl
+*.blg
+*.out

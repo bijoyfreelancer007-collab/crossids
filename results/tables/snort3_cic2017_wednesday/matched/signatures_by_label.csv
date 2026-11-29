@@ -1,0 +1,96 @@
+Label,tier,sid,alerts,flows,signature
+BENIGN,anomaly,1190000241,1200,1200,(http_inspect) Content-Transfer-Encoding used as HTTP header
+BENIGN,anomaly,1290000015,1271,884,(stream_tcp) reset outside window
+BENIGN,anomaly,1190000228,843,843,(http_inspect) server response before client request
+BENIGN,anomaly,1190000260,589,588,(http_inspect) HTTP Content-Length message body was truncated
+BENIGN,threat,1220000023,336,336,(port_scan) UDP filtered portsweep
+BENIGN,threat,1220000021,209,209,(port_scan) UDP filtered portscan
+BENIGN,anomaly,1190000305,174,174,(http_inspect) malformed HTTP header present
+BENIGN,anomaly,1330000052,169,169,(dce_smb) SMB - deprecated dialect negotiated
+BENIGN,anomaly,1190000008,141,141,(http_inspect) URI path contains consecutive slash characters
+BENIGN,anomaly,1190000002,137,137,(http_inspect) URI contains double-encoded hexadecimal characters
+BENIGN,anomaly,1190000201,135,132,(http_inspect) not HTTP traffic or unrecoverable HTTP protocol error
+BENIGN,anomaly,1190000300,127,127,(http_inspect) invalid HTTP request line format
+BENIGN,anomaly,1190000281,124,124,(http_inspect) invalid request line
+BENIGN,threat,1220000003,120,120,(port_scan) TCP portsweep
+BENIGN,anomaly,1290000008,252,115,(stream_tcp) data sent on stream after TCP reset sent
+BENIGN,anomaly,1190000006,71,71,(http_inspect) URI has two-byte or three-byte UTF-8 encoding
+BENIGN,anomaly,1190000261,61,61,(http_inspect) HTTP chunked message body was truncated
+BENIGN,anomaly,1290000003,84,44,(stream_tcp) data sent on stream not accepting data
+BENIGN,threat,40063,91,39,OS-LINUX Linux Kernel Challenge ACK provocation attempt
+BENIGN,anomaly,1190000104,40,38,(http_inspect) HTTP response has UTF character set that failed to normalize
+BENIGN,anomaly,1190000001,35,35,(http_inspect) URI has percent-encoding of an unreserved character
+BENIGN,anomaly,1160000414,290,24,(ipv4) IPv4 packet to broadcast dest address
+BENIGN,anomaly,1370000001,18,17,(ssl) invalid client HELLO after server HELLO detected
+BENIGN,anomaly,1190000284,12,12,(http_inspect) partial start line
+BENIGN,anomaly,1190000221,10,10,(http_inspect) status code implying no body combined with Transfer-Encoding or nonzero Content-Length
+BENIGN,threat,1394,15,10,INDICATOR-SHELLCODE x86 inc ecx NOOP
+BENIGN,anomaly,1290000018,8,8,(stream_tcp) data sent on stream after TCP reset received
+BENIGN,anomaly,1190000203,7,7,(http_inspect) white space before or between HTTP messages
+BENIGN,threat,1220000007,7,7,(port_scan) TCP filtered portsweep
+BENIGN,anomaly,1190000015,6,6,(http_inspect) URI path contains a segment that is longer than the oversize_dir_length parameter
+BENIGN,anomaly,1190000279,6,6,(http_inspect) invalid status line
+BENIGN,anomaly,1290000014,20,6,(stream_tcp) TCP timestamp is missing
+BENIGN,anomaly,1290000004,21,5,(stream_tcp) TCP timestamp is outside of PAWS window
+BENIGN,info,399,37,5,PROTOCOL-ICMP Destination Unreachable Host Unreachable
+BENIGN,info,29456,50,5,PROTOCOL-ICMP Unusual PING detected
+BENIGN,anomaly,1190000212,4,4,(http_inspect) unrecognized type of percent encoding in URI
+BENIGN,anomaly,1370000002,4,4,(ssl) invalid server HELLO without client HELLO detected
+BENIGN,threat,23621,4,4,INDICATOR-OBFUSCATION known packer routine with secondary obfuscation
+BENIGN,anomaly,1190000214,3,3,(http_inspect) white space adjacent to chunk length
+BENIGN,anomaly,1330000059,3,3,(dce_smb) SMB - next command specified in SMB2 header is beyond payload boundary
+BENIGN,threat,1220000005,3,3,(port_scan) TCP filtered portscan
+BENIGN,threat,1220000017,4,3,(port_scan) UDP portscan
+BENIGN,anomaly,1160000442,24,2,(icmp4) ICMP destination unreachable communication with destination host is administratively prohibited
+BENIGN,anomaly,1190000009,2,2,(http_inspect) backslash character appears in the path portion of a URI
+BENIGN,anomaly,1190000013,2,2,(http_inspect) HTTP start line or header line terminated by LF without a CR
+BENIGN,anomaly,1190000034,2,2,(http_inspect) HTTP connection has more than maximum_pipelined_requests simultaneous pipelined requests that have not been answered
+BENIGN,anomaly,1190000206,2,2,(http_inspect) illegal extra whitespace in start line
+BENIGN,anomaly,1190000209,2,2,(http_inspect) format error in HTTP header
+BENIGN,anomaly,1190000226,2,2,(http_inspect) unknown Content-Encoding used
+BENIGN,anomaly,1190000304,2,2,(http_inspect) unsafe character present in HTTP header
+BENIGN,info,366,5,2,PROTOCOL-ICMP PING Unix
+BENIGN,info,382,24,2,PROTOCOL-ICMP PING Windows
+BENIGN,info,384,29,2,PROTOCOL-ICMP PING
+BENIGN,info,408,14,2,PROTOCOL-ICMP Echo Reply
+BENIGN,threat,648,3,2,INDICATOR-SHELLCODE x86 NOOP
+BENIGN,threat,1390,2,2,INDICATOR-SHELLCODE x86 inc ebx NOOP
+BENIGN,anomaly,1190000031,1,1,(http_inspect) HTTP request method is not known to Snort
+BENIGN,anomaly,1190000202,1,1,(http_inspect) chunk length has excessive leading zeros
+BENIGN,info,402,11,1,PROTOCOL-ICMP destination unreachable port unreachable packet detected
+BENIGN,threat,649,1,1,INDICATOR-SHELLCODE x86 setgid 0
+BENIGN,threat,1220000001,1,1,(port_scan) TCP portscan
+BENIGN,threat,1220000019,1,1,(port_scan) UDP portsweep
+BENIGN,threat,1220000026,1,1,(port_scan) ICMP filtered sweep
+DoS GoldenEye,anomaly,1190000260,1997,1904,(http_inspect) HTTP Content-Length message body was truncated
+DoS GoldenEye,anomaly,1290000004,560,73,(stream_tcp) TCP timestamp is outside of PAWS window
+DoS GoldenEye,anomaly,1190000228,17,17,(http_inspect) server response before client request
+DoS GoldenEye,anomaly,1290000003,19,17,(stream_tcp) data sent on stream not accepting data
+DoS GoldenEye,anomaly,1290000015,5,5,(stream_tcp) reset outside window
+DoS Hulk,threat,40063,175107,80484,OS-LINUX Linux Kernel Challenge ACK provocation attempt
+DoS Hulk,anomaly,1190000260,36111,34657,(http_inspect) HTTP Content-Length message body was truncated
+DoS Hulk,anomaly,1290000015,28309,23351,(stream_tcp) reset outside window
+DoS Hulk,anomaly,1290000018,719,715,(stream_tcp) data sent on stream after TCP reset received
+DoS Hulk,anomaly,1190000228,388,388,(http_inspect) server response before client request
+DoS Hulk,anomaly,1290000003,79,33,(stream_tcp) data sent on stream not accepting data
+DoS Hulk,anomaly,1290000001,30,30,(stream_tcp) SYN on established session
+DoS Hulk,anomaly,1290000008,14,14,(stream_tcp) data sent on stream after TCP reset sent
+DoS Hulk,anomaly,1290000016,5,5,(stream_tcp) FIN number is greater than prior FIN
+DoS Hulk,anomaly,1290000017,13,4,(stream_tcp) ACK number is greater than prior FIN
+DoS Hulk - Attempted,anomaly,1190000260,39,39,(http_inspect) HTTP Content-Length message body was truncated
+DoS Hulk - Attempted,anomaly,1290000001,14,14,(stream_tcp) SYN on established session
+DoS Hulk - Attempted,threat,1220000001,1,1,(port_scan) TCP portscan
+DoS Slowhttptest,anomaly,1190000031,992,992,(http_inspect) HTTP request method is not known to Snort
+DoS Slowhttptest,anomaly,1190000300,992,992,(http_inspect) invalid HTTP request line format
+DoS Slowhttptest,anomaly,1190000260,438,438,(http_inspect) HTTP Content-Length message body was truncated
+DoS Slowhttptest,threat,40063,3,3,OS-LINUX Linux Kernel Challenge ACK provocation attempt
+DoS Slowhttptest - Attempted,anomaly,1190000260,554,554,(http_inspect) HTTP Content-Length message body was truncated
+DoS Slowhttptest - Attempted,threat,40063,78,78,OS-LINUX Linux Kernel Challenge ACK provocation attempt
+DoS Slowloris,threat,40063,77,77,OS-LINUX Linux Kernel Challenge ACK provocation attempt
+DoS Slowloris,anomaly,1190000201,11,11,(http_inspect) not HTTP traffic or unrecoverable HTTP protocol error
+DoS Slowloris,anomaly,1190000281,11,11,(http_inspect) invalid request line
+DoS Slowloris,anomaly,1190000300,11,11,(http_inspect) invalid HTTP request line format
+DoS Slowloris,threat,1220000005,1,1,(port_scan) TCP filtered portscan
+DoS Slowloris - Attempted,threat,40063,14,14,OS-LINUX Linux Kernel Challenge ACK provocation attempt
+DoS Slowloris - Attempted,threat,1220000005,1,1,(port_scan) TCP filtered portscan
+Heartbleed,threat,30788,53,10,SERVER-OTHER OpenSSL TLSv1.2 large heartbeat response - possible ssl heartbleed attempt

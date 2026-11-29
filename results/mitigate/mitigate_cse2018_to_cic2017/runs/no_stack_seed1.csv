@@ -1,0 +1,82 @@
+variant,seed,Label,flows,flagged,model
+no_stack,1,BENIGN,1505826,50540,random_forest
+no_stack,1,Botnet,699,41,random_forest
+no_stack,1,Botnet - Attempted,3860,3710,random_forest
+no_stack,1,DDoS,90183,89812,random_forest
+no_stack,1,DoS GoldenEye,7177,6681,random_forest
+no_stack,1,DoS GoldenEye - Attempted,75,0,random_forest
+no_stack,1,DoS Hulk,149842,75494,random_forest
+no_stack,1,DoS Hulk - Attempted,552,0,random_forest
+no_stack,1,DoS Slowhttptest,1659,1264,random_forest
+no_stack,1,DoS Slowhttptest - Attempted,3204,0,random_forest
+no_stack,1,DoS Slowloris,3604,3602,random_forest
+no_stack,1,DoS Slowloris - Attempted,1760,5,random_forest
+no_stack,1,FTP-Patator,3782,0,random_forest
+no_stack,1,FTP-Patator - Attempted,12,0,random_forest
+no_stack,1,Heartbleed,11,0,random_forest
+no_stack,1,Infiltration,36,13,random_forest
+no_stack,1,Infiltration - Attempted,44,38,random_forest
+no_stack,1,Infiltration - Portscan,68155,9971,random_forest
+no_stack,1,Portscan,151202,139165,random_forest
+no_stack,1,SSH-Patator,2802,0,random_forest
+no_stack,1,SSH-Patator - Attempted,27,16,random_forest
+no_stack,1,Web Attack - Brute Force,70,69,random_forest
+no_stack,1,Web Attack - Brute Force - Attempted,1216,2,random_forest
+no_stack,1,Web Attack - SQL Injection,13,10,random_forest
+no_stack,1,Web Attack - SQL Injection - Attempted,5,2,random_forest
+no_stack,1,Web Attack - XSS,18,18,random_forest
+no_stack,1,Web Attack - XSS - Attempted,617,2,random_forest
+no_stack,1,BENIGN,1505826,21464,xgboost
+no_stack,1,Botnet,699,0,xgboost
+no_stack,1,Botnet - Attempted,3860,13,xgboost
+no_stack,1,DDoS,90183,84887,xgboost
+no_stack,1,DoS GoldenEye,7177,4932,xgboost
+no_stack,1,DoS GoldenEye - Attempted,75,0,xgboost
+no_stack,1,DoS Hulk,149842,35828,xgboost
+no_stack,1,DoS Hulk - Attempted,552,16,xgboost
+no_stack,1,DoS Slowhttptest,1659,525,xgboost
+no_stack,1,DoS Slowhttptest - Attempted,3204,0,xgboost
+no_stack,1,DoS Slowloris,3604,2551,xgboost
+no_stack,1,DoS Slowloris - Attempted,1760,69,xgboost
+no_stack,1,FTP-Patator,3782,0,xgboost
+no_stack,1,FTP-Patator - Attempted,12,0,xgboost
+no_stack,1,Heartbleed,11,0,xgboost
+no_stack,1,Infiltration,36,23,xgboost
+no_stack,1,Infiltration - Attempted,44,23,xgboost
+no_stack,1,Infiltration - Portscan,68155,20241,xgboost
+no_stack,1,Portscan,151202,145575,xgboost
+no_stack,1,SSH-Patator,2802,1946,xgboost
+no_stack,1,SSH-Patator - Attempted,27,18,xgboost
+no_stack,1,Web Attack - Brute Force,70,70,xgboost
+no_stack,1,Web Attack - Brute Force - Attempted,1216,1,xgboost
+no_stack,1,Web Attack - SQL Injection,13,13,xgboost
+no_stack,1,Web Attack - SQL Injection - Attempted,5,2,xgboost
+no_stack,1,Web Attack - XSS,18,18,xgboost
+no_stack,1,Web Attack - XSS - Attempted,617,3,xgboost
+no_stack,1,BENIGN,1505826,21491,lightgbm
+no_stack,1,Botnet,699,27,lightgbm
+no_stack,1,Botnet - Attempted,3860,3017,lightgbm
+no_stack,1,DDoS,90183,40454,lightgbm
+no_stack,1,DoS GoldenEye,7177,6189,lightgbm
+no_stack,1,DoS GoldenEye - Attempted,75,0,lightgbm
+no_stack,1,DoS Hulk,149842,9508,lightgbm
+no_stack,1,DoS Hulk - Attempted,552,11,lightgbm
+no_stack,1,DoS Slowhttptest,1659,582,lightgbm
+no_stack,1,DoS Slowhttptest - Attempted,3204,0,lightgbm
+no_stack,1,DoS Slowloris,3604,3578,lightgbm
+no_stack,1,DoS Slowloris - Attempted,1760,68,lightgbm
+no_stack,1,FTP-Patator,3782,0,lightgbm
+no_stack,1,FTP-Patator - Attempted,12,0,lightgbm
+no_stack,1,Heartbleed,11,0,lightgbm
+no_stack,1,Infiltration,36,26,lightgbm
+no_stack,1,Infiltration - Attempted,44,38,lightgbm
+no_stack,1,Infiltration - Portscan,68155,8901,lightgbm
+no_stack,1,Portscan,151202,125492,lightgbm
+no_stack,1,SSH-Patator,2802,2406,lightgbm
+no_stack,1,SSH-Patator - Attempted,27,18,lightgbm
+no_stack,1,Web Attack - Brute Force,70,70,lightgbm
+no_stack,1,Web Attack - Brute Force - Attempted,1216,0,lightgbm
+no_stack,1,Web Attack - SQL Injection,13,11,lightgbm
+no_stack,1,Web Attack - SQL Injection - Attempted,5,3,lightgbm
+no_stack,1,Web Attack - XSS,18,18,lightgbm
+no_stack,1,Web Attack - XSS - Attempted,617,3,lightgbm

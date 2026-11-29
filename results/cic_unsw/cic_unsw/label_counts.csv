@@ -1,0 +1,11 @@
+Label,Attempted Category,flows
+BENIGN,-1,3450658
+Exploits,-1,30951
+Fuzzers,-1,29613
+Reconnaissance,-1,16735
+Generic,-1,4632
+DoS,-1,4467
+Shellcode,-1,2102
+Backdoor,-1,452
+Analysis,-1,385
+Worms,-1,246

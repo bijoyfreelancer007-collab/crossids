@@ -1,0 +1,17 @@
+Label,flows,lightgbm,random_forest,xgboost
+BENIGN,274952,0.0,0.0,0.0
+DoS Hulk,29934,1.0,1.0,1.0
+DDoS,28543,1.0,1.0,1.0
+DoS GoldenEye,2270,0.9999,0.9997,0.9997
+Infiltration - Portscan,1838,0.9969,0.9973,0.9978
+FTP-Patator,1192,1.0,1.0,1.0
+DoS Slowloris,1158,0.9994,0.9986,0.9994
+SSH-Patator,888,0.9981,0.9974,0.9981
+DoS Slowhttptest,522,1.0,0.9987,1.0
+Portscan,358,0.9943,0.9878,0.9953
+Botnet,221,1.0,1.0,1.0
+Web Attack - Brute Force,22,0.9697,0.9697,0.9697
+Infiltration,11,0.8182,0.7879,0.8182
+Web Attack - XSS,5,0.9333,1.0,1.0
+Web Attack - SQL Injection,4,0.75,0.25,0.5833
+Heartbleed,3,0.7778,1.0,0.6667

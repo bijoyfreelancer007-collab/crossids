@@ -1,0 +1,88 @@
+Label,tier,sid,alerts,flows,signature
+BENIGN,noise,2200074,1886966,40696,SURICATA TCPv4 invalid checksum
+BENIGN,anomaly,2221036,7865,2897,SURICATA HTTP Response excessive header repetition
+BENIGN,anomaly,2210016,1329,1246,SURICATA STREAM CLOSEWAIT FIN out of window
+BENIGN,anomaly,2210038,779,779,SURICATA STREAM FIN out of window
+BENIGN,anomaly,2226001,531,342,SURICATA Kerberos 5 weak encryption parameters
+BENIGN,info,2029340,294,294,ET INFO TLS Handshake Failure
+BENIGN,anomaly,2221010,267,267,SURICATA HTTP unable to match response to request
+BENIGN,anomaly,2260002,200,200,SURICATA Applayer Detect protocol only one direction
+BENIGN,anomaly,2210054,154,154,SURICATA STREAM excessive retransmissions
+BENIGN,info,2027758,198,127,ET DNS Query for .cc TLD
+BENIGN,info,2027863,207,123,ET INFO Observed DNS Query to .biz TLD
+BENIGN,info,2027757,157,88,ET DNS Query for .to TLD
+BENIGN,anomaly,2210044,78,78,SURICATA STREAM Packet with invalid timestamp
+BENIGN,anomaly,2210045,62,54,SURICATA STREAM Packet with invalid ack
+BENIGN,info,2027390,88,53,ET USER_AGENTS Microsoft Device Metadata Retrieval Client User-Agent
+BENIGN,anomaly,2210050,59,50,SURICATA STREAM reassembly overlap with different data
+BENIGN,anomaly,2210046,47,47,SURICATA STREAM SHUTDOWN RST invalid ack
+BENIGN,info,2067085,33,33,ET INFO NTLM Session Setup Request - Negotiate
+BENIGN,info,2067086,33,33,ET INFO NTLMv1 Session Setup Response - Challenge
+BENIGN,info,2067087,33,33,ET INFO NTLM Session Setup Request - Auth
+BENIGN,info,2036860,30,19,ET INFO External IP Lookup Domain (freegeiop .net in DNS lookup)
+BENIGN,anomaly,2210042,15,15,SURICATA STREAM TIMEWAIT ACK with wrong seq
+BENIGN,info,2032987,70,15,ET INFO HTTP Request to a *.tw domain
+BENIGN,anomaly,2260001,12,12,SURICATA Applayer Wrong direction first Data
+BENIGN,info,2013504,111,11,ET INFO GNU/Linux APT User-Agent Outbound likely related to package management
+BENIGN,anomaly,2221004,10,10,SURICATA HTTP invalid response chunk len
+BENIGN,info,2053892,10,10,ET INFO Suspicious Domain (polyfill .io) in DNS Lookup
+BENIGN,info,2063117,18,10,ET INFO Abused Hosting Domain in DNS Lookup (azurewebsites .net)
+BENIGN,info,2016149,35,9,ET INFO Session Traversal Utilities for NAT (STUN Binding Request)
+BENIGN,info,2014169,13,8,ET DNS Query for .su TLD (Soviet Union) Often Malware Related
+BENIGN,info,2025275,8,8,ET INFO Windows OS Submitting USB Metadata to Microsoft
+BENIGN,info,2035466,12,8,ET INFO Observed Discord Domain in DNS Lookup (discordapp .com)
+BENIGN,anomaly,2210010,29,7,SURICATA STREAM 3way handshake wrong seq wrong ack
+BENIGN,info,2050736,11,7,ET INFO Tencent Cloud Storage Domain in DNS Lookup (myqcloud .com)
+BENIGN,anomaly,2231001,12,6,SURICATA QUIC error on data
+BENIGN,info,2033077,12,6,ET INFO Session Traversal Utilities for NAT (STUN Binding Request On Non-Standard Low Port)
+BENIGN,info,2033078,17,6,ET INFO Session Traversal Utilities for NAT (STUN Binding Request On Non-Standard High Port)
+BENIGN,anomaly,2210020,14,5,SURICATA STREAM ESTABLISHED packet out of window
+BENIGN,anomaly,2210029,13,5,SURICATA STREAM ESTABLISHED invalid ack
+BENIGN,anomaly,2210030,5,5,SURICATA STREAM FIN invalid ack
+BENIGN,info,2016778,7,5,ET DNS Query to a *.pw domain - Likely Hostile
+BENIGN,info,2053893,5,5,ET INFO Suspicious Domain (polyfill .io) in TLS SNI
+BENIGN,info,2065070,7,5,ET INFO Observed RMM Domain in DNS Lookup (pubnub .com)
+BENIGN,info,2071569,10,5,ET INFO Observed Telegram Domain in DNS Lookup (t .me)
+BENIGN,info,2071571,8,5,ET INFO Observed Telegram Domain in DNS Lookup (telegram .me)
+BENIGN,info,2016150,5,3,ET INFO Session Traversal Utilities for NAT (STUN Binding Response)
+BENIGN,info,2035593,3,3,ET INFO DropBox User Content Domain (dl .dropboxusercontent .com in TLS SNI)
+BENIGN,anomaly,2210002,2,2,SURICATA STREAM 3way handshake right seq wrong ack evasion
+BENIGN,anomaly,2221051,4,2,SURICATA HTTP invalid Range header value
+BENIGN,info,2011540,2,2,ET INFO OpenSSL Demo CA - Internet Widgits Pty (O)
+BENIGN,info,2013659,2,2,ET INFO Self Signed SSL Certificate (SomeOrganizationalUnit)
+BENIGN,info,2016360,2,2,ET INFO JAVA - ClassID
+BENIGN,info,2019401,2,2,ET INFO Vulnerable Java Version 1.8.x Detected
+BENIGN,info,2030113,2,2,ET INFO Observed iesnare/iovation Tracking Activity
+BENIGN,info,2047702,3,2,ET INFO External IP Lookup Domain (ipify .org) in DNS Lookup
+BENIGN,info,2100366,5,2,GPL ICMP PING *NIX
+BENIGN,anomaly,2210022,1,1,SURICATA STREAM ESTABLISHED SYNACK resend
+BENIGN,anomaly,2210058,1,1,SURICATA STREAM suspected RST injection
+BENIGN,anomaly,2221019,1,1,SURICATA HTTP response buffer too long
+BENIGN,anomaly,2260000,1,1,SURICATA Applayer Mismatch protocol both directions
+BENIGN,info,2019512,1,1,ET INFO Possible IP Check api.ipify.org
+BENIGN,info,2047703,1,1,ET INFO External IP Address Lookup Domain (ipify .org) in TLS SNI
+BENIGN,info,2065081,1,1,ET INFO Observed RMM Domain in TLS SNI (pubnub .com)
+DoS GoldenEye,noise,2200074,12791,7558,SURICATA TCPv4 invalid checksum
+DoS GoldenEye,anomaly,2210044,96,96,SURICATA STREAM Packet with invalid timestamp
+DoS GoldenEye,anomaly,2210045,75,75,SURICATA STREAM Packet with invalid ack
+DoS GoldenEye,anomaly,2210035,72,72,SURICATA STREAM FIN2 FIN with wrong seq
+DoS GoldenEye,anomaly,2210036,72,72,SURICATA STREAM FIN2 invalid ack
+DoS GoldenEye,anomaly,2210046,3,3,SURICATA STREAM SHUTDOWN RST invalid ack
+DoS Hulk,noise,2200074,367579,158441,SURICATA TCPv4 invalid checksum
+DoS Hulk,anomaly,2210044,2021,2021,SURICATA STREAM Packet with invalid timestamp
+DoS Hulk,anomaly,2210045,1273,1273,SURICATA STREAM Packet with invalid ack
+DoS Hulk,anomaly,2210046,1273,1273,SURICATA STREAM SHUTDOWN RST invalid ack
+DoS Hulk,anomaly,2210010,128,128,SURICATA STREAM 3way handshake wrong seq wrong ack
+DoS Hulk - Attempted,anomaly,2210044,24,24,SURICATA STREAM Packet with invalid timestamp
+DoS Hulk - Attempted,noise,2200074,1,1,SURICATA TCPv4 invalid checksum
+DoS Slowhttptest,anomaly,2221036,904,904,SURICATA HTTP Response excessive header repetition
+DoS Slowhttptest,noise,2200074,409,408,SURICATA TCPv4 invalid checksum
+DoS Slowhttptest,threat,2014103,5,5,ET WEB_SERVER Unusually Fast HTTP Requests With Referer Url Matching DoS Tool
+DoS Slowhttptest - Attempted,noise,2200074,420,420,SURICATA TCPv4 invalid checksum
+DoS Slowhttptest - Attempted,anomaly,2221036,1,1,SURICATA HTTP Response excessive header repetition
+DoS Slowloris,anomaly,2221035,278,278,SURICATA HTTP Request excessive header repetition
+DoS Slowloris - Attempted,noise,2200074,6,3,SURICATA TCPv4 invalid checksum
+DoS Slowloris - Attempted,anomaly,2221036,1,1,SURICATA HTTP Response excessive header repetition
+Heartbleed,noise,2200074,14863,11,SURICATA TCPv4 invalid checksum
+Heartbleed,anomaly,2230014,2,1,"SURICATA TLS invalid encrypted heartbeat encountered, possible exploit attempt (heartbleed)"
+Heartbleed,threat,2018377,1,1,ET EXPLOIT Possible OpenSSL HeartBleed Large HeartBeat Response (Client Init Vuln Server)

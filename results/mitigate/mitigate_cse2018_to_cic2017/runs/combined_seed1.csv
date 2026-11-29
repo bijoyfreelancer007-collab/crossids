@@ -1,0 +1,82 @@
+variant,seed,Label,flows,flagged,model
+combined,1,BENIGN,1505826,1498,random_forest
+combined,1,Botnet,699,0,random_forest
+combined,1,Botnet - Attempted,3860,0,random_forest
+combined,1,DDoS,90183,25,random_forest
+combined,1,DoS GoldenEye,7177,7,random_forest
+combined,1,DoS GoldenEye - Attempted,75,0,random_forest
+combined,1,DoS Hulk,149842,4,random_forest
+combined,1,DoS Hulk - Attempted,552,0,random_forest
+combined,1,DoS Slowhttptest,1659,331,random_forest
+combined,1,DoS Slowhttptest - Attempted,3204,0,random_forest
+combined,1,DoS Slowloris,3604,1639,random_forest
+combined,1,DoS Slowloris - Attempted,1760,0,random_forest
+combined,1,FTP-Patator,3782,0,random_forest
+combined,1,FTP-Patator - Attempted,12,0,random_forest
+combined,1,Heartbleed,11,0,random_forest
+combined,1,Infiltration,36,15,random_forest
+combined,1,Infiltration - Attempted,44,0,random_forest
+combined,1,Infiltration - Portscan,68155,519,random_forest
+combined,1,Portscan,151202,1286,random_forest
+combined,1,SSH-Patator,2802,0,random_forest
+combined,1,SSH-Patator - Attempted,27,0,random_forest
+combined,1,Web Attack - Brute Force,70,0,random_forest
+combined,1,Web Attack - Brute Force - Attempted,1216,0,random_forest
+combined,1,Web Attack - SQL Injection,13,0,random_forest
+combined,1,Web Attack - SQL Injection - Attempted,5,0,random_forest
+combined,1,Web Attack - XSS,18,0,random_forest
+combined,1,Web Attack - XSS - Attempted,617,0,random_forest
+combined,1,BENIGN,1505826,9606,xgboost
+combined,1,Botnet,699,26,xgboost
+combined,1,Botnet - Attempted,3860,0,xgboost
+combined,1,DDoS,90183,3536,xgboost
+combined,1,DoS GoldenEye,7177,149,xgboost
+combined,1,DoS GoldenEye - Attempted,75,0,xgboost
+combined,1,DoS Hulk,149842,2184,xgboost
+combined,1,DoS Hulk - Attempted,552,0,xgboost
+combined,1,DoS Slowhttptest,1659,1013,xgboost
+combined,1,DoS Slowhttptest - Attempted,3204,0,xgboost
+combined,1,DoS Slowloris,3604,3032,xgboost
+combined,1,DoS Slowloris - Attempted,1760,196,xgboost
+combined,1,FTP-Patator,3782,0,xgboost
+combined,1,FTP-Patator - Attempted,12,0,xgboost
+combined,1,Heartbleed,11,0,xgboost
+combined,1,Infiltration,36,27,xgboost
+combined,1,Infiltration - Attempted,44,0,xgboost
+combined,1,Infiltration - Portscan,68155,3844,xgboost
+combined,1,Portscan,151202,73,xgboost
+combined,1,SSH-Patator,2802,0,xgboost
+combined,1,SSH-Patator - Attempted,27,5,xgboost
+combined,1,Web Attack - Brute Force,70,0,xgboost
+combined,1,Web Attack - Brute Force - Attempted,1216,0,xgboost
+combined,1,Web Attack - SQL Injection,13,0,xgboost
+combined,1,Web Attack - SQL Injection - Attempted,5,0,xgboost
+combined,1,Web Attack - XSS,18,0,xgboost
+combined,1,Web Attack - XSS - Attempted,617,0,xgboost
+combined,1,BENIGN,1505826,5573,lightgbm
+combined,1,Botnet,699,0,lightgbm
+combined,1,Botnet - Attempted,3860,0,lightgbm
+combined,1,DDoS,90183,8,lightgbm
+combined,1,DoS GoldenEye,7177,8,lightgbm
+combined,1,DoS GoldenEye - Attempted,75,0,lightgbm
+combined,1,DoS Hulk,149842,296,lightgbm
+combined,1,DoS Hulk - Attempted,552,0,lightgbm
+combined,1,DoS Slowhttptest,1659,474,lightgbm
+combined,1,DoS Slowhttptest - Attempted,3204,171,lightgbm
+combined,1,DoS Slowloris,3604,1737,lightgbm
+combined,1,DoS Slowloris - Attempted,1760,183,lightgbm
+combined,1,FTP-Patator,3782,0,lightgbm
+combined,1,FTP-Patator - Attempted,12,0,lightgbm
+combined,1,Heartbleed,11,0,lightgbm
+combined,1,Infiltration,36,4,lightgbm
+combined,1,Infiltration - Attempted,44,0,lightgbm
+combined,1,Infiltration - Portscan,68155,142,lightgbm
+combined,1,Portscan,151202,0,lightgbm
+combined,1,SSH-Patator,2802,0,lightgbm
+combined,1,SSH-Patator - Attempted,27,0,lightgbm
+combined,1,Web Attack - Brute Force,70,0,lightgbm
+combined,1,Web Attack - Brute Force - Attempted,1216,0,lightgbm
+combined,1,Web Attack - SQL Injection,13,0,lightgbm
+combined,1,Web Attack - SQL Injection - Attempted,5,0,lightgbm
+combined,1,Web Attack - XSS,18,0,lightgbm
+combined,1,Web Attack - XSS - Attempted,617,0,lightgbm

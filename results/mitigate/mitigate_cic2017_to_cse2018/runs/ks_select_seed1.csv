@@ -1,0 +1,70 @@
+variant,seed,Label,flows,flagged,model
+ks_select,1,BENIGN,11278286,16884,random_forest
+ks_select,1,Botnet Ares,27048,169,random_forest
+ks_select,1,Botnet Ares - Attempted,30,30,random_forest
+ks_select,1,DDoS-HOIC,202822,0,random_forest
+ks_select,1,DDoS-LOIC-HTTP,55028,30562,random_forest
+ks_select,1,DDoS-LOIC-UDP,383,0,random_forest
+ks_select,1,DDoS-LOIC-UDP - Attempted,83,0,random_forest
+ks_select,1,DoS GoldenEye,4196,116,random_forest
+ks_select,1,DoS GoldenEye - Attempted,862,14,random_forest
+ks_select,1,DoS Hulk,348344,0,random_forest
+ks_select,1,DoS Hulk - Attempted,9,7,random_forest
+ks_select,1,DoS Slowloris,1684,1667,random_forest
+ks_select,1,DoS Slowloris - Attempted,438,0,random_forest
+ks_select,1,FTP-BruteForce - Attempted,55878,55878,random_forest
+ks_select,1,Infiltration - Dropbox Download,8,0,random_forest
+ks_select,1,Infiltration - Dropbox Download - Attempted,4,0,random_forest
+ks_select,1,Infiltration - NMAP Portscan,16989,14927,random_forest
+ks_select,1,SSH-BruteForce,17880,0,random_forest
+ks_select,1,Web Attack - Brute Force,23,0,random_forest
+ks_select,1,Web Attack - Brute Force - Attempted,18,0,random_forest
+ks_select,1,Web Attack - SQL,8,0,random_forest
+ks_select,1,Web Attack - SQL - Attempted,4,0,random_forest
+ks_select,1,Web Attack - XSS,32,30,random_forest
+ks_select,1,BENIGN,11278286,13902,xgboost
+ks_select,1,Botnet Ares,27048,77,xgboost
+ks_select,1,Botnet Ares - Attempted,30,30,xgboost
+ks_select,1,DDoS-HOIC,202822,0,xgboost
+ks_select,1,DDoS-LOIC-HTTP,55028,0,xgboost
+ks_select,1,DDoS-LOIC-UDP,383,0,xgboost
+ks_select,1,DDoS-LOIC-UDP - Attempted,83,0,xgboost
+ks_select,1,DoS GoldenEye,4196,0,xgboost
+ks_select,1,DoS GoldenEye - Attempted,862,14,xgboost
+ks_select,1,DoS Hulk,348344,3,xgboost
+ks_select,1,DoS Hulk - Attempted,9,7,xgboost
+ks_select,1,DoS Slowloris,1684,1606,xgboost
+ks_select,1,DoS Slowloris - Attempted,438,0,xgboost
+ks_select,1,FTP-BruteForce - Attempted,55878,55878,xgboost
+ks_select,1,Infiltration - Dropbox Download,8,0,xgboost
+ks_select,1,Infiltration - Dropbox Download - Attempted,4,0,xgboost
+ks_select,1,Infiltration - NMAP Portscan,16989,14523,xgboost
+ks_select,1,SSH-BruteForce,17880,10,xgboost
+ks_select,1,Web Attack - Brute Force,23,7,xgboost
+ks_select,1,Web Attack - Brute Force - Attempted,18,0,xgboost
+ks_select,1,Web Attack - SQL,8,0,xgboost
+ks_select,1,Web Attack - SQL - Attempted,4,0,xgboost
+ks_select,1,Web Attack - XSS,32,31,xgboost
+ks_select,1,BENIGN,11278286,13679,lightgbm
+ks_select,1,Botnet Ares,27048,150,lightgbm
+ks_select,1,Botnet Ares - Attempted,30,29,lightgbm
+ks_select,1,DDoS-HOIC,202822,0,lightgbm
+ks_select,1,DDoS-LOIC-HTTP,55028,28071,lightgbm
+ks_select,1,DDoS-LOIC-UDP,383,0,lightgbm
+ks_select,1,DDoS-LOIC-UDP - Attempted,83,0,lightgbm
+ks_select,1,DoS GoldenEye,4196,27,lightgbm
+ks_select,1,DoS GoldenEye - Attempted,862,14,lightgbm
+ks_select,1,DoS Hulk,348344,2,lightgbm
+ks_select,1,DoS Hulk - Attempted,9,7,lightgbm
+ks_select,1,DoS Slowloris,1684,1657,lightgbm
+ks_select,1,DoS Slowloris - Attempted,438,0,lightgbm
+ks_select,1,FTP-BruteForce - Attempted,55878,55878,lightgbm
+ks_select,1,Infiltration - Dropbox Download,8,0,lightgbm
+ks_select,1,Infiltration - Dropbox Download - Attempted,4,0,lightgbm
+ks_select,1,Infiltration - NMAP Portscan,16989,14581,lightgbm
+ks_select,1,SSH-BruteForce,17880,3452,lightgbm
+ks_select,1,Web Attack - Brute Force,23,0,lightgbm
+ks_select,1,Web Attack - Brute Force - Attempted,18,0,lightgbm
+ks_select,1,Web Attack - SQL,8,0,lightgbm
+ks_select,1,Web Attack - SQL - Attempted,4,0,lightgbm
+ks_select,1,Web Attack - XSS,32,30,lightgbm

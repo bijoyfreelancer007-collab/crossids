@@ -1,0 +1,96 @@
+﻿=== Why are alerts unmatched at 1 s tolerance? ===
+Unmatched alerts with existing endpoints: 1,111; with an earlier flow: 1,111; alert before the first flow of its connection: 0
+Seconds between the recorded end of the previous flow and the alert:
+   10th percentile:       60.7
+   50th percentile:       74.9
+   90th percentile:       92.0
+   99th percentile:      604.5
+  100th percentile:      688.7
+  within    5 s of the flow end: 3 of 1,111
+  within   60 s of the flow end: 70 of 1,111
+  within  120 s of the flow end: 1,073 of 1,111
+  within  600 s of the flow end: 1,099 of 1,111
+
+Label of the previous flow of the same connection:
+Label
+DoS Slowhttptest                526
+DoS Slowhttptest - Attempted    373
+BENIGN                          212
+
+Duration (minutes) of that previous flow:
+min    0.00
+50%    0.10
+max    1.95
+
+Threat-tier alerts in detail:
+    time  src_port     sid            Label  prev_flow_minutes  gap_after_end_s  next_flow_in_s
+13:29:31     37664 2014103 DoS Slowhttptest               0.87       169.734866      198.211864
+13:33:42     37558 2014103 DoS Slowhttptest               0.87       605.798870      616.898229
+13:38:29     39734 2014103 DoS Slowhttptest               0.87       562.626499      345.422854
+13:39:40     39772 2014103 DoS Slowhttptest               0.53       597.370756      274.445812
+
+By signature (count, median gap in seconds):
+                                                                               size  median
+signature                                                                                  
+SURICATA HTTP Response excessive header repetition                              922    74.8
+SURICATA HTTP unable to match response to request                               184    74.5
+ET WEB_SERVER Unusually Fast HTTP Requests With Referer Url Matching DoS Tool     4   580.0
+SURICATA HTTP response buffer too long                                            1    96.5
+
+EXPLAIN_DONE
+tolerance 0 s done
+tolerance 5 s done
+tolerance 60 s done
+tolerance 120 s done
+
+=== Comparison across tolerances ===
+Unmatched alerts by tier:
+tolerance_s  unmatched_anomaly  unmatched_info  unmatched_noise  unmatched_threat
+          0               1132               0             7682                 4
+          1               1128               0             7682                 4
+          5               1121               0             7682                 4
+         60               1038               0             7682                 4
+        120                 36               0             7682                 4
+
+Flows detected at T1, by tolerance:
+                               flows  tol 0s  tol 1s  tol 5s  tol 60s  tol 120s
+Label                                                                          
+BENIGN                        319120       0       0       0        0         0
+DoS Hulk                      158468       0       0       0        0         0
+DoS GoldenEye                   7567       0       0       0        0         0
+DoS Slowloris                   3859       0       0       0        0         0
+DoS Slowhttptest - Attempted    3368       0       0       0        0         0
+DoS Slowloris - Attempted       1847       0       0       0        0         0
+DoS Slowhttptest                1740       1       1       1        1         1
+DoS Hulk - Attempted             581       0       0       0        0         0
+DoS GoldenEye - Attempted         80       0       0       0        0         0
+Heartbleed                        11       1       1       1        1         1
+
+Flows detected at T2, by tolerance:
+                               flows  tol 0s  tol 1s  tol 5s  tol 60s  tol 120s
+Label                                                                          
+BENIGN                        319120    5746    5749    5753     5798      5882
+DoS Hulk                      158468    2177    2177    2177     2177      2244
+DoS GoldenEye                   7567      96      96      96       96        96
+DoS Slowloris                   3859     278     278     278      278       278
+DoS Slowhttptest - Attempted    3368       1       1       4       28       390
+DoS Slowloris - Attempted       1847       1       1       1        1         1
+DoS Slowhttptest                1740       9      10      10       47       514
+DoS Hulk - Attempted             581      24      24      24       24        30
+DoS GoldenEye - Attempted         80       0       0       0        0         0
+Heartbleed                        11       1       1       1        1         1
+
+Flows detected at T3, by tolerance:
+                               flows  tol 0s  tol 1s  tol 5s  tol 60s  tol 120s
+Label                                                                          
+BENIGN                        319120   44628   44632   44637    44830     45592
+DoS Hulk                      158468  158441  158441  158441   157922    144280
+DoS GoldenEye                   7567    7558    7558    7558     7558      7558
+DoS Slowloris                   3859     278     278     278      278       278
+DoS Slowhttptest - Attempted    3368     421     421     421      426       515
+DoS Slowloris - Attempted       1847       4       4       4        4         4
+DoS Slowhttptest                1740     408     408     408      439       516
+DoS Hulk - Attempted             581      25      25      25       25       424
+DoS GoldenEye - Attempted         80       0       0       0        0         0
+Heartbleed                        11      11      11      11       11        10
+SENSITIVITY_DONE

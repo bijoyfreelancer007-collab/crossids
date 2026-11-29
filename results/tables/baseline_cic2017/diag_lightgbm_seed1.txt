@@ -1,0 +1,20 @@
+﻿Loaded 2,099,976 flows; attempted 11,979 (drop); duplicates removed 382,132; remaining 1,705,865; features 82
+Largest absolute feature values in the training split:
+  Total TCP Flow Time              3.000e+10
+  Bwd Bulk Rate Avg                1.369e+09
+  Fwd Bulk Rate Avg                8.275e+08
+  Total Length of Bwd Packet       6.555e+08
+  Flow Bytes/s                     2.420e+08
+LightGBM 4.7.0; train 1,194,105, test 511,760, seed 1
+
+Test log-loss by boosting round (should fall steadily):
+variant                              MCC worst-round r1      r5      r10     r20     r50     r100    r150    r200    r250    r300   
+A baseline settings               0.8718         265 0.3547  0.1952  0.1082  0.0377  0.0023  0.0073  0.0574  0.4913  0.2350  1.2106   (30s)
+B baseline settings, repeated     0.7995         280 0.3547  0.1952  0.1082  0.0377  0.0023  0.0073  0.0574  0.4913  0.2341  1.8653   (34s)
+C deterministic                   0.8955         217 0.3547  0.1952  0.1082  0.0377  0.0023  0.0074  0.0576  0.1574  3.7591  1.0029   (32s)
+D learning_rate 0.05              0.9998         120 0.4003  0.2832  0.2009  0.1113  0.0235  0.0024  0.0006  0.0004  0.0004  0.0004   (26s)
+E max_delta_step 1                0.9998         217 0.4221  0.3279  0.2341  0.1098  0.0074  0.0004  0.0003  0.0004  0.0004  0.0004   (35s)
+F min_child_weight 1              0.9998         155 0.3547  0.1952  0.1082  0.0377  0.0023  0.0003  0.0003  0.0003  0.0003  0.0003   (25s)
+
+worst-round = boosting round with the largest increase in log-loss (0 = never increased)
+DONE

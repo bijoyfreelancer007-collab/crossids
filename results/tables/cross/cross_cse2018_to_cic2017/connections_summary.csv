@@ -1,0 +1,94 @@
+test,day,Label,model,connections,detected,rate
+cic2017,friday,BENIGN,lightgbm,190791,2446.6666666666665,0.0128
+cic2017,friday,BENIGN,random_forest,190791,2221.3333333333335,0.0116
+cic2017,friday,BENIGN,xgboost,190791,1874.3333333333333,0.0098
+cic2017,friday,Botnet,lightgbm,736,161.33333333333334,0.2192
+cic2017,friday,Botnet,random_forest,736,29.333333333333332,0.0399
+cic2017,friday,Botnet,xgboost,736,420.3333333333333,0.5711
+cic2017,friday,Botnet - Attempted,lightgbm,1463,0.0,0.0
+cic2017,friday,Botnet - Attempted,random_forest,1463,1302.0,0.89
+cic2017,friday,Botnet - Attempted,xgboost,1463,0.0,0.0
+cic2017,friday,DDoS,lightgbm,45160,134.33333333333334,0.003
+cic2017,friday,DDoS,random_forest,45160,29914.333333333332,0.6624
+cic2017,friday,DDoS,xgboost,45160,13637.666666666666,0.302
+cic2017,friday,Portscan,lightgbm,158611,78030.33333333333,0.492
+cic2017,friday,Portscan,random_forest,158611,112862.33333333333,0.7116
+cic2017,friday,Portscan,xgboost,158611,77575.0,0.4891
+cic2017,monday,BENIGN,lightgbm,249126,3398.0,0.0136
+cic2017,monday,BENIGN,random_forest,249126,2848.0,0.0114
+cic2017,monday,BENIGN,xgboost,249126,2515.3333333333335,0.0101
+cic2017,thursday,BENIGN,lightgbm,191895,2188.3333333333335,0.0114
+cic2017,thursday,BENIGN,random_forest,191895,2109.3333333333335,0.011
+cic2017,thursday,BENIGN,xgboost,191895,1854.6666666666667,0.0097
+cic2017,thursday,Infiltration,lightgbm,6,3.0,0.5
+cic2017,thursday,Infiltration,random_forest,6,1.0,0.1667
+cic2017,thursday,Infiltration,xgboost,6,3.0,0.5
+cic2017,thursday,Infiltration - Attempted,lightgbm,30,16.0,0.5333
+cic2017,thursday,Infiltration - Attempted,random_forest,30,25.0,0.8333
+cic2017,thursday,Infiltration - Attempted,xgboost,30,24.0,0.8
+cic2017,thursday,Infiltration - Portscan,lightgbm,64743,59157.333333333336,0.9137
+cic2017,thursday,Infiltration - Portscan,random_forest,64743,16306.666666666666,0.2519
+cic2017,thursday,Infiltration - Portscan,xgboost,64743,38217.0,0.5903
+cic2017,thursday,Web Attack - Brute Force,lightgbm,73,51.0,0.6986
+cic2017,thursday,Web Attack - Brute Force,random_forest,73,0.0,0.0
+cic2017,thursday,Web Attack - Brute Force,xgboost,73,24.0,0.3288
+cic2017,thursday,Web Attack - Brute Force - Attempted,lightgbm,1290,2.0,0.0016
+cic2017,thursday,Web Attack - Brute Force - Attempted,random_forest,1290,0.6666666666666666,0.0005
+cic2017,thursday,Web Attack - Brute Force - Attempted,xgboost,1290,2.0,0.0016
+cic2017,thursday,Web Attack - SQL Injection,lightgbm,13,7.333333333333333,0.5641
+cic2017,thursday,Web Attack - SQL Injection,random_forest,13,9.0,0.6923
+cic2017,thursday,Web Attack - SQL Injection,xgboost,13,9.333333333333334,0.7179
+cic2017,thursday,Web Attack - SQL Injection - Attempted,lightgbm,5,1.0,0.2
+cic2017,thursday,Web Attack - SQL Injection - Attempted,random_forest,5,0.0,0.0
+cic2017,thursday,Web Attack - SQL Injection - Attempted,xgboost,5,1.0,0.2
+cic2017,thursday,Web Attack - XSS,lightgbm,18,9.0,0.5
+cic2017,thursday,Web Attack - XSS,random_forest,18,6.0,0.3333
+cic2017,thursday,Web Attack - XSS,xgboost,18,8.0,0.4444
+cic2017,thursday,Web Attack - XSS - Attempted,lightgbm,655,0.3333333333333333,0.0005
+cic2017,thursday,Web Attack - XSS - Attempted,random_forest,655,0.0,0.0
+cic2017,thursday,Web Attack - XSS - Attempted,xgboost,655,0.6666666666666666,0.001
+cic2017,tuesday,BENIGN,lightgbm,204759,2368.3333333333335,0.0116
+cic2017,tuesday,BENIGN,random_forest,204759,2243.6666666666665,0.011
+cic2017,tuesday,BENIGN,xgboost,204759,1872.6666666666667,0.0091
+cic2017,tuesday,FTP-Patator,lightgbm,3972,0.0,0.0
+cic2017,tuesday,FTP-Patator,random_forest,3972,0.0,0.0
+cic2017,tuesday,FTP-Patator,xgboost,3972,0.0,0.0
+cic2017,tuesday,FTP-Patator - Attempted,lightgbm,11,0.0,0.0
+cic2017,tuesday,FTP-Patator - Attempted,random_forest,11,0.0,0.0
+cic2017,tuesday,FTP-Patator - Attempted,xgboost,11,0.0,0.0
+cic2017,tuesday,SSH-Patator,lightgbm,2960,302.6666666666667,0.1023
+cic2017,tuesday,SSH-Patator,random_forest,2960,0.0,0.0
+cic2017,tuesday,SSH-Patator,xgboost,2960,3.3333333333333335,0.0011
+cic2017,tuesday,SSH-Patator - Attempted,lightgbm,27,2.0,0.0741
+cic2017,tuesday,SSH-Patator - Attempted,random_forest,27,9.0,0.3333
+cic2017,tuesday,SSH-Patator - Attempted,xgboost,27,2.3333333333333335,0.0864
+cic2017,wednesday,BENIGN,lightgbm,212659,2781.6666666666665,0.0131
+cic2017,wednesday,BENIGN,random_forest,212659,2639.0,0.0124
+cic2017,wednesday,BENIGN,xgboost,212659,2296.3333333333335,0.0108
+cic2017,wednesday,DoS GoldenEye,lightgbm,7494,3957.6666666666665,0.5281
+cic2017,wednesday,DoS GoldenEye,random_forest,7494,1486.6666666666667,0.1984
+cic2017,wednesday,DoS GoldenEye,xgboost,7494,5362.666666666667,0.7156
+cic2017,wednesday,DoS GoldenEye - Attempted,lightgbm,80,0.0,0.0
+cic2017,wednesday,DoS GoldenEye - Attempted,random_forest,80,0.0,0.0
+cic2017,wednesday,DoS GoldenEye - Attempted,xgboost,80,0.0,0.0
+cic2017,wednesday,DoS Hulk,lightgbm,14108,14108.0,1.0
+cic2017,wednesday,DoS Hulk,random_forest,14108,2537.3333333333335,0.1799
+cic2017,wednesday,DoS Hulk,xgboost,14108,14108.0,1.0
+cic2017,wednesday,DoS Hulk - Attempted,lightgbm,431,0.3333333333333333,0.0008
+cic2017,wednesday,DoS Hulk - Attempted,random_forest,431,0.0,0.0
+cic2017,wednesday,DoS Hulk - Attempted,xgboost,431,0.3333333333333333,0.0008
+cic2017,wednesday,DoS Slowhttptest,lightgbm,1406,734.6666666666666,0.5225
+cic2017,wednesday,DoS Slowhttptest,random_forest,1406,912.3333333333334,0.6489
+cic2017,wednesday,DoS Slowhttptest,xgboost,1406,691.6666666666666,0.4919
+cic2017,wednesday,DoS Slowhttptest - Attempted,lightgbm,3368,392.6666666666667,0.1166
+cic2017,wednesday,DoS Slowhttptest - Attempted,random_forest,3368,0.0,0.0
+cic2017,wednesday,DoS Slowhttptest - Attempted,xgboost,3368,349.0,0.1036
+cic2017,wednesday,DoS Slowloris,lightgbm,2093,2020.3333333333333,0.9653
+cic2017,wednesday,DoS Slowloris,random_forest,2093,2092.0,0.9995
+cic2017,wednesday,DoS Slowloris,xgboost,2093,2013.3333333333333,0.9619
+cic2017,wednesday,DoS Slowloris - Attempted,lightgbm,1846,133.66666666666666,0.0724
+cic2017,wednesday,DoS Slowloris - Attempted,random_forest,1846,4.0,0.0022
+cic2017,wednesday,DoS Slowloris - Attempted,xgboost,1846,130.0,0.0704
+cic2017,wednesday,Heartbleed,lightgbm,1,0.0,0.0
+cic2017,wednesday,Heartbleed,random_forest,1,0.0,0.0
+cic2017,wednesday,Heartbleed,xgboost,1,0.0,0.0

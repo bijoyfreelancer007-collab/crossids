@@ -1,0 +1,26 @@
+Label,flows,lightgbm,random_forest,xgboost
+BENIGN,59353486,0.1219,0.1118,0.1166
+DoS Hulk,1803160,0.0011,0.0008,0.0003
+DDoS-HOIC,1082293,0.0,0.0087,0.0
+FTP-BruteForce - Attempted,298874,0.0,0.0,0.0
+DDoS-LOIC-HTTP,289328,0.0016,0.0,0.0005
+Botnet Ares,142921,0.0012,0.0,0.0
+SSH-BruteForce,94197,0.0,0.0,0.0
+Infiltration - NMAP Portscan,89374,0.0045,0.0059,0.0025
+DoS GoldenEye,22560,0.0,0.0,0.0
+DoS Slowloris,8490,0.0051,0.0007,0.004
+DoS GoldenEye - Attempted,4301,0.0,0.0,0.0
+DDoS-LOIC-UDP,2527,0.9884,0.9999,0.9921
+DoS Slowloris - Attempted,2280,0.0004,0.0,0.0001
+Botnet Ares - Attempted,262,0.0,0.0,0.0
+DDoS-LOIC-UDP - Attempted,251,0.0,0.0,0.0
+Infiltration - Communication Victim Attacker,204,0.0098,0.0016,0.0131
+Web Attack - Brute Force - Attempted,137,0.1241,0.0,0.0049
+Web Attack - Brute Force,131,0.1603,0.0051,0.1807
+Web Attack - XSS,113,0.3068,0.3274,0.1209
+DoS Hulk - Attempted,86,0.0,0.0,0.0
+Infiltration - Dropbox Download,85,0.1529,0.1412,0.1059
+Web Attack - SQL,39,0.2308,0.0,0.0769
+Infiltration - Dropbox Download - Attempted,28,0.2024,0.1548,0.0952
+Web Attack - SQL - Attempted,14,0.1905,0.0,0.0476
+Web Attack - XSS - Attempted,4,0.25,0.0,0.25

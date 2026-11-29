@@ -1,0 +1,6 @@
+,mcc,mcc,recall,recall,precision,precision,f1,f1,fpr,fpr
+,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,
+lightgbm,0.99976,4e-05,0.99977,0.0001,0.99983,3e-05,0.9998,4e-05,3e-05,1e-05
+random_forest,0.99972,5e-05,0.99967,0.00012,0.99986,4e-05,0.99977,4e-05,3e-05,1e-05
+xgboost,0.99975,5e-05,0.99976,9e-05,0.99983,2e-05,0.9998,4e-05,3e-05,0.0

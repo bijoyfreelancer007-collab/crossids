@@ -1,0 +1,57 @@
+﻿test_matching passed
+Flows: 496,641   alerts: 2,309,917   tolerance: 1.0s
+
+Alert matching by signature tier:
+   tier  alerts  matched_to_a_flow  unmatched
+anomaly   17738              16610       1128
+   info    1456               1456          0
+  noise 2290717            2283035       7682
+ threat       6                  2          4
+
+Flows with at least one alert, by label (T1 threat; T2 threat or anomaly; T3 any):
+                       Label  flows  T1   T2     T3  T1_rate  T2_rate  T3_rate
+                      BENIGN 319120   0 5749  44632  0.00000  0.01802  0.13986
+                    DoS Hulk 158468   0 2177 158441  0.00000  0.01374  0.99983
+               DoS GoldenEye   7567   0   96   7558  0.00000  0.01269  0.99881
+               DoS Slowloris   3859   0  278    278  0.00000  0.07204  0.07204
+DoS Slowhttptest - Attempted   3368   0    1    421  0.00000  0.00030  0.12500
+   DoS Slowloris - Attempted   1847   0    1      4  0.00000  0.00054  0.00217
+            DoS Slowhttptest   1740   1   10    408  0.00057  0.00575  0.23448
+        DoS Hulk - Attempted    581   0   24     25  0.00000  0.04131  0.04303
+   DoS GoldenEye - Attempted     80   0    0      0  0.00000  0.00000  0.00000
+                  Heartbleed     11   1    1     11  0.09091  0.09091  1.00000
+
+Signatures on attack flows (top 25 by flows, noise tier left out):
+                       Label    tier  flows  alerts     sid                                                                                   signature
+                    DoS Hulk anomaly   2021    2021 2210044                                               SURICATA STREAM Packet with invalid timestamp
+                    DoS Hulk anomaly   1273    1273 2210046                                                    SURICATA STREAM SHUTDOWN RST invalid ack
+                    DoS Hulk anomaly   1273    1273 2210045                                                     SURICATA STREAM Packet with invalid ack
+               DoS Slowloris anomaly    278     278 2221035                                           SURICATA HTTP Request excessive header repetition
+                    DoS Hulk anomaly    128     128 2210010                                          SURICATA STREAM 3way handshake wrong seq wrong ack
+               DoS GoldenEye anomaly     96      96 2210044                                               SURICATA STREAM Packet with invalid timestamp
+               DoS GoldenEye anomaly     75      75 2210045                                                     SURICATA STREAM Packet with invalid ack
+               DoS GoldenEye anomaly     72      72 2210036                                                            SURICATA STREAM FIN2 invalid ack
+               DoS GoldenEye anomaly     72      72 2210035                                                     SURICATA STREAM FIN2 FIN with wrong seq
+        DoS Hulk - Attempted anomaly     24      24 2210044                                               SURICATA STREAM Packet with invalid timestamp
+            DoS Slowhttptest anomaly      9       9 2221036                                          SURICATA HTTP Response excessive header repetition
+               DoS GoldenEye anomaly      3       3 2210046                                                    SURICATA STREAM SHUTDOWN RST invalid ack
+            DoS Slowhttptest  threat      1       1 2014103               ET WEB_SERVER Unusually Fast HTTP Requests With Referer Url Matching DoS Tool
+DoS Slowhttptest - Attempted anomaly      1       1 2221036                                          SURICATA HTTP Response excessive header repetition
+   DoS Slowloris - Attempted anomaly      1       1 2221036                                          SURICATA HTTP Response excessive header repetition
+                  Heartbleed anomaly      1       2 2230014 SURICATA TLS invalid encrypted heartbeat encountered, possible exploit attempt (heartbleed)
+                  Heartbleed  threat      1       1 2018377   ET EXPLOIT Possible OpenSSL HeartBleed Large HeartBeat Response (Client Init Vuln Server)
+
+Most common non-noise signatures on BENIGN flows (top 10):
+   tier  flows  alerts     sid                                            signature
+anomaly   2883    7838 2221036   SURICATA HTTP Response excessive header repetition
+anomaly   1246    1329 2210016          SURICATA STREAM CLOSEWAIT FIN out of window
+anomaly    779     779 2210038                    SURICATA STREAM FIN out of window
+anomaly    342     531 2226001       SURICATA Kerberos 5 weak encryption parameters
+   info    294     294 2029340                        ET INFO TLS Handshake Failure
+anomaly    200     200 2260002 SURICATA Applayer Detect protocol only one direction
+anomaly    154     154 2210054            SURICATA STREAM excessive retransmissions
+   info    127     198 2027758                             ET DNS Query for .cc TLD
+   info    123     207 2027863               ET INFO Observed DNS Query to .biz TLD
+   info     88     157 2027757                             ET DNS Query for .to TLD
+
+MATCH_DONE

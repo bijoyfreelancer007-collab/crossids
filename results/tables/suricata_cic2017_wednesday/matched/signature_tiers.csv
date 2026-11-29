@@ -1,0 +1,73 @@
+sid,tier,signature
+2200070,anomaly,SURICATA FRAG IPv4 Fragmentation overlap
+2210002,anomaly,SURICATA STREAM 3way handshake right seq wrong ack evasion
+2210010,anomaly,SURICATA STREAM 3way handshake wrong seq wrong ack
+2210016,anomaly,SURICATA STREAM CLOSEWAIT FIN out of window
+2210020,anomaly,SURICATA STREAM ESTABLISHED packet out of window
+2210022,anomaly,SURICATA STREAM ESTABLISHED SYNACK resend
+2210029,anomaly,SURICATA STREAM ESTABLISHED invalid ack
+2210030,anomaly,SURICATA STREAM FIN invalid ack
+2210035,anomaly,SURICATA STREAM FIN2 FIN with wrong seq
+2210036,anomaly,SURICATA STREAM FIN2 invalid ack
+2210038,anomaly,SURICATA STREAM FIN out of window
+2210042,anomaly,SURICATA STREAM TIMEWAIT ACK with wrong seq
+2210044,anomaly,SURICATA STREAM Packet with invalid timestamp
+2210045,anomaly,SURICATA STREAM Packet with invalid ack
+2210046,anomaly,SURICATA STREAM SHUTDOWN RST invalid ack
+2210050,anomaly,SURICATA STREAM reassembly overlap with different data
+2210054,anomaly,SURICATA STREAM excessive retransmissions
+2210058,anomaly,SURICATA STREAM suspected RST injection
+2221004,anomaly,SURICATA HTTP invalid response chunk len
+2221010,anomaly,SURICATA HTTP unable to match response to request
+2221019,anomaly,SURICATA HTTP response buffer too long
+2221035,anomaly,SURICATA HTTP Request excessive header repetition
+2221036,anomaly,SURICATA HTTP Response excessive header repetition
+2221051,anomaly,SURICATA HTTP invalid Range header value
+2226001,anomaly,SURICATA Kerberos 5 weak encryption parameters
+2230014,anomaly,"SURICATA TLS invalid encrypted heartbeat encountered, possible exploit attempt (heartbleed)"
+2231001,anomaly,SURICATA QUIC error on data
+2260000,anomaly,SURICATA Applayer Mismatch protocol both directions
+2260001,anomaly,SURICATA Applayer Wrong direction first Data
+2260002,anomaly,SURICATA Applayer Detect protocol only one direction
+2011540,info,ET INFO OpenSSL Demo CA - Internet Widgits Pty (O)
+2013504,info,ET INFO GNU/Linux APT User-Agent Outbound likely related to package management
+2013659,info,ET INFO Self Signed SSL Certificate (SomeOrganizationalUnit)
+2014169,info,ET DNS Query for .su TLD (Soviet Union) Often Malware Related
+2016149,info,ET INFO Session Traversal Utilities for NAT (STUN Binding Request)
+2016150,info,ET INFO Session Traversal Utilities for NAT (STUN Binding Response)
+2016360,info,ET INFO JAVA - ClassID
+2016778,info,ET DNS Query to a *.pw domain - Likely Hostile
+2019401,info,ET INFO Vulnerable Java Version 1.8.x Detected
+2019512,info,ET INFO Possible IP Check api.ipify.org
+2025275,info,ET INFO Windows OS Submitting USB Metadata to Microsoft
+2027390,info,ET USER_AGENTS Microsoft Device Metadata Retrieval Client User-Agent
+2027757,info,ET DNS Query for .to TLD
+2027758,info,ET DNS Query for .cc TLD
+2027863,info,ET INFO Observed DNS Query to .biz TLD
+2029340,info,ET INFO TLS Handshake Failure
+2030113,info,ET INFO Observed iesnare/iovation Tracking Activity
+2032987,info,ET INFO HTTP Request to a *.tw domain
+2033077,info,ET INFO Session Traversal Utilities for NAT (STUN Binding Request On Non-Standard Low Port)
+2033078,info,ET INFO Session Traversal Utilities for NAT (STUN Binding Request On Non-Standard High Port)
+2035466,info,ET INFO Observed Discord Domain in DNS Lookup (discordapp .com)
+2035593,info,ET INFO DropBox User Content Domain (dl .dropboxusercontent .com in TLS SNI)
+2036860,info,ET INFO External IP Lookup Domain (freegeiop .net in DNS lookup)
+2047702,info,ET INFO External IP Lookup Domain (ipify .org) in DNS Lookup
+2047703,info,ET INFO External IP Address Lookup Domain (ipify .org) in TLS SNI
+2050736,info,ET INFO Tencent Cloud Storage Domain in DNS Lookup (myqcloud .com)
+2053892,info,ET INFO Suspicious Domain (polyfill .io) in DNS Lookup
+2053893,info,ET INFO Suspicious Domain (polyfill .io) in TLS SNI
+2063117,info,ET INFO Abused Hosting Domain in DNS Lookup (azurewebsites .net)
+2065070,info,ET INFO Observed RMM Domain in DNS Lookup (pubnub .com)
+2065081,info,ET INFO Observed RMM Domain in TLS SNI (pubnub .com)
+2067085,info,ET INFO NTLM Session Setup Request - Negotiate
+2067086,info,ET INFO NTLMv1 Session Setup Response - Challenge
+2067087,info,ET INFO NTLM Session Setup Request - Auth
+2071569,info,ET INFO Observed Telegram Domain in DNS Lookup (t .me)
+2071571,info,ET INFO Observed Telegram Domain in DNS Lookup (telegram .me)
+2100366,info,GPL ICMP PING *NIX
+2200074,noise,SURICATA TCPv4 invalid checksum
+2200078,noise,SURICATA UDPv6 invalid checksum
+2200121,noise,SURICATA Ethertype unknown
+2014103,threat,ET WEB_SERVER Unusually Fast HTTP Requests With Referer Url Matching DoS Tool
+2018377,threat,ET EXPLOIT Possible OpenSSL HeartBleed Large HeartBeat Response (Client Init Vuln Server)

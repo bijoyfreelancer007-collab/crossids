@@ -1,0 +1,6 @@
+Label,Src IP,Dst IP,flows
+DoS Hulk,172.16.0.1,192.168.10.50,158468
+DoS GoldenEye,172.16.0.1,192.168.10.50,7567
+DoS Slowloris,172.16.0.1,192.168.10.50,3859
+DoS Slowhttptest,172.16.0.1,192.168.10.50,1740
+Heartbleed,172.16.0.1,192.168.10.51,11

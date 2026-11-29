@@ -1,0 +1,11 @@
+Label,connections,Suricata T1on,Suricata T1,Suricata T2,Snort T1on,Snort T1,Snort T2
+BENIGN,212659,0,0,5823,0,632,4909
+DoS Hulk,14108,0,0,1983,0,14104,14108
+DoS GoldenEye,7494,0,0,96,0,0,1967
+DoS Slowhttptest - Attempted,3368,0,0,1,0,78,554
+DoS Slowloris,2093,0,0,278,0,78,82
+DoS Slowloris - Attempted,1846,0,0,1,0,15,15
+DoS Slowhttptest,1406,5,5,907,0,3,995
+DoS Hulk - Attempted,431,0,0,24,0,1,49
+DoS GoldenEye - Attempted,80,0,0,0,0,0,0
+Heartbleed,1,1,1,1,1,1,1

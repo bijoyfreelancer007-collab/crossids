@@ -1,0 +1,25 @@
+time,tier,src_ip,src_port,dst_ip,dst_port,proto,sid,signature,same_endpoints_exist
+13:04:48,anomaly,192.168.10.50,0,192.168.10.3,0,17,2200070,SURICATA FRAG IPv4 Fragmentation overlap,False
+13:17:50,anomaly,199.244.48.95,80,192.168.10.15,52468,6,2221010,SURICATA HTTP unable to match response to request,False
+13:23:43,anomaly,173.241.242.143,80,192.168.10.12,41756,6,2221010,SURICATA HTTP unable to match response to request,False
+13:23:43,anomaly,173.241.242.143,80,192.168.10.12,41670,6,2221010,SURICATA HTTP unable to match response to request,False
+13:25:06,anomaly,192.168.10.50,80,172.16.0.1,37650,6,2221036,SURICATA HTTP Response excessive header repetition,False
+13:25:13,anomaly,211.236.244.140,80,192.168.10.12,49030,6,2221010,SURICATA HTTP unable to match response to request,False
+13:28:19,anomaly,184.73.198.130,80,192.168.10.12,41692,6,2221010,SURICATA HTTP unable to match response to request,False
+13:28:20,anomaly,173.241.242.220,80,192.168.10.12,47410,6,2221010,SURICATA HTTP unable to match response to request,False
+13:28:35,anomaly,173.241.242.220,80,192.168.10.12,46934,6,2221010,SURICATA HTTP unable to match response to request,False
+13:32:02,anomaly,192.168.10.50,80,172.16.0.1,48686,6,2221036,SURICATA HTTP Response excessive header repetition,False
+14:31:18,anomaly,95.154.251.131,80,192.168.10.12,44308,6,2221010,SURICATA HTTP unable to match response to request,False
+14:31:18,anomaly,67.217.177.94,80,192.168.10.12,41394,6,2221010,SURICATA HTTP unable to match response to request,False
+15:20:19,anomaly,206.54.163.50,80,192.168.10.15,55922,6,2221004,SURICATA HTTP invalid response chunk len,False
+16:15:05,anomaly,107.21.249.145,80,192.168.10.5,52367,6,2221010,SURICATA HTTP unable to match response to request,False
+16:15:09,anomaly,173.241.242.143,80,192.168.10.5,52380,6,2221010,SURICATA HTTP unable to match response to request,False
+16:17:42,anomaly,173.241.242.143,80,192.168.10.5,52497,6,2221010,SURICATA HTTP unable to match response to request,False
+17:34:05,anomaly,199.233.57.19,80,192.168.10.8,58231,6,2221010,SURICATA HTTP unable to match response to request,False
+17:34:14,anomaly,173.241.242.143,80,192.168.10.8,58129,6,2221010,SURICATA HTTP unable to match response to request,False
+17:34:28,anomaly,199.233.57.19,80,192.168.10.8,58230,6,2221010,SURICATA HTTP unable to match response to request,False
+17:35:53,anomaly,199.233.57.19,80,192.168.10.8,58429,6,2221010,SURICATA HTTP unable to match response to request,False
+17:44:44,anomaly,204.154.111.107,80,192.168.10.8,59455,6,2221010,SURICATA HTTP unable to match response to request,False
+17:44:47,anomaly,199.244.51.48,80,192.168.10.8,59451,6,2221010,SURICATA HTTP unable to match response to request,False
+17:47:34,anomaly,169.55.70.227,80,192.168.10.8,59866,6,2221010,SURICATA HTTP unable to match response to request,False
+19:41:11,anomaly,199.233.57.19,80,192.168.10.14,58223,6,2221010,SURICATA HTTP unable to match response to request,False

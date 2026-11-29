@@ -1,0 +1,370 @@
+train,test,model,seed,Label,flows,flagged,rate
+cic2017,cic2017 (within),random_forest,1,BENIGN,274952,7,2.5e-05
+cic2017,cic2017 (within),random_forest,1,Botnet,221,221,1.0
+cic2017,cic2017 (within),random_forest,1,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),random_forest,1,DoS GoldenEye,2270,2268,0.999119
+cic2017,cic2017 (within),random_forest,1,DoS Hulk,29934,29934,1.0
+cic2017,cic2017 (within),random_forest,1,DoS Slowhttptest,522,522,1.0
+cic2017,cic2017 (within),random_forest,1,DoS Slowloris,1158,1156,0.998273
+cic2017,cic2017 (within),random_forest,1,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),random_forest,1,Heartbleed,3,3,1.0
+cic2017,cic2017 (within),random_forest,1,Infiltration,11,10,0.909091
+cic2017,cic2017 (within),random_forest,1,Infiltration - Portscan,1838,1830,0.995647
+cic2017,cic2017 (within),random_forest,1,Portscan,358,356,0.994413
+cic2017,cic2017 (within),random_forest,1,SSH-Patator,888,886,0.997748
+cic2017,cic2017 (within),random_forest,1,Web Attack - Brute Force,22,21,0.954545
+cic2017,cic2017 (within),random_forest,1,Web Attack - SQL Injection,4,1,0.25
+cic2017,cic2017 (within),random_forest,1,Web Attack - XSS,5,5,1.0
+cic2017,cic2017 (within),xgboost,1,BENIGN,274952,7,2.5e-05
+cic2017,cic2017 (within),xgboost,1,Botnet,221,221,1.0
+cic2017,cic2017 (within),xgboost,1,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),xgboost,1,DoS GoldenEye,2270,2269,0.999559
+cic2017,cic2017 (within),xgboost,1,DoS Hulk,29934,29934,1.0
+cic2017,cic2017 (within),xgboost,1,DoS Slowhttptest,522,522,1.0
+cic2017,cic2017 (within),xgboost,1,DoS Slowloris,1158,1157,0.999136
+cic2017,cic2017 (within),xgboost,1,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),xgboost,1,Heartbleed,3,2,0.666667
+cic2017,cic2017 (within),xgboost,1,Infiltration,11,11,1.0
+cic2017,cic2017 (within),xgboost,1,Infiltration - Portscan,1838,1833,0.99728
+cic2017,cic2017 (within),xgboost,1,Portscan,358,358,1.0
+cic2017,cic2017 (within),xgboost,1,SSH-Patator,888,887,0.998874
+cic2017,cic2017 (within),xgboost,1,Web Attack - Brute Force,22,21,0.954545
+cic2017,cic2017 (within),xgboost,1,Web Attack - SQL Injection,4,2,0.5
+cic2017,cic2017 (within),xgboost,1,Web Attack - XSS,5,5,1.0
+cic2017,cic2017 (within),lightgbm,1,BENIGN,274952,8,2.9e-05
+cic2017,cic2017 (within),lightgbm,1,Botnet,221,221,1.0
+cic2017,cic2017 (within),lightgbm,1,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),lightgbm,1,DoS GoldenEye,2270,2269,0.999559
+cic2017,cic2017 (within),lightgbm,1,DoS Hulk,29934,29934,1.0
+cic2017,cic2017 (within),lightgbm,1,DoS Slowhttptest,522,522,1.0
+cic2017,cic2017 (within),lightgbm,1,DoS Slowloris,1158,1157,0.999136
+cic2017,cic2017 (within),lightgbm,1,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),lightgbm,1,Heartbleed,3,2,0.666667
+cic2017,cic2017 (within),lightgbm,1,Infiltration,11,11,1.0
+cic2017,cic2017 (within),lightgbm,1,Infiltration - Portscan,1838,1830,0.995647
+cic2017,cic2017 (within),lightgbm,1,Portscan,358,357,0.997207
+cic2017,cic2017 (within),lightgbm,1,SSH-Patator,888,887,0.998874
+cic2017,cic2017 (within),lightgbm,1,Web Attack - Brute Force,22,21,0.954545
+cic2017,cic2017 (within),lightgbm,1,Web Attack - SQL Injection,4,2,0.5
+cic2017,cic2017 (within),lightgbm,1,Web Attack - XSS,5,4,0.8
+cic2017,cse2018,random_forest,1,BENIGN,59353486,82990,0.001398
+cic2017,cse2018,random_forest,1,Botnet Ares,142921,842,0.005891
+cic2017,cse2018,random_forest,1,Botnet Ares - Attempted,262,257,0.980916
+cic2017,cse2018,random_forest,1,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,random_forest,1,DDoS-LOIC-HTTP,289328,152839,0.528255
+cic2017,cse2018,random_forest,1,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,random_forest,1,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,random_forest,1,DoS GoldenEye,22560,734,0.032535
+cic2017,cse2018,random_forest,1,DoS GoldenEye - Attempted,4301,54,0.012555
+cic2017,cse2018,random_forest,1,DoS Hulk,1803160,0,0.0
+cic2017,cse2018,random_forest,1,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,random_forest,1,DoS Slowloris,8490,8317,0.979623
+cic2017,cse2018,random_forest,1,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,random_forest,1,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,random_forest,1,Infiltration - Communication Victim Attacker,204,35,0.171569
+cic2017,cse2018,random_forest,1,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,random_forest,1,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,random_forest,1,Infiltration - NMAP Portscan,89374,77063,0.862253
+cic2017,cse2018,random_forest,1,SSH-BruteForce,94197,0,0.0
+cic2017,cse2018,random_forest,1,Web Attack - Brute Force,131,0,0.0
+cic2017,cse2018,random_forest,1,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,random_forest,1,Web Attack - SQL,39,0,0.0
+cic2017,cse2018,random_forest,1,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,random_forest,1,Web Attack - XSS,113,106,0.938053
+cic2017,cse2018,random_forest,1,Web Attack - XSS - Attempted,4,0,0.0
+cic2017,cse2018,xgboost,1,BENIGN,59353486,77237,0.001301
+cic2017,cse2018,xgboost,1,Botnet Ares,142921,494,0.003456
+cic2017,cse2018,xgboost,1,Botnet Ares - Attempted,262,256,0.977099
+cic2017,cse2018,xgboost,1,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,xgboost,1,DDoS-LOIC-HTTP,289328,0,0.0
+cic2017,cse2018,xgboost,1,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,xgboost,1,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,xgboost,1,DoS GoldenEye,22560,11,0.000488
+cic2017,cse2018,xgboost,1,DoS GoldenEye - Attempted,4301,53,0.012323
+cic2017,cse2018,xgboost,1,DoS Hulk,1803160,22,1.2e-05
+cic2017,cse2018,xgboost,1,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,xgboost,1,DoS Slowloris,8490,8144,0.959246
+cic2017,cse2018,xgboost,1,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,xgboost,1,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,xgboost,1,Infiltration - Communication Victim Attacker,204,45,0.220588
+cic2017,cse2018,xgboost,1,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,xgboost,1,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,xgboost,1,Infiltration - NMAP Portscan,89374,76414,0.854991
+cic2017,cse2018,xgboost,1,SSH-BruteForce,94197,5,5.3e-05
+cic2017,cse2018,xgboost,1,Web Attack - Brute Force,131,0,0.0
+cic2017,cse2018,xgboost,1,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,xgboost,1,Web Attack - SQL,39,0,0.0
+cic2017,cse2018,xgboost,1,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,xgboost,1,Web Attack - XSS,113,107,0.946903
+cic2017,cse2018,xgboost,1,Web Attack - XSS - Attempted,4,0,0.0
+cic2017,cse2018,lightgbm,1,BENIGN,59353486,78587,0.001324
+cic2017,cse2018,lightgbm,1,Botnet Ares,142921,839,0.00587
+cic2017,cse2018,lightgbm,1,Botnet Ares - Attempted,262,247,0.942748
+cic2017,cse2018,lightgbm,1,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,lightgbm,1,DDoS-LOIC-HTTP,289328,247040,0.853841
+cic2017,cse2018,lightgbm,1,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,lightgbm,1,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,lightgbm,1,DoS GoldenEye,22560,107,0.004743
+cic2017,cse2018,lightgbm,1,DoS GoldenEye - Attempted,4301,53,0.012323
+cic2017,cse2018,lightgbm,1,DoS Hulk,1803160,10,6e-06
+cic2017,cse2018,lightgbm,1,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,lightgbm,1,DoS Slowloris,8490,8309,0.978681
+cic2017,cse2018,lightgbm,1,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,lightgbm,1,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,lightgbm,1,Infiltration - Communication Victim Attacker,204,36,0.176471
+cic2017,cse2018,lightgbm,1,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,lightgbm,1,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,lightgbm,1,Infiltration - NMAP Portscan,89374,76227,0.852899
+cic2017,cse2018,lightgbm,1,SSH-BruteForce,94197,351,0.003726
+cic2017,cse2018,lightgbm,1,Web Attack - Brute Force,131,31,0.236641
+cic2017,cse2018,lightgbm,1,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,lightgbm,1,Web Attack - SQL,39,0,0.0
+cic2017,cse2018,lightgbm,1,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,lightgbm,1,Web Attack - XSS,113,106,0.938053
+cic2017,cse2018,lightgbm,1,Web Attack - XSS - Attempted,4,0,0.0
+cic2017,cic2017 (within),random_forest,2,BENIGN,274870,3,1.1e-05
+cic2017,cic2017 (within),random_forest,2,Botnet,221,221,1.0
+cic2017,cic2017 (within),random_forest,2,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),random_forest,2,DoS GoldenEye,2270,2270,1.0
+cic2017,cic2017 (within),random_forest,2,DoS Hulk,29961,29960,0.999967
+cic2017,cic2017 (within),random_forest,2,DoS Slowhttptest,522,521,0.998084
+cic2017,cic2017 (within),random_forest,2,DoS Slowloris,1158,1155,0.997409
+cic2017,cic2017 (within),random_forest,2,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),random_forest,2,Heartbleed,3,3,1.0
+cic2017,cic2017 (within),random_forest,2,Infiltration,11,8,0.727273
+cic2017,cic2017 (within),random_forest,2,Infiltration - Portscan,1838,1833,0.99728
+cic2017,cic2017 (within),random_forest,2,Portscan,352,348,0.988636
+cic2017,cic2017 (within),random_forest,2,SSH-Patator,888,884,0.995495
+cic2017,cic2017 (within),random_forest,2,Web Attack - Brute Force,22,22,1.0
+cic2017,cic2017 (within),random_forest,2,Web Attack - SQL Injection,4,1,0.25
+cic2017,cic2017 (within),random_forest,2,Web Attack - XSS,5,5,1.0
+cic2017,cic2017 (within),xgboost,2,BENIGN,274870,7,2.5e-05
+cic2017,cic2017 (within),xgboost,2,Botnet,221,221,1.0
+cic2017,cic2017 (within),xgboost,2,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),xgboost,2,DoS GoldenEye,2270,2270,1.0
+cic2017,cic2017 (within),xgboost,2,DoS Hulk,29961,29961,1.0
+cic2017,cic2017 (within),xgboost,2,DoS Slowhttptest,522,522,1.0
+cic2017,cic2017 (within),xgboost,2,DoS Slowloris,1158,1157,0.999136
+cic2017,cic2017 (within),xgboost,2,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),xgboost,2,Heartbleed,3,2,0.666667
+cic2017,cic2017 (within),xgboost,2,Infiltration,11,8,0.727273
+cic2017,cic2017 (within),xgboost,2,Infiltration - Portscan,1838,1835,0.998368
+cic2017,cic2017 (within),xgboost,2,Portscan,352,351,0.997159
+cic2017,cic2017 (within),xgboost,2,SSH-Patator,888,885,0.996622
+cic2017,cic2017 (within),xgboost,2,Web Attack - Brute Force,22,22,1.0
+cic2017,cic2017 (within),xgboost,2,Web Attack - SQL Injection,4,2,0.5
+cic2017,cic2017 (within),xgboost,2,Web Attack - XSS,5,5,1.0
+cic2017,cic2017 (within),lightgbm,2,BENIGN,274870,8,2.9e-05
+cic2017,cic2017 (within),lightgbm,2,Botnet,221,221,1.0
+cic2017,cic2017 (within),lightgbm,2,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),lightgbm,2,DoS GoldenEye,2270,2270,1.0
+cic2017,cic2017 (within),lightgbm,2,DoS Hulk,29961,29961,1.0
+cic2017,cic2017 (within),lightgbm,2,DoS Slowhttptest,522,522,1.0
+cic2017,cic2017 (within),lightgbm,2,DoS Slowloris,1158,1157,0.999136
+cic2017,cic2017 (within),lightgbm,2,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),lightgbm,2,Heartbleed,3,2,0.666667
+cic2017,cic2017 (within),lightgbm,2,Infiltration,11,8,0.727273
+cic2017,cic2017 (within),lightgbm,2,Infiltration - Portscan,1838,1832,0.996736
+cic2017,cic2017 (within),lightgbm,2,Portscan,352,349,0.991477
+cic2017,cic2017 (within),lightgbm,2,SSH-Patator,888,885,0.996622
+cic2017,cic2017 (within),lightgbm,2,Web Attack - Brute Force,22,22,1.0
+cic2017,cic2017 (within),lightgbm,2,Web Attack - SQL Injection,4,4,1.0
+cic2017,cic2017 (within),lightgbm,2,Web Attack - XSS,5,5,1.0
+cic2017,cse2018,random_forest,2,BENIGN,59353486,86347,0.001455
+cic2017,cse2018,random_forest,2,Botnet Ares,142921,850,0.005947
+cic2017,cse2018,random_forest,2,Botnet Ares - Attempted,262,258,0.984733
+cic2017,cse2018,random_forest,2,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,random_forest,2,DDoS-LOIC-HTTP,289328,53799,0.185945
+cic2017,cse2018,random_forest,2,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,random_forest,2,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,random_forest,2,DoS GoldenEye,22560,639,0.028324
+cic2017,cse2018,random_forest,2,DoS GoldenEye - Attempted,4301,53,0.012323
+cic2017,cse2018,random_forest,2,DoS Hulk,1803160,0,0.0
+cic2017,cse2018,random_forest,2,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,random_forest,2,DoS Slowloris,8490,8300,0.977621
+cic2017,cse2018,random_forest,2,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,random_forest,2,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,random_forest,2,Infiltration - Communication Victim Attacker,204,35,0.171569
+cic2017,cse2018,random_forest,2,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,random_forest,2,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,random_forest,2,Infiltration - NMAP Portscan,89374,78168,0.874617
+cic2017,cse2018,random_forest,2,SSH-BruteForce,94197,0,0.0
+cic2017,cse2018,random_forest,2,Web Attack - Brute Force,131,0,0.0
+cic2017,cse2018,random_forest,2,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,random_forest,2,Web Attack - SQL,39,0,0.0
+cic2017,cse2018,random_forest,2,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,random_forest,2,Web Attack - XSS,113,106,0.938053
+cic2017,cse2018,random_forest,2,Web Attack - XSS - Attempted,4,0,0.0
+cic2017,cse2018,xgboost,2,BENIGN,59353486,80460,0.001356
+cic2017,cse2018,xgboost,2,Botnet Ares,142921,799,0.005591
+cic2017,cse2018,xgboost,2,Botnet Ares - Attempted,262,256,0.977099
+cic2017,cse2018,xgboost,2,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,xgboost,2,DDoS-LOIC-HTTP,289328,0,0.0
+cic2017,cse2018,xgboost,2,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,xgboost,2,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,xgboost,2,DoS GoldenEye,22560,8,0.000355
+cic2017,cse2018,xgboost,2,DoS GoldenEye - Attempted,4301,53,0.012323
+cic2017,cse2018,xgboost,2,DoS Hulk,1803160,35,1.9e-05
+cic2017,cse2018,xgboost,2,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,xgboost,2,DoS Slowloris,8490,8146,0.959482
+cic2017,cse2018,xgboost,2,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,xgboost,2,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,xgboost,2,Infiltration - Communication Victim Attacker,204,35,0.171569
+cic2017,cse2018,xgboost,2,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,xgboost,2,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,xgboost,2,Infiltration - NMAP Portscan,89374,76421,0.85507
+cic2017,cse2018,xgboost,2,SSH-BruteForce,94197,19,0.000202
+cic2017,cse2018,xgboost,2,Web Attack - Brute Force,131,34,0.259542
+cic2017,cse2018,xgboost,2,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,xgboost,2,Web Attack - SQL,39,0,0.0
+cic2017,cse2018,xgboost,2,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,xgboost,2,Web Attack - XSS,113,107,0.946903
+cic2017,cse2018,xgboost,2,Web Attack - XSS - Attempted,4,0,0.0
+cic2017,cse2018,lightgbm,2,BENIGN,59353486,73268,0.001234
+cic2017,cse2018,lightgbm,2,Botnet Ares,142921,817,0.005716
+cic2017,cse2018,lightgbm,2,Botnet Ares - Attempted,262,256,0.977099
+cic2017,cse2018,lightgbm,2,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,lightgbm,2,DDoS-LOIC-HTTP,289328,1519,0.00525
+cic2017,cse2018,lightgbm,2,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,lightgbm,2,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,lightgbm,2,DoS GoldenEye,22560,248,0.010993
+cic2017,cse2018,lightgbm,2,DoS GoldenEye - Attempted,4301,53,0.012323
+cic2017,cse2018,lightgbm,2,DoS Hulk,1803160,37,2.1e-05
+cic2017,cse2018,lightgbm,2,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,lightgbm,2,DoS Slowloris,8490,8226,0.968905
+cic2017,cse2018,lightgbm,2,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,lightgbm,2,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,lightgbm,2,Infiltration - Communication Victim Attacker,204,37,0.181373
+cic2017,cse2018,lightgbm,2,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,lightgbm,2,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,lightgbm,2,Infiltration - NMAP Portscan,89374,76077,0.851221
+cic2017,cse2018,lightgbm,2,SSH-BruteForce,94197,94186,0.999883
+cic2017,cse2018,lightgbm,2,Web Attack - Brute Force,131,3,0.022901
+cic2017,cse2018,lightgbm,2,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,lightgbm,2,Web Attack - SQL,39,0,0.0
+cic2017,cse2018,lightgbm,2,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,lightgbm,2,Web Attack - XSS,113,106,0.938053
+cic2017,cse2018,lightgbm,2,Web Attack - XSS - Attempted,4,0,0.0
+cic2017,cic2017 (within),random_forest,3,BENIGN,274747,12,4.4e-05
+cic2017,cic2017 (within),random_forest,3,Botnet,221,221,1.0
+cic2017,cic2017 (within),random_forest,3,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),random_forest,3,DoS GoldenEye,2270,2270,1.0
+cic2017,cic2017 (within),random_forest,3,DoS Hulk,30031,30029,0.999933
+cic2017,cic2017 (within),random_forest,3,DoS Slowhttptest,522,521,0.998084
+cic2017,cic2017 (within),random_forest,3,DoS Slowloris,1158,1158,1.0
+cic2017,cic2017 (within),random_forest,3,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),random_forest,3,Heartbleed,3,3,1.0
+cic2017,cic2017 (within),random_forest,3,Infiltration,11,8,0.727273
+cic2017,cic2017 (within),random_forest,3,Infiltration - Portscan,1838,1836,0.998912
+cic2017,cic2017 (within),random_forest,3,Portscan,354,347,0.980226
+cic2017,cic2017 (within),random_forest,3,SSH-Patator,888,887,0.998874
+cic2017,cic2017 (within),random_forest,3,Web Attack - Brute Force,22,21,0.954545
+cic2017,cic2017 (within),random_forest,3,Web Attack - SQL Injection,4,1,0.25
+cic2017,cic2017 (within),random_forest,3,Web Attack - XSS,5,5,1.0
+cic2017,cic2017 (within),xgboost,3,BENIGN,274747,11,4e-05
+cic2017,cic2017 (within),xgboost,3,Botnet,221,221,1.0
+cic2017,cic2017 (within),xgboost,3,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),xgboost,3,DoS GoldenEye,2270,2269,0.999559
+cic2017,cic2017 (within),xgboost,3,DoS Hulk,30031,30031,1.0
+cic2017,cic2017 (within),xgboost,3,DoS Slowhttptest,522,522,1.0
+cic2017,cic2017 (within),xgboost,3,DoS Slowloris,1158,1158,1.0
+cic2017,cic2017 (within),xgboost,3,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),xgboost,3,Heartbleed,3,2,0.666667
+cic2017,cic2017 (within),xgboost,3,Infiltration,11,8,0.727273
+cic2017,cic2017 (within),xgboost,3,Infiltration - Portscan,1838,1834,0.997824
+cic2017,cic2017 (within),xgboost,3,Portscan,354,350,0.988701
+cic2017,cic2017 (within),xgboost,3,SSH-Patator,888,887,0.998874
+cic2017,cic2017 (within),xgboost,3,Web Attack - Brute Force,22,21,0.954545
+cic2017,cic2017 (within),xgboost,3,Web Attack - SQL Injection,4,3,0.75
+cic2017,cic2017 (within),xgboost,3,Web Attack - XSS,5,5,1.0
+cic2017,cic2017 (within),lightgbm,3,BENIGN,274747,13,4.7e-05
+cic2017,cic2017 (within),lightgbm,3,Botnet,221,221,1.0
+cic2017,cic2017 (within),lightgbm,3,DDoS,28543,28543,1.0
+cic2017,cic2017 (within),lightgbm,3,DoS GoldenEye,2270,2270,1.0
+cic2017,cic2017 (within),lightgbm,3,DoS Hulk,30031,30031,1.0
+cic2017,cic2017 (within),lightgbm,3,DoS Slowhttptest,522,522,1.0
+cic2017,cic2017 (within),lightgbm,3,DoS Slowloris,1158,1158,1.0
+cic2017,cic2017 (within),lightgbm,3,FTP-Patator,1192,1192,1.0
+cic2017,cic2017 (within),lightgbm,3,Heartbleed,3,3,1.0
+cic2017,cic2017 (within),lightgbm,3,Infiltration,11,8,0.727273
+cic2017,cic2017 (within),lightgbm,3,Infiltration - Portscan,1838,1835,0.998368
+cic2017,cic2017 (within),lightgbm,3,Portscan,354,352,0.99435
+cic2017,cic2017 (within),lightgbm,3,SSH-Patator,888,887,0.998874
+cic2017,cic2017 (within),lightgbm,3,Web Attack - Brute Force,22,21,0.954545
+cic2017,cic2017 (within),lightgbm,3,Web Attack - SQL Injection,4,3,0.75
+cic2017,cic2017 (within),lightgbm,3,Web Attack - XSS,5,5,1.0
+cic2017,cse2018,random_forest,3,BENIGN,59353486,88356,0.001489
+cic2017,cse2018,random_forest,3,Botnet Ares,142921,844,0.005905
+cic2017,cse2018,random_forest,3,Botnet Ares - Attempted,262,257,0.980916
+cic2017,cse2018,random_forest,3,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,random_forest,3,DDoS-LOIC-HTTP,289328,0,0.0
+cic2017,cse2018,random_forest,3,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,random_forest,3,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,random_forest,3,DoS GoldenEye,22560,642,0.028457
+cic2017,cse2018,random_forest,3,DoS GoldenEye - Attempted,4301,53,0.012323
+cic2017,cse2018,random_forest,3,DoS Hulk,1803160,4,2e-06
+cic2017,cse2018,random_forest,3,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,random_forest,3,DoS Slowloris,8490,8261,0.973027
+cic2017,cse2018,random_forest,3,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,random_forest,3,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,random_forest,3,Infiltration - Communication Victim Attacker,204,35,0.171569
+cic2017,cse2018,random_forest,3,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,random_forest,3,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,random_forest,3,Infiltration - NMAP Portscan,89374,78216,0.875154
+cic2017,cse2018,random_forest,3,SSH-BruteForce,94197,0,0.0
+cic2017,cse2018,random_forest,3,Web Attack - Brute Force,131,0,0.0
+cic2017,cse2018,random_forest,3,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,random_forest,3,Web Attack - SQL,39,0,0.0
+cic2017,cse2018,random_forest,3,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,random_forest,3,Web Attack - XSS,113,106,0.938053
+cic2017,cse2018,random_forest,3,Web Attack - XSS - Attempted,4,0,0.0
+cic2017,cse2018,xgboost,3,BENIGN,59353486,83951,0.001414
+cic2017,cse2018,xgboost,3,Botnet Ares,142921,838,0.005863
+cic2017,cse2018,xgboost,3,Botnet Ares - Attempted,262,256,0.977099
+cic2017,cse2018,xgboost,3,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,xgboost,3,DDoS-LOIC-HTTP,289328,0,0.0
+cic2017,cse2018,xgboost,3,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,xgboost,3,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,xgboost,3,DoS GoldenEye,22560,2,8.9e-05
+cic2017,cse2018,xgboost,3,DoS GoldenEye - Attempted,4301,53,0.012323
+cic2017,cse2018,xgboost,3,DoS Hulk,1803160,38,2.1e-05
+cic2017,cse2018,xgboost,3,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,xgboost,3,DoS Slowloris,8490,8145,0.959364
+cic2017,cse2018,xgboost,3,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,xgboost,3,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,xgboost,3,Infiltration - Communication Victim Attacker,204,36,0.176471
+cic2017,cse2018,xgboost,3,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,xgboost,3,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,xgboost,3,Infiltration - NMAP Portscan,89374,75987,0.850214
+cic2017,cse2018,xgboost,3,SSH-BruteForce,94197,65004,0.690086
+cic2017,cse2018,xgboost,3,Web Attack - Brute Force,131,34,0.259542
+cic2017,cse2018,xgboost,3,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,xgboost,3,Web Attack - SQL,39,1,0.025641
+cic2017,cse2018,xgboost,3,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,xgboost,3,Web Attack - XSS,113,107,0.946903
+cic2017,cse2018,xgboost,3,Web Attack - XSS - Attempted,4,0,0.0
+cic2017,cse2018,lightgbm,3,BENIGN,59353486,85577,0.001442
+cic2017,cse2018,lightgbm,3,Botnet Ares,142921,846,0.005919
+cic2017,cse2018,lightgbm,3,Botnet Ares - Attempted,262,256,0.977099
+cic2017,cse2018,lightgbm,3,DDoS-HOIC,1082293,0,0.0
+cic2017,cse2018,lightgbm,3,DDoS-LOIC-HTTP,289328,224713,0.776672
+cic2017,cse2018,lightgbm,3,DDoS-LOIC-UDP,2527,0,0.0
+cic2017,cse2018,lightgbm,3,DDoS-LOIC-UDP - Attempted,251,0,0.0
+cic2017,cse2018,lightgbm,3,DoS GoldenEye,22560,341,0.015115
+cic2017,cse2018,lightgbm,3,DoS GoldenEye - Attempted,4301,53,0.012323
+cic2017,cse2018,lightgbm,3,DoS Hulk,1803160,24,1.3e-05
+cic2017,cse2018,lightgbm,3,DoS Hulk - Attempted,86,58,0.674419
+cic2017,cse2018,lightgbm,3,DoS Slowloris,8490,8312,0.979034
+cic2017,cse2018,lightgbm,3,DoS Slowloris - Attempted,2280,0,0.0
+cic2017,cse2018,lightgbm,3,FTP-BruteForce - Attempted,298874,298874,1.0
+cic2017,cse2018,lightgbm,3,Infiltration - Communication Victim Attacker,204,37,0.181373
+cic2017,cse2018,lightgbm,3,Infiltration - Dropbox Download,85,0,0.0
+cic2017,cse2018,lightgbm,3,Infiltration - Dropbox Download - Attempted,28,0,0.0
+cic2017,cse2018,lightgbm,3,Infiltration - NMAP Portscan,89374,75962,0.849934
+cic2017,cse2018,lightgbm,3,SSH-BruteForce,94197,93890,0.996741
+cic2017,cse2018,lightgbm,3,Web Attack - Brute Force,131,0,0.0
+cic2017,cse2018,lightgbm,3,Web Attack - Brute Force - Attempted,137,0,0.0
+cic2017,cse2018,lightgbm,3,Web Attack - SQL,39,1,0.025641
+cic2017,cse2018,lightgbm,3,Web Attack - SQL - Attempted,14,0,0.0
+cic2017,cse2018,lightgbm,3,Web Attack - XSS,113,106,0.938053
+cic2017,cse2018,lightgbm,3,Web Attack - XSS - Attempted,4,0,0.0

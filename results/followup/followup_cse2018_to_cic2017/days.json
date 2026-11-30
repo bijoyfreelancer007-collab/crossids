@@ -1,0 +1,44 @@
+{
+ "order": [
+  "monday",
+  "tuesday",
+  "wednesday",
+  "thursday",
+  "friday"
+ ],
+ "cuts": {
+  "1": {
+   "early": [
+    "monday"
+   ],
+   "late": [
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday"
+   ]
+  },
+  "3": {
+   "early": [
+    "monday",
+    "tuesday",
+    "wednesday"
+   ],
+   "late": [
+    "thursday",
+    "friday"
+   ]
+  },
+  "4": {
+   "early": [
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday"
+   ],
+   "late": [
+    "friday"
+   ]
+  }
+ }
+}

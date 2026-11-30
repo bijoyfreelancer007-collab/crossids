@@ -1,0 +1,17 @@
+comparison,meaning,metric,model,n_pairs,mean_diff,wilcoxon_p,a_better_in
+within_flow - within_conn,flow-level split vs connection-disjoint split,mcc,lightgbm,5,4e-05,0.8125,3
+within_flow - within_conn,flow-level split vs connection-disjoint split,mcc,random_forest,5,0.0001,0.125,4
+within_flow - within_conn,flow-level split vs connection-disjoint split,mcc,xgboost,5,0.00013,0.3125,4
+within_flow - within_conn,flow-level split vs connection-disjoint split,mcc,pooled,15,9e-05,0.10699,11
+within_flow - within_conn,flow-level split vs connection-disjoint split,roc_auc,lightgbm,5,0.0,0.0625,5
+within_flow - within_conn,flow-level split vs connection-disjoint split,roc_auc,random_forest,5,1e-05,0.0625,5
+within_flow - within_conn,flow-level split vs connection-disjoint split,roc_auc,xgboost,5,0.0,0.0625,5
+within_flow - within_conn,flow-level split vs connection-disjoint split,roc_auc,pooled,15,0.0,6e-05,15
+within_conn - cross_cic2017,within vs cross on identical test flows,mcc,lightgbm,5,0.76813,0.0625,5
+within_conn - cross_cic2017,within vs cross on identical test flows,mcc,random_forest,5,0.84633,0.0625,5
+within_conn - cross_cic2017,within vs cross on identical test flows,mcc,xgboost,5,0.88723,0.0625,5
+within_conn - cross_cic2017,within vs cross on identical test flows,mcc,pooled,15,0.8339,6e-05,15
+within_conn - cross_cic2017,within vs cross on identical test flows,roc_auc,lightgbm,5,0.48858,0.0625,5
+within_conn - cross_cic2017,within vs cross on identical test flows,roc_auc,random_forest,5,0.36873,0.0625,5
+within_conn - cross_cic2017,within vs cross on identical test flows,roc_auc,xgboost,5,0.48621,0.0625,5
+within_conn - cross_cic2017,within vs cross on identical test flows,roc_auc,pooled,15,0.44784,6e-05,15

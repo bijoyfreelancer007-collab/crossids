@@ -1,0 +1,31 @@
+dir,label,lightgbm,random_forest,xgboost,n_test
+cic2017_to_cse2018,ALL,0.519,0.628,0.51,334374.767
+cic2017_to_cse2018,Botnet Ares,0.89,0.985,0.914,13611.0
+cic2017_to_cse2018,DDoS-HOIC,0.339,0.739,0.258,101622.0
+cic2017_to_cse2018,DDoS-LOIC-HTTP,0.998,0.999,0.989,27389.0
+cic2017_to_cse2018,DDoS-LOIC-UDP,0.897,0.97,0.858,243.0
+cic2017_to_cse2018,DoS GoldenEye,0.862,0.909,0.879,2072.0
+cic2017_to_cse2018,DoS Hulk,0.463,0.443,0.493,172353.0
+cic2017_to_cse2018,DoS Slowloris,1.0,1.0,1.0,933.0
+cic2017_to_cse2018,Infiltration - Dropbox Download,0.441,0.421,0.416,4.0
+cic2017_to_cse2018,Infiltration - NMAP Portscan,0.99,0.969,0.988,6997.767
+cic2017_to_cse2018,SSH-BruteForce,0.999,0.998,0.997,9119.0
+cic2017_to_cse2018,Web Attack - Brute Force,0.998,0.998,0.998,11.0
+cic2017_to_cse2018,Web Attack - SQL,0.934,0.998,0.901,5.0
+cic2017_to_cse2018,Web Attack - XSS,0.999,0.999,0.999,15.0
+cse2018_to_cic2017,ALL,0.981,0.932,0.985,475029.533
+cse2018_to_cic2017,Botnet,0.978,0.794,0.984,699.0
+cse2018_to_cic2017,DDoS,0.966,0.971,0.977,90183.0
+cse2018_to_cic2017,DoS GoldenEye,0.988,0.955,0.993,7177.0
+cse2018_to_cic2017,DoS Hulk,0.989,0.892,0.99,149842.0
+cse2018_to_cic2017,DoS Slowhttptest,0.969,0.982,0.959,1659.0
+cse2018_to_cic2017,DoS Slowloris,0.99,1.0,0.99,3604.0
+cse2018_to_cic2017,FTP-Patator,0.727,0.625,0.822,3782.0
+cse2018_to_cic2017,Heartbleed,0.971,0.755,0.968,11.0
+cse2018_to_cic2017,Infiltration,0.971,0.911,0.973,36.0
+cse2018_to_cic2017,Infiltration - Portscan,0.994,0.916,0.988,68070.767
+cse2018_to_cic2017,Portscan,0.982,0.967,0.987,147062.767
+cse2018_to_cic2017,SSH-Patator,0.967,0.711,0.963,2802.0
+cse2018_to_cic2017,Web Attack - Brute Force,0.985,0.961,0.98,70.0
+cse2018_to_cic2017,Web Attack - SQL Injection,0.982,0.965,0.985,13.0
+cse2018_to_cic2017,Web Attack - XSS,0.986,0.99,0.983,18.0

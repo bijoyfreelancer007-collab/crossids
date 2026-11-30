@@ -104,7 +104,34 @@ def test_robust():
         assert "31 runs already done, 1 to do" in r3.stdout, r3.stdout[-1500:]
 
 
+def test_features_like_and_conditions():
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        make(tmp / "a", 3000, 0.0, 1)
+        make(tmp / "b", 1200, -1.0, 2)
+        make(tmp / "c", 300, 0.0, 3)
+        drop = robust.feature_names(tmp / "a")[-1]                # a third dataset without one feature
+        for f in (tmp / "c").glob("*.parquet"):
+            pd.read_parquet(f).drop(columns=[drop]).to_parquet(f, index=False)
+        r = subprocess.run([sys.executable, "-W", "ignore", "-m", "crossids.robust",
+                            "--train", f"a={tmp / 'a'}", "--test", f"b={tmp / 'b'}", "--out", str(tmp / "out"),
+                            "--seeds", "1", "2", "--curve", "200", "--temporal-n", "100", "--benign-cap", "2000",
+                            "--attack-cap", "500", "--jobs", "2", "--models", "lightgbm", "--pool-frac", "0.3",
+                            "--boot", "20", "--features-like", str(tmp / "c"), "--conditions", "source", "fewshot_200"],
+                           capture_output=True, text=True)
+        assert r.returncode == 0, r.stdout[-2000:] + r.stderr[-3000:]
+        out = tmp / "out"
+        cfg = json.loads((out / "cache_config.json").read_text())
+        assert drop not in cfg["features"] and len(cfg["features"]) == len(robust.feature_names(tmp / "a")) - 1
+        runs = sorted(p.name for p in (out / "runs").glob("*_seed*.parquet"))
+        assert runs == ["fewshot_200_seed1.parquet", "fewshot_200_seed2.parquet",
+                        "source_seed1.parquet", "source_seed2.parquet"], runs
+        conds = set(pd.read_csv(out / "overall_by_seed.csv")["condition"])
+        assert conds == {"source", "fewshot_200", "source_thr_200", "source_thr_t100"}, conds
+
+
 if __name__ == "__main__":
     test_histogram_metrics()
     test_robust()
+    test_features_like_and_conditions()
     print("test_robust passed")

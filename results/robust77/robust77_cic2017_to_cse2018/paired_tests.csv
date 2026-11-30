@@ -1,0 +1,25 @@
+comparison,meaning,eval_days,metric,model,n_pairs,mean_diff,ci_lo,ci_hi,wilcoxon_p,a_better_in
+source_thr_1000 - source,re-tuning the threshold on target labels,all,mcc,lightgbm,10,0.07993,0.05693,0.10473,0.00195,10
+source_thr_1000 - source,re-tuning the threshold on target labels,all,mcc,random_forest,10,0.16185,0.12236,0.20007,0.00195,10
+source_thr_1000 - source,re-tuning the threshold on target labels,all,mcc,xgboost,10,0.06515,0.04184,0.08704,0.00391,9
+source_thr_1000 - source,re-tuning the threshold on target labels,all,mcc,pooled,30,0.10231,0.08079,0.12628,0.0,29
+source_thr_1000 - source,re-tuning the threshold on target labels,all,roc_auc,lightgbm,10,0.0,0.0,0.0,,0
+source_thr_1000 - source,re-tuning the threshold on target labels,all,roc_auc,random_forest,10,0.0,0.0,0.0,,0
+source_thr_1000 - source,re-tuning the threshold on target labels,all,roc_auc,xgboost,10,0.0,0.0,0.0,,0
+source_thr_1000 - source,re-tuning the threshold on target labels,all,roc_auc,pooled,30,0.0,0.0,0.0,,0
+fewshot_1000 - source_thr_1000,retraining with labels vs threshold only,all,mcc,lightgbm,10,0.68298,0.67292,0.69441,0.00195,10
+fewshot_1000 - source_thr_1000,retraining with labels vs threshold only,all,mcc,random_forest,10,0.62446,0.60341,0.64425,0.00195,10
+fewshot_1000 - source_thr_1000,retraining with labels vs threshold only,all,mcc,xgboost,10,0.80773,0.78819,0.82943,0.00195,10
+fewshot_1000 - source_thr_1000,retraining with labels vs threshold only,all,mcc,pooled,30,0.70506,0.67538,0.73427,0.0,30
+fewshot_1000 - source_thr_1000,retraining with labels vs threshold only,all,roc_auc,lightgbm,10,0.50609,0.47136,0.53557,0.00195,10
+fewshot_1000 - source_thr_1000,retraining with labels vs threshold only,all,roc_auc,random_forest,10,0.37396,0.35689,0.39044,0.00195,10
+fewshot_1000 - source_thr_1000,retraining with labels vs threshold only,all,roc_auc,xgboost,10,0.52072,0.50774,0.53316,0.00195,10
+fewshot_1000 - source_thr_1000,retraining with labels vs threshold only,all,roc_auc,pooled,30,0.46692,0.43842,0.49245,0.0,30
+fewshot_1000 - source,few-shot gain,all,mcc,lightgbm,10,0.76291,0.7401,0.78496,0.00195,10
+fewshot_1000 - source,few-shot gain,all,mcc,random_forest,10,0.78631,0.75805,0.81254,0.00195,10
+fewshot_1000 - source,few-shot gain,all,mcc,xgboost,10,0.87287,0.8665,0.87858,0.00195,10
+fewshot_1000 - source,few-shot gain,all,mcc,pooled,30,0.80737,0.78606,0.82882,0.0,30
+fewshot_1000 - source,few-shot gain,all,roc_auc,lightgbm,10,0.50609,0.47195,0.53488,0.00195,10
+fewshot_1000 - source,few-shot gain,all,roc_auc,random_forest,10,0.37396,0.35761,0.39029,0.00195,10
+fewshot_1000 - source,few-shot gain,all,roc_auc,xgboost,10,0.52072,0.50834,0.53301,0.00195,10
+fewshot_1000 - source,few-shot gain,all,roc_auc,pooled,30,0.46692,0.43995,0.49307,0.0,30

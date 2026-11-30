@@ -1,0 +1,200 @@
+seed,draw,Label,n
+1,rand,BENIGN,939
+1,rand,DoS Hulk,35
+1,rand,DDoS-HOIC,13
+1,rand,DDoS-LOIC-HTTP,5
+1,rand,SSH-BruteForce,4
+1,rand,Botnet Ares,2
+1,rand,Infiltration - NMAP Portscan,1
+1,rand,DoS Slowloris,1
+1,c3,BENIGN,877
+1,c3,DoS Hulk,117
+1,c3,SSH-BruteForce,5
+1,c3,DoS GoldenEye,1
+1,cm3,BENIGN,877
+1,cm3,DoS Hulk,117
+1,cm3,SSH-BruteForce,5
+1,cm3,DoS GoldenEye,1
+1,c5,BENIGN,889
+1,c5,DoS Hulk,55
+1,c5,DDoS-HOIC,39
+1,c5,DDoS-LOIC-HTTP,13
+1,c5,SSH-BruteForce,3
+1,c5,DoS GoldenEye,1
+1,cm5,BENIGN,889
+1,cm5,DoS Hulk,55
+1,cm5,DDoS-HOIC,39
+1,cm5,DDoS-LOIC-HTTP,13
+1,cm5,SSH-BruteForce,3
+1,cm5,DoS GoldenEye,1
+1,c8,BENIGN,923
+1,c8,DoS Hulk,51
+1,c8,DDoS-HOIC,15
+1,c8,DDoS-LOIC-HTTP,6
+1,c8,SSH-BruteForce,2
+1,c8,Infiltration - NMAP Portscan,1
+1,c8,DoS Slowloris,1
+1,c8,DoS GoldenEye,1
+1,cm8,BENIGN,923
+1,cm8,DoS Hulk,51
+1,cm8,DDoS-HOIC,15
+1,cm8,DDoS-LOIC-HTTP,6
+1,cm8,SSH-BruteForce,2
+1,cm8,Infiltration - NMAP Portscan,1
+1,cm8,DoS Slowloris,1
+1,cm8,DoS GoldenEye,1
+2,rand,BENIGN,939
+2,rand,DoS Hulk,30
+2,rand,DDoS-HOIC,21
+2,rand,Botnet Ares,4
+2,rand,DDoS-LOIC-HTTP,4
+2,rand,SSH-BruteForce,1
+2,rand,Infiltration - NMAP Portscan,1
+2,c3,BENIGN,884
+2,c3,DoS Hulk,107
+2,c3,SSH-BruteForce,7
+2,c3,DoS Slowloris,1
+2,c3,DoS GoldenEye,1
+2,cm3,BENIGN,884
+2,cm3,DoS Hulk,107
+2,cm3,SSH-BruteForce,7
+2,cm3,DoS GoldenEye,1
+2,cm3,DoS Slowloris,1
+2,c5,BENIGN,898
+2,c5,DoS Hulk,55
+2,c5,DDoS-HOIC,34
+2,c5,DDoS-LOIC-HTTP,9
+2,c5,SSH-BruteForce,3
+2,c5,DoS Slowloris,1
+2,cm5,BENIGN,898
+2,cm5,DoS Hulk,55
+2,cm5,DDoS-HOIC,34
+2,cm5,DDoS-LOIC-HTTP,9
+2,cm5,SSH-BruteForce,3
+2,cm5,DoS Slowloris,1
+2,c8,BENIGN,936
+2,c8,DoS Hulk,35
+2,c8,DDoS-HOIC,22
+2,c8,DDoS-LOIC-HTTP,4
+2,c8,Infiltration - NMAP Portscan,3
+2,cm8,BENIGN,936
+2,cm8,DoS Hulk,35
+2,cm8,DDoS-HOIC,22
+2,cm8,DDoS-LOIC-HTTP,4
+2,cm8,Infiltration - NMAP Portscan,3
+3,rand,BENIGN,946
+3,rand,DDoS-HOIC,26
+3,rand,DoS Hulk,25
+3,rand,SSH-BruteForce,2
+3,rand,DDoS-LOIC-HTTP,1
+3,c3,BENIGN,896
+3,c3,DoS Hulk,96
+3,c3,SSH-BruteForce,7
+3,c3,DoS GoldenEye,1
+3,cm3,BENIGN,896
+3,cm3,DoS Hulk,96
+3,cm3,SSH-BruteForce,7
+3,cm3,DoS GoldenEye,1
+3,c5,BENIGN,921
+3,c5,DoS Hulk,40
+3,c5,DDoS-HOIC,28
+3,c5,DDoS-LOIC-HTTP,10
+3,c5,SSH-BruteForce,1
+3,cm5,BENIGN,921
+3,cm5,DoS Hulk,40
+3,cm5,DDoS-HOIC,28
+3,cm5,DDoS-LOIC-HTTP,10
+3,cm5,SSH-BruteForce,1
+3,c8,BENIGN,932
+3,c8,DoS Hulk,33
+3,c8,DDoS-HOIC,23
+3,c8,DDoS-LOIC-HTTP,7
+3,c8,SSH-BruteForce,2
+3,c8,Infiltration - NMAP Portscan,1
+3,c8,DoS Slowloris,1
+3,c8,DoS GoldenEye,1
+3,cm8,BENIGN,932
+3,cm8,DoS Hulk,33
+3,cm8,DDoS-HOIC,23
+3,cm8,DDoS-LOIC-HTTP,7
+3,cm8,SSH-BruteForce,2
+3,cm8,DoS Slowloris,1
+3,cm8,DoS GoldenEye,1
+3,cm8,Infiltration - NMAP Portscan,1
+4,rand,BENIGN,946
+4,rand,DoS Hulk,27
+4,rand,DDoS-HOIC,17
+4,rand,DDoS-LOIC-HTTP,4
+4,rand,SSH-BruteForce,3
+4,rand,Botnet Ares,2
+4,rand,Infiltration - NMAP Portscan,1
+4,c3,BENIGN,895
+4,c3,DoS Hulk,95
+4,c3,SSH-BruteForce,7
+4,c3,DoS GoldenEye,3
+4,cm3,BENIGN,895
+4,cm3,DoS Hulk,95
+4,cm3,SSH-BruteForce,7
+4,cm3,DoS GoldenEye,3
+4,c5,BENIGN,897
+4,c5,DoS Hulk,54
+4,c5,DDoS-HOIC,36
+4,c5,DDoS-LOIC-HTTP,9
+4,c5,SSH-BruteForce,3
+4,c5,DoS GoldenEye,1
+4,cm5,BENIGN,897
+4,cm5,DoS Hulk,54
+4,cm5,DDoS-HOIC,36
+4,cm5,DDoS-LOIC-HTTP,9
+4,cm5,SSH-BruteForce,3
+4,cm5,DoS GoldenEye,1
+4,c8,BENIGN,923
+4,c8,DoS Hulk,37
+4,c8,DDoS-HOIC,29
+4,c8,DDoS-LOIC-HTTP,7
+4,c8,SSH-BruteForce,2
+4,c8,Infiltration - NMAP Portscan,1
+4,c8,DoS Slowloris,1
+4,cm8,BENIGN,923
+4,cm8,DoS Hulk,37
+4,cm8,DDoS-HOIC,29
+4,cm8,DDoS-LOIC-HTTP,7
+4,cm8,SSH-BruteForce,2
+4,cm8,DoS Slowloris,1
+4,cm8,Infiltration - NMAP Portscan,1
+5,rand,BENIGN,952
+5,rand,DoS Hulk,26
+5,rand,DDoS-HOIC,12
+5,rand,DDoS-LOIC-HTTP,4
+5,rand,Botnet Ares,3
+5,rand,SSH-BruteForce,3
+5,c3,BENIGN,878
+5,c3,DoS Hulk,117
+5,c3,SSH-BruteForce,5
+5,cm3,BENIGN,878
+5,cm3,DoS Hulk,117
+5,cm3,SSH-BruteForce,5
+5,c5,BENIGN,908
+5,c5,DoS Hulk,51
+5,c5,DDoS-HOIC,30
+5,c5,DDoS-LOIC-HTTP,8
+5,c5,SSH-BruteForce,3
+5,cm5,BENIGN,908
+5,cm5,DoS Hulk,51
+5,cm5,DDoS-HOIC,30
+5,cm5,DDoS-LOIC-HTTP,8
+5,cm5,SSH-BruteForce,3
+5,c8,BENIGN,928
+5,c8,DoS Hulk,48
+5,c8,DDoS-HOIC,18
+5,c8,DDoS-LOIC-HTTP,2
+5,c8,SSH-BruteForce,2
+5,c8,DoS GoldenEye,1
+5,c8,DoS Slowloris,1
+5,cm8,BENIGN,928
+5,cm8,DoS Hulk,48
+5,cm8,DDoS-HOIC,18
+5,cm8,DDoS-LOIC-HTTP,2
+5,cm8,SSH-BruteForce,2
+5,cm8,DoS GoldenEye,1
+5,cm8,DoS Slowloris,1

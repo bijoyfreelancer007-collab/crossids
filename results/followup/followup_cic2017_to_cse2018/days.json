@@ -1,0 +1,64 @@
+{
+ "order": [
+  "wednesday-14-02-2018",
+  "thursday-15-02-2018",
+  "friday-16-02-2018",
+  "tuesday-20-02-2018",
+  "wednesday-21-02-2018",
+  "friday-23-02-2018",
+  "thursday-22-02-2018",
+  "wednesday-28-02-2018",
+  "thursday-01-03-2018",
+  "friday-02-03-2018"
+ ],
+ "cuts": {
+  "3": {
+   "early": [
+    "wednesday-14-02-2018",
+    "thursday-15-02-2018",
+    "friday-16-02-2018"
+   ],
+   "late": [
+    "tuesday-20-02-2018",
+    "wednesday-21-02-2018",
+    "friday-23-02-2018",
+    "thursday-22-02-2018",
+    "wednesday-28-02-2018",
+    "thursday-01-03-2018",
+    "friday-02-03-2018"
+   ]
+  },
+  "5": {
+   "early": [
+    "wednesday-14-02-2018",
+    "thursday-15-02-2018",
+    "friday-16-02-2018",
+    "tuesday-20-02-2018",
+    "wednesday-21-02-2018"
+   ],
+   "late": [
+    "friday-23-02-2018",
+    "thursday-22-02-2018",
+    "wednesday-28-02-2018",
+    "thursday-01-03-2018",
+    "friday-02-03-2018"
+   ]
+  },
+  "8": {
+   "early": [
+    "wednesday-14-02-2018",
+    "thursday-15-02-2018",
+    "friday-16-02-2018",
+    "tuesday-20-02-2018",
+    "wednesday-21-02-2018",
+    "friday-23-02-2018",
+    "thursday-22-02-2018",
+    "wednesday-28-02-2018"
+   ],
+   "late": [
+    "thursday-01-03-2018",
+    "friday-02-03-2018"
+   ]
+  }
+ }
+}

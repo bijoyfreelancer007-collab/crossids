@@ -1,0 +1,13 @@
+dir,fpr,model,mean,min,max
+cic2017_to_cse2018,0.001,lightgbm,0.025,0.023,0.027
+cic2017_to_cse2018,0.001,random_forest,0.011,0.005,0.02
+cic2017_to_cse2018,0.001,xgboost,0.024,0.023,0.025
+cic2017_to_cse2018,0.01,lightgbm,0.139,0.136,0.144
+cic2017_to_cse2018,0.01,random_forest,0.19,0.124,0.285
+cic2017_to_cse2018,0.01,xgboost,0.108,0.057,0.142
+cse2018_to_cic2017,0.001,lightgbm,0.015,0.0,0.096
+cse2018_to_cic2017,0.001,random_forest,0.222,0.164,0.339
+cse2018_to_cic2017,0.001,xgboost,0.002,0.0,0.004
+cse2018_to_cic2017,0.01,lightgbm,0.482,0.314,0.62
+cse2018_to_cic2017,0.01,random_forest,0.33,0.245,0.47
+cse2018_to_cic2017,0.01,xgboost,0.496,0.335,0.691

@@ -8,19 +8,22 @@ flows of that same dataset. CrossIDS measures how much of that survives on traff
 *different* dataset, why it fails, what simple fixes recover, and how the open-ruleset
 signature engines Suricata and Snort 3 compare on the same traffic.
 
-## Main results (3 seeds, mean)
+## Main results
 
-| Setting | Best model | MCC |
-|---|---|---|
-| Within CIC-IDS2017 (70/30) | LightGBM / XGBoost | 0.9998 |
-| Within CSE-CIC-IDS2018 (70/30) | Random forest | 0.9993 |
-| Train CSE-CIC-IDS2018, test CIC-IDS2017 | LightGBM | 0.69 |
-| Train CIC-IDS2017, test CSE-CIC-IDS2018 | LightGBM | 0.25 |
+| Setting | MCC (three tree ensembles) |
+|---|---|
+| Within CIC-IDS2017 / CSE-CIC-IDS2018 (connection-disjoint split, natural prevalence, 5 seeds) | 0.9990-0.9998 |
+| Train CSE-CIC-IDS2018, test CIC-IDS2017 (10 seeds) | 0.49-0.61 |
+| Train CIC-IDS2017, test CSE-CIC-IDS2018 (10 seeds) | 0.11-0.22 |
+| Into or out of CIC-UNSW-NB15 | at most 0.24 |
+| Source + 1,000 random target labels | about 0.98 |
+| Source + 1,000 labels from earlier target days | 0.18-0.52 lower than random labels |
 
-The same attack label is almost perfectly separable between the two datasets (domain-
-classifier AUC 0.999-1.0 for every label pair, `crossids.shift`); part of the shift comes
-from extractor and TCP-stack artefacts (e.g. CWR/ECE flag counts, KS = 1.0 on benign
-traffic). `crossids.mitigate` tests which label-free fixes recover detection.
+Threshold-free metrics separate the two CIC directions: 2018 -> 2017 is mainly
+miscalibration (ROC-AUC 0.98), whereas in 2017 -> 2018 the two dominant attack classes are
+ranked below benign traffic. Label-free corrections (KS selection, alignment, importance
+weighting, BBSE, self-training) do not help; class-matched label draws show that the
+loss from earlier-day labels is missing attack classes, not drift.
 
 ## What is in this repository
 
@@ -46,6 +49,12 @@ Raw datasets, PCAPs, Parquet files and models are **not** included (see Data).
 | Cross-dataset ML | `41` | `crossds` | Table: cross-dataset MCC, per-label rates |
 | Dataset shift | `42` | `shift` | KS per feature, domain-classifier AUC |
 | Mitigation | `43` | `mitigate` | MCC gain of each fix over the all-feature model |
+| Robustness | `44` | `robust` | 10 seeds, threshold re-tuning, label budgets, target-only, time-ordered labels |
+| Shift corrections | `45` | `adapt` | KS selection, z-score, importance weighting, BBSE |
+| 77-feature control | `46` | `robust --features-like` | CIC pair on the features shared with CIC-UNSW-NB15 |
+| Signature map review | `47` | `draft_signature_map`, `match_alerts` | Reviewed signature-to-family map, engine re-match |
+| Follow-up controls | `48` | `within`, `followup` | Within-dataset re-score, several temporal cuts with class-matched labels, self-training |
+| Third dataset | `50` | `prepare_cic_unsw` | CIC-UNSW-NB15 within and cross |
 
 See [`docs/REPRODUCE.md`](docs/REPRODUCE.md) for exact commands, run times and which
 output file feeds which table or figure.
@@ -80,6 +89,7 @@ Download them from the official sources and cite them as they require:
 | CIC-IDS2017 and CSE-CIC-IDS2018, improved labels | https://intrusion-detection.distrinet-research.be/CNS2022/Datasets/ | Liu, Engelen, Lynar, Essam, Joosen (CNS 2022); Engelen, Rimmer, Joosen (2021) |
 | CIC-IDS2017 PCAPs | https://www.unb.ca/cic/datasets/ids-2017.html | Sharafaldin, Lashkari, Ghorbani (ICISSP 2018) |
 | CSE-CIC-IDS2018 | https://www.unb.ca/cic/datasets/ids-2018.html | Sharafaldin, Lashkari, Ghorbani (ICISSP 2018) |
+| CIC-UNSW-NB15 | https://www.unb.ca/cic/datasets/cic-unsw-nb15.html | Mohammadian, Lashkari, Ghorbani (PST 2024); Moustafa, Slay (MilCIS 2015) |
 
 The datasets keep their own terms; this repository's licence covers only the code and
 the derived tables and figures.

@@ -1,0 +1,28 @@
+{
+ "order": [
+  "wednesday-14-02-2018",
+  "thursday-15-02-2018",
+  "friday-16-02-2018",
+  "tuesday-20-02-2018",
+  "wednesday-21-02-2018",
+  "friday-23-02-2018",
+  "thursday-22-02-2018",
+  "wednesday-28-02-2018",
+  "thursday-01-03-2018",
+  "friday-02-03-2018"
+ ],
+ "early_label_days": [
+  "wednesday-14-02-2018",
+  "thursday-15-02-2018",
+  "friday-16-02-2018",
+  "tuesday-20-02-2018",
+  "wednesday-21-02-2018"
+ ],
+ "late_test_days": [
+  "friday-23-02-2018",
+  "thursday-22-02-2018",
+  "wednesday-28-02-2018",
+  "thursday-01-03-2018",
+  "friday-02-03-2018"
+ ]
+}

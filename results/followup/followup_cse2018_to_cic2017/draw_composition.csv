@@ -1,0 +1,198 @@
+seed,draw,Label,n
+1,rand,BENIGN,753
+1,rand,DoS Hulk,72
+1,rand,Portscan,67
+1,rand,DDoS,48
+1,rand,Infiltration - Portscan,43
+1,rand,DoS GoldenEye,6
+1,rand,DoS Slowloris,5
+1,rand,SSH-Patator,4
+1,rand,FTP-Patator,2
+1,c1,BENIGN,1000
+1,cm1,BENIGN,1000
+1,c3,BENIGN,830
+1,c3,DoS Hulk,156
+1,c3,DoS Slowloris,5
+1,c3,DoS GoldenEye,5
+1,c3,FTP-Patator,2
+1,c3,SSH-Patator,1
+1,c3,DoS Slowhttptest,1
+1,cm3,BENIGN,830
+1,cm3,DoS Hulk,156
+1,cm3,DoS Slowloris,5
+1,cm3,DoS GoldenEye,5
+1,cm3,FTP-Patator,2
+1,cm3,DoS Slowhttptest,1
+1,cm3,SSH-Patator,1
+1,c4,BENIGN,828
+1,c4,DoS Hulk,120
+1,c4,Infiltration - Portscan,43
+1,c4,DoS GoldenEye,3
+1,c4,FTP-Patator,2
+1,c4,DoS Slowloris,2
+1,c4,SSH-Patator,1
+1,c4,DoS Slowhttptest,1
+1,cm4,BENIGN,828
+1,cm4,DoS Hulk,120
+1,cm4,Infiltration - Portscan,43
+1,cm4,DoS GoldenEye,3
+1,cm4,FTP-Patator,2
+1,cm4,DoS Slowloris,2
+1,cm4,DoS Slowhttptest,1
+1,cm4,SSH-Patator,1
+2,rand,BENIGN,736
+2,rand,DoS Hulk,89
+2,rand,Portscan,86
+2,rand,DDoS,48
+2,rand,Infiltration - Portscan,30
+2,rand,DoS GoldenEye,5
+2,rand,SSH-Patator,3
+2,rand,FTP-Patator,2
+2,rand,DoS Slowloris,1
+2,c1,BENIGN,1000
+2,cm1,BENIGN,1000
+2,c3,BENIGN,834
+2,c3,DoS Hulk,155
+2,c3,DoS GoldenEye,7
+2,c3,DoS Slowloris,2
+2,c3,FTP-Patator,2
+2,cm3,BENIGN,834
+2,cm3,DoS Hulk,155
+2,cm3,DoS GoldenEye,7
+2,cm3,FTP-Patator,2
+2,cm3,DoS Slowloris,2
+2,c4,BENIGN,843
+2,c4,DoS Hulk,106
+2,c4,Infiltration - Portscan,37
+2,c4,DoS GoldenEye,6
+2,c4,SSH-Patator,3
+2,c4,FTP-Patator,2
+2,c4,DoS Slowhttptest,2
+2,c4,DoS Slowloris,1
+2,cm4,BENIGN,843
+2,cm4,DoS Hulk,106
+2,cm4,Infiltration - Portscan,37
+2,cm4,DoS GoldenEye,6
+2,cm4,SSH-Patator,3
+2,cm4,DoS Slowhttptest,2
+2,cm4,FTP-Patator,2
+2,cm4,DoS Slowloris,1
+3,rand,BENIGN,748
+3,rand,DoS Hulk,85
+3,rand,Portscan,80
+3,rand,DDoS,46
+3,rand,Infiltration - Portscan,30
+3,rand,SSH-Patator,4
+3,rand,DoS Slowhttptest,2
+3,rand,DoS Slowloris,2
+3,rand,DoS GoldenEye,2
+3,rand,FTP-Patator,1
+3,c1,BENIGN,1000
+3,cm1,BENIGN,1000
+3,c3,BENIGN,817
+3,c3,DoS Hulk,162
+3,c3,DoS GoldenEye,11
+3,c3,DoS Slowloris,4
+3,c3,DoS Slowhttptest,3
+3,c3,SSH-Patator,2
+3,c3,FTP-Patator,1
+3,cm3,BENIGN,817
+3,cm3,DoS Hulk,162
+3,cm3,DoS GoldenEye,11
+3,cm3,DoS Slowloris,4
+3,cm3,DoS Slowhttptest,3
+3,cm3,SSH-Patator,2
+3,cm3,FTP-Patator,1
+3,c4,BENIGN,820
+3,c4,DoS Hulk,123
+3,c4,Infiltration - Portscan,43
+3,c4,DoS GoldenEye,7
+3,c4,DoS Slowloris,4
+3,c4,SSH-Patator,2
+3,c4,DoS Slowhttptest,1
+3,cm4,BENIGN,820
+3,cm4,DoS Hulk,123
+3,cm4,Infiltration - Portscan,43
+3,cm4,DoS GoldenEye,7
+3,cm4,DoS Slowloris,4
+3,cm4,SSH-Patator,2
+3,cm4,DoS Slowhttptest,1
+4,rand,BENIGN,744
+4,rand,Portscan,88
+4,rand,DoS Hulk,80
+4,rand,DDoS,50
+4,rand,Infiltration - Portscan,28
+4,rand,DoS Slowhttptest,3
+4,rand,FTP-Patator,3
+4,rand,DoS GoldenEye,2
+4,rand,SSH-Patator,1
+4,rand,DoS Slowloris,1
+4,c1,BENIGN,1000
+4,cm1,BENIGN,1000
+4,c3,BENIGN,852
+4,c3,DoS Hulk,125
+4,c3,FTP-Patator,8
+4,c3,DoS GoldenEye,7
+4,c3,DoS Slowloris,6
+4,c3,SSH-Patator,2
+4,cm3,BENIGN,852
+4,cm3,DoS Hulk,125
+4,cm3,FTP-Patator,8
+4,cm3,DoS GoldenEye,7
+4,cm3,DoS Slowloris,6
+4,cm3,SSH-Patator,2
+4,c4,BENIGN,789
+4,c4,DoS Hulk,124
+4,c4,Infiltration - Portscan,63
+4,c4,DoS GoldenEye,9
+4,c4,DoS Slowloris,7
+4,c4,DoS Slowhttptest,3
+4,c4,FTP-Patator,3
+4,c4,SSH-Patator,2
+4,cm4,BENIGN,789
+4,cm4,DoS Hulk,124
+4,cm4,Infiltration - Portscan,63
+4,cm4,DoS GoldenEye,9
+4,cm4,DoS Slowloris,7
+4,cm4,DoS Slowhttptest,3
+4,cm4,FTP-Patator,3
+4,cm4,SSH-Patator,2
+5,rand,BENIGN,732
+5,rand,DoS Hulk,92
+5,rand,Portscan,68
+5,rand,DDoS,59
+5,rand,Infiltration - Portscan,35
+5,rand,DoS GoldenEye,5
+5,rand,DoS Slowloris,4
+5,rand,SSH-Patator,3
+5,rand,FTP-Patator,2
+5,c1,BENIGN,1000
+5,cm1,BENIGN,1000
+5,c3,BENIGN,840
+5,c3,DoS Hulk,147
+5,c3,DoS GoldenEye,5
+5,c3,DoS Slowloris,4
+5,c3,DoS Slowhttptest,2
+5,c3,SSH-Patator,2
+5,cm3,BENIGN,840
+5,cm3,DoS Hulk,147
+5,cm3,DoS GoldenEye,5
+5,cm3,DoS Slowloris,4
+5,cm3,DoS Slowhttptest,2
+5,cm3,SSH-Patator,2
+5,c4,BENIGN,821
+5,c4,DoS Hulk,103
+5,c4,Infiltration - Portscan,55
+5,c4,DoS GoldenEye,9
+5,c4,DoS Slowloris,4
+5,c4,SSH-Patator,4
+5,c4,FTP-Patator,3
+5,c4,DoS Slowhttptest,1
+5,cm4,BENIGN,821
+5,cm4,DoS Hulk,103
+5,cm4,Infiltration - Portscan,55
+5,cm4,DoS GoldenEye,9
+5,cm4,DoS Slowloris,4
+5,cm4,SSH-Patator,4
+5,cm4,FTP-Patator,3
+5,cm4,DoS Slowhttptest,1

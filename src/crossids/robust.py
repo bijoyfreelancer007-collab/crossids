@@ -201,6 +201,10 @@ def main() -> None:
     ap.add_argument("--test-frac", type=float, default=1.0)
     ap.add_argument("--boot", type=int, default=200, help="flow-level bootstrap replicates per run")
     ap.add_argument("--common-features", action="store_true")
+    ap.add_argument("--features-like", type=Path, nargs="+", default=[],
+                    help="also keep only features that these dataset folders have (e.g. the 77 shared with CIC-UNSW-NB15)")
+    ap.add_argument("--conditions", nargs="+", default=None,
+                    help="run only these trained conditions (e.g. source fewshot_1000); default: all")
     ap.add_argument("--summary-only", action="store_true")
     ap.add_argument("--fresh", action="store_true")
     ap.add_argument("--jobs", type=int, default=-1)
@@ -216,6 +220,8 @@ def main() -> None:
     feats = feature_names(sdir)
     if args.common_features:
         feats = common_features(feats, [tdir])
+    if args.features_like:
+        feats = common_features(feats, list(args.features_like))
     cache_cfg = {"train": args.train, "test": args.test, "pool_frac": args.pool_frac, "pool_cap": args.pool_cap,
                  "test_frac": args.test_frac, "features": feats}
     run_cfg = {**cache_cfg, "models": args.models, "benign_cap": args.benign_cap, "attack_cap": args.attack_cap,
@@ -248,6 +254,8 @@ def main() -> None:
         out = ["source", "no_cwr_ece", f"fewshot_{nmax}", f"target_{nmax}", f"fewshot_t{tn_}", f"target_t{tn_}"]
         if seed in args.curve_seeds:
             out += [f"{k}_{n}" for n in sorted(args.curve) if n != nmax for k in ("fewshot", "target")]
+        if args.conditions:
+            out = [c for c in out if c in args.conditions]
         return out
 
     todo = [(s, c) for s in args.seeds for c in plan(s) if not (runs / f"{c}_seed{s}.parquet").exists()]

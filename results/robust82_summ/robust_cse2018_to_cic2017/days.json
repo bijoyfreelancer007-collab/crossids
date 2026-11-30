@@ -1,0 +1,18 @@
+{
+ "order": [
+  "monday",
+  "tuesday",
+  "wednesday",
+  "thursday",
+  "friday"
+ ],
+ "early_label_days": [
+  "monday",
+  "tuesday",
+  "wednesday"
+ ],
+ "late_test_days": [
+  "thursday",
+  "friday"
+ ]
+}

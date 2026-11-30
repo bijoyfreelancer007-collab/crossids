@@ -1,0 +1,26 @@
+Label,available,sampled
+BENIGN,59353486,845554
+Botnet Ares,142921,99674
+Botnet Ares - Attempted,262,0
+DDoS-HOIC,1082293,99826
+DDoS-LOIC-HTTP,289328,99659
+DDoS-LOIC-UDP,2527,1676
+DDoS-LOIC-UDP - Attempted,251,0
+DoS GoldenEye,22560,15795
+DoS GoldenEye - Attempted,4301,0
+DoS Hulk,1803160,99820
+DoS Hulk - Attempted,86,0
+DoS Slowloris,8490,6022
+DoS Slowloris - Attempted,2280,0
+FTP-BruteForce - Attempted,298874,0
+Infiltration - Communication Victim Attacker,204,168
+Infiltration - Dropbox Download,85,40
+Infiltration - Dropbox Download - Attempted,28,0
+Infiltration - NMAP Portscan,89374,10331
+SSH-BruteForce,94197,65999
+Web Attack - Brute Force,131,83
+Web Attack - Brute Force - Attempted,137,0
+Web Attack - SQL,39,29
+Web Attack - SQL - Attempted,14,0
+Web Attack - XSS,113,73
+Web Attack - XSS - Attempted,4,0

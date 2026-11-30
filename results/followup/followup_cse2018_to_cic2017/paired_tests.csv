@@ -1,0 +1,177 @@
+comparison,meaning,eval_days,metric,model,n_pairs,mean_diff,wilcoxon_p,a_better_in
+selftrain - source,self-training vs source only,all,mcc,lightgbm,5,0.00613,0.125,4
+selftrain - source,self-training vs source only,all,mcc,random_forest,5,-0.0348,0.0625,0
+selftrain - source,self-training vs source only,all,mcc,xgboost,5,0.05567,0.0625,5
+selftrain - source,self-training vs source only,all,mcc,pooled,15,0.009,0.4212,9
+selftrain - source,self-training vs source only,all,roc_auc,lightgbm,5,-0.02601,0.0625,0
+selftrain - source,self-training vs source only,all,roc_auc,random_forest,5,0.01329,0.125,4
+selftrain - source,self-training vs source only,all,roc_auc,xgboost,5,-0.01271,0.0625,0
+selftrain - source,self-training vs source only,all,roc_auc,pooled,15,-0.00847,0.18762,4
+fewshot_c1 - fewshot_cm1,time: early-day labels vs same class mix from all days,late_c1,mcc,lightgbm,5,-0.00341,0.4375,2
+fewshot_c1 - fewshot_cm1,time: early-day labels vs same class mix from all days,late_c1,mcc,random_forest,5,0.00654,0.4375,4
+fewshot_c1 - fewshot_cm1,time: early-day labels vs same class mix from all days,late_c1,mcc,xgboost,5,0.00292,1.0,2
+fewshot_c1 - fewshot_cm1,time: early-day labels vs same class mix from all days,late_c1,mcc,pooled,15,0.00202,0.71973,8
+fewshot_c1 - fewshot_cm1,time: early-day labels vs same class mix from all days,late_c1,roc_auc,lightgbm,5,0.00026,0.625,4
+fewshot_c1 - fewshot_cm1,time: early-day labels vs same class mix from all days,late_c1,roc_auc,random_forest,5,-0.00304,0.0625,0
+fewshot_c1 - fewshot_cm1,time: early-day labels vs same class mix from all days,late_c1,roc_auc,xgboost,5,0.00093,0.8125,3
+fewshot_c1 - fewshot_cm1,time: early-day labels vs same class mix from all days,late_c1,roc_auc,pooled,15,-0.00062,0.80396,7
+fewshot_cm1 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c1,mcc,lightgbm,5,-0.51887,0.0625,0
+fewshot_cm1 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c1,mcc,random_forest,5,-0.52047,0.0625,0
+fewshot_cm1 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c1,mcc,xgboost,5,-0.53156,0.0625,0
+fewshot_cm1 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c1,mcc,pooled,15,-0.52363,6e-05,0
+fewshot_cm1 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c1,roc_auc,lightgbm,5,-0.0147,0.0625,0
+fewshot_cm1 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c1,roc_auc,random_forest,5,-0.00887,0.0625,0
+fewshot_cm1 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c1,roc_auc,xgboost,5,-0.01201,0.0625,0
+fewshot_cm1 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c1,roc_auc,pooled,15,-0.01186,6e-05,0
+fewshot_c1 - fewshot_rand,early-day labels vs random labels,late_c1,mcc,lightgbm,5,-0.52228,0.0625,0
+fewshot_c1 - fewshot_rand,early-day labels vs random labels,late_c1,mcc,random_forest,5,-0.51393,0.0625,0
+fewshot_c1 - fewshot_rand,early-day labels vs random labels,late_c1,mcc,xgboost,5,-0.52864,0.0625,0
+fewshot_c1 - fewshot_rand,early-day labels vs random labels,late_c1,mcc,pooled,15,-0.52162,6e-05,0
+fewshot_c1 - fewshot_rand,early-day labels vs random labels,late_c1,roc_auc,lightgbm,5,-0.01444,0.0625,0
+fewshot_c1 - fewshot_rand,early-day labels vs random labels,late_c1,roc_auc,random_forest,5,-0.01191,0.0625,0
+fewshot_c1 - fewshot_rand,early-day labels vs random labels,late_c1,roc_auc,xgboost,5,-0.01108,0.0625,0
+fewshot_c1 - fewshot_rand,early-day labels vs random labels,late_c1,roc_auc,pooled,15,-0.01248,6e-05,0
+fewshot_c1 - source,early-day labels vs none,late_c1,mcc,lightgbm,5,-0.14555,0.125,1
+fewshot_c1 - source,early-day labels vs none,late_c1,mcc,random_forest,5,-0.04902,0.3125,2
+fewshot_c1 - source,early-day labels vs none,late_c1,mcc,xgboost,5,-0.15075,0.0625,0
+fewshot_c1 - source,early-day labels vs none,late_c1,mcc,pooled,15,-0.11511,0.00201,3
+fewshot_c1 - source,early-day labels vs none,late_c1,roc_auc,lightgbm,5,0.00378,0.1875,4
+fewshot_c1 - source,early-day labels vs none,late_c1,roc_auc,random_forest,5,0.03713,0.0625,5
+fewshot_c1 - source,early-day labels vs none,late_c1,roc_auc,xgboost,5,0.00329,0.0625,5
+fewshot_c1 - source,early-day labels vs none,late_c1,roc_auc,pooled,15,0.01473,0.00018,14
+fewshot_c1 - source_thr_c1,retraining vs threshold re-tuning (early labels),late_c1,mcc,lightgbm,5,-0.14555,0.125,1
+fewshot_c1 - source_thr_c1,retraining vs threshold re-tuning (early labels),late_c1,mcc,random_forest,5,-0.04902,0.3125,2
+fewshot_c1 - source_thr_c1,retraining vs threshold re-tuning (early labels),late_c1,mcc,xgboost,5,-0.15075,0.0625,0
+fewshot_c1 - source_thr_c1,retraining vs threshold re-tuning (early labels),late_c1,mcc,pooled,15,-0.11511,0.00201,3
+fewshot_c1 - source_thr_c1,retraining vs threshold re-tuning (early labels),late_c1,roc_auc,lightgbm,5,0.00378,0.1875,4
+fewshot_c1 - source_thr_c1,retraining vs threshold re-tuning (early labels),late_c1,roc_auc,random_forest,5,0.03713,0.0625,5
+fewshot_c1 - source_thr_c1,retraining vs threshold re-tuning (early labels),late_c1,roc_auc,xgboost,5,0.00329,0.0625,5
+fewshot_c1 - source_thr_c1,retraining vs threshold re-tuning (early labels),late_c1,roc_auc,pooled,15,0.01473,0.00018,14
+fewshot_c1 - target_c1,source data on top of early-day labels,late_c1,mcc,lightgbm,5,0.46125,0.0625,5
+fewshot_c1 - target_c1,source data on top of early-day labels,late_c1,mcc,random_forest,5,0.4746,0.0625,5
+fewshot_c1 - target_c1,source data on top of early-day labels,late_c1,mcc,xgboost,5,0.45441,0.0625,5
+fewshot_c1 - target_c1,source data on top of early-day labels,late_c1,mcc,pooled,15,0.46342,6e-05,15
+fewshot_c1 - target_c1,source data on top of early-day labels,late_c1,roc_auc,lightgbm,5,0.48499,0.0625,5
+fewshot_c1 - target_c1,source data on top of early-day labels,late_c1,roc_auc,random_forest,5,0.48776,0.0625,5
+fewshot_c1 - target_c1,source data on top of early-day labels,late_c1,roc_auc,xgboost,5,0.48844,0.0625,5
+fewshot_c1 - target_c1,source data on top of early-day labels,late_c1,roc_auc,pooled,15,0.48706,6e-05,15
+selftrain - source,self-training vs source only,late_c1,mcc,lightgbm,5,0.00488,0.125,4
+selftrain - source,self-training vs source only,late_c1,mcc,random_forest,5,-0.03672,0.0625,0
+selftrain - source,self-training vs source only,late_c1,mcc,xgboost,5,0.05488,0.0625,5
+selftrain - source,self-training vs source only,late_c1,mcc,pooled,15,0.00768,0.45428,9
+selftrain - source,self-training vs source only,late_c1,roc_auc,lightgbm,5,-0.02504,0.0625,0
+selftrain - source,self-training vs source only,late_c1,roc_auc,random_forest,5,0.01316,0.125,4
+selftrain - source,self-training vs source only,late_c1,roc_auc,xgboost,5,-0.01228,0.0625,0
+selftrain - source,self-training vs source only,late_c1,roc_auc,pooled,15,-0.00805,0.20776,4
+fewshot_c3 - fewshot_cm3,time: early-day labels vs same class mix from all days,late_c3,mcc,lightgbm,5,-0.00835,1.0,3
+fewshot_c3 - fewshot_cm3,time: early-day labels vs same class mix from all days,late_c3,mcc,random_forest,5,-0.01405,0.125,1
+fewshot_c3 - fewshot_cm3,time: early-day labels vs same class mix from all days,late_c3,mcc,xgboost,5,-0.02427,0.3125,1
+fewshot_c3 - fewshot_cm3,time: early-day labels vs same class mix from all days,late_c3,mcc,pooled,15,-0.01556,0.13538,5
+fewshot_c3 - fewshot_cm3,time: early-day labels vs same class mix from all days,late_c3,roc_auc,lightgbm,5,-0.00052,0.8125,3
+fewshot_c3 - fewshot_cm3,time: early-day labels vs same class mix from all days,late_c3,roc_auc,random_forest,5,-0.00026,1.0,3
+fewshot_c3 - fewshot_cm3,time: early-day labels vs same class mix from all days,late_c3,roc_auc,xgboost,5,-0.00026,0.625,2
+fewshot_c3 - fewshot_cm3,time: early-day labels vs same class mix from all days,late_c3,roc_auc,pooled,15,-0.00034,0.4212,8
+fewshot_cm3 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c3,mcc,lightgbm,5,-0.20781,0.0625,0
+fewshot_cm3 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c3,mcc,random_forest,5,-0.20009,0.0625,0
+fewshot_cm3 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c3,mcc,xgboost,5,-0.23961,0.0625,0
+fewshot_cm3 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c3,mcc,pooled,15,-0.21584,6e-05,0
+fewshot_cm3 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c3,roc_auc,lightgbm,5,-0.00427,0.0625,0
+fewshot_cm3 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c3,roc_auc,random_forest,5,-0.00305,0.0625,0
+fewshot_cm3 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c3,roc_auc,xgboost,5,-0.00357,0.0625,0
+fewshot_cm3 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c3,roc_auc,pooled,15,-0.00363,6e-05,0
+fewshot_c3 - fewshot_rand,early-day labels vs random labels,late_c3,mcc,lightgbm,5,-0.21616,0.0625,0
+fewshot_c3 - fewshot_rand,early-day labels vs random labels,late_c3,mcc,random_forest,5,-0.21413,0.0625,0
+fewshot_c3 - fewshot_rand,early-day labels vs random labels,late_c3,mcc,xgboost,5,-0.26388,0.0625,0
+fewshot_c3 - fewshot_rand,early-day labels vs random labels,late_c3,mcc,pooled,15,-0.23139,6e-05,0
+fewshot_c3 - fewshot_rand,early-day labels vs random labels,late_c3,roc_auc,lightgbm,5,-0.00479,0.0625,0
+fewshot_c3 - fewshot_rand,early-day labels vs random labels,late_c3,roc_auc,random_forest,5,-0.00331,0.0625,0
+fewshot_c3 - fewshot_rand,early-day labels vs random labels,late_c3,roc_auc,xgboost,5,-0.00383,0.0625,0
+fewshot_c3 - fewshot_rand,early-day labels vs random labels,late_c3,roc_auc,pooled,15,-0.00398,6e-05,0
+fewshot_c3 - source,early-day labels vs none,late_c3,mcc,lightgbm,5,0.20101,0.0625,5
+fewshot_c3 - source,early-day labels vs none,late_c3,mcc,random_forest,5,0.11838,0.0625,5
+fewshot_c3 - source,early-day labels vs none,late_c3,mcc,xgboost,5,0.16756,0.0625,5
+fewshot_c3 - source,early-day labels vs none,late_c3,mcc,pooled,15,0.16232,6e-05,15
+fewshot_c3 - source,early-day labels vs none,late_c3,roc_auc,lightgbm,5,0.0141,0.0625,5
+fewshot_c3 - source,early-day labels vs none,late_c3,roc_auc,random_forest,5,0.03091,0.0625,5
+fewshot_c3 - source,early-day labels vs none,late_c3,roc_auc,xgboost,5,0.01056,0.0625,5
+fewshot_c3 - source,early-day labels vs none,late_c3,roc_auc,pooled,15,0.01852,6e-05,15
+fewshot_c3 - source_thr_c3,retraining vs threshold re-tuning (early labels),late_c3,mcc,lightgbm,5,0.21138,0.0625,5
+fewshot_c3 - source_thr_c3,retraining vs threshold re-tuning (early labels),late_c3,mcc,random_forest,5,0.01343,0.8125,2
+fewshot_c3 - source_thr_c3,retraining vs threshold re-tuning (early labels),late_c3,mcc,xgboost,5,-0.01426,1.0,2
+fewshot_c3 - source_thr_c3,retraining vs threshold re-tuning (early labels),late_c3,mcc,pooled,15,0.07018,0.05536,9
+fewshot_c3 - source_thr_c3,retraining vs threshold re-tuning (early labels),late_c3,roc_auc,lightgbm,5,0.0141,0.0625,5
+fewshot_c3 - source_thr_c3,retraining vs threshold re-tuning (early labels),late_c3,roc_auc,random_forest,5,0.03091,0.0625,5
+fewshot_c3 - source_thr_c3,retraining vs threshold re-tuning (early labels),late_c3,roc_auc,xgboost,5,0.01056,0.0625,5
+fewshot_c3 - source_thr_c3,retraining vs threshold re-tuning (early labels),late_c3,roc_auc,pooled,15,0.01852,6e-05,15
+fewshot_c3 - target_c3,source data on top of early-day labels,late_c3,mcc,lightgbm,5,0.32856,0.0625,5
+fewshot_c3 - target_c3,source data on top of early-day labels,late_c3,mcc,random_forest,5,0.31684,0.0625,5
+fewshot_c3 - target_c3,source data on top of early-day labels,late_c3,mcc,xgboost,5,0.26725,0.0625,5
+fewshot_c3 - target_c3,source data on top of early-day labels,late_c3,mcc,pooled,15,0.30422,6e-05,15
+fewshot_c3 - target_c3,source data on top of early-day labels,late_c3,roc_auc,lightgbm,5,0.11513,0.0625,5
+fewshot_c3 - target_c3,source data on top of early-day labels,late_c3,roc_auc,random_forest,5,0.23442,0.0625,5
+fewshot_c3 - target_c3,source data on top of early-day labels,late_c3,roc_auc,xgboost,5,0.07705,0.0625,5
+fewshot_c3 - target_c3,source data on top of early-day labels,late_c3,roc_auc,pooled,15,0.1422,6e-05,15
+selftrain - source,self-training vs source only,late_c3,mcc,lightgbm,5,-0.00534,0.625,4
+selftrain - source,self-training vs source only,late_c3,mcc,random_forest,5,-0.05214,0.0625,0
+selftrain - source,self-training vs source only,late_c3,mcc,xgboost,5,0.04099,0.0625,5
+selftrain - source,self-training vs source only,late_c3,mcc,pooled,15,-0.0055,0.89038,9
+selftrain - source,self-training vs source only,late_c3,roc_auc,lightgbm,5,-0.03617,0.0625,0
+selftrain - source,self-training vs source only,late_c3,roc_auc,random_forest,5,0.01651,0.0625,5
+selftrain - source,self-training vs source only,late_c3,roc_auc,xgboost,5,-0.01816,0.0625,0
+selftrain - source,self-training vs source only,late_c3,roc_auc,pooled,15,-0.01261,0.05536,5
+fewshot_c4 - fewshot_cm4,time: early-day labels vs same class mix from all days,late_c4,mcc,lightgbm,5,0.00172,0.8125,3
+fewshot_c4 - fewshot_cm4,time: early-day labels vs same class mix from all days,late_c4,mcc,random_forest,5,0.00851,0.8125,2
+fewshot_c4 - fewshot_cm4,time: early-day labels vs same class mix from all days,late_c4,mcc,xgboost,5,0.02026,0.625,1
+fewshot_c4 - fewshot_cm4,time: early-day labels vs same class mix from all days,late_c4,mcc,pooled,15,0.01017,0.93408,6
+fewshot_c4 - fewshot_cm4,time: early-day labels vs same class mix from all days,late_c4,roc_auc,lightgbm,5,-0.00226,0.0625,0
+fewshot_c4 - fewshot_cm4,time: early-day labels vs same class mix from all days,late_c4,roc_auc,random_forest,5,-0.00036,0.3125,2
+fewshot_c4 - fewshot_cm4,time: early-day labels vs same class mix from all days,late_c4,roc_auc,xgboost,5,-0.00194,0.0625,0
+fewshot_c4 - fewshot_cm4,time: early-day labels vs same class mix from all days,late_c4,roc_auc,pooled,15,-0.00152,0.00031,2
+fewshot_cm4 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c4,mcc,lightgbm,5,-0.28212,0.0625,0
+fewshot_cm4 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c4,mcc,random_forest,5,-0.12062,0.0625,0
+fewshot_cm4 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c4,mcc,xgboost,5,-0.32115,0.0625,0
+fewshot_cm4 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c4,mcc,pooled,15,-0.2413,6e-05,0
+fewshot_cm4 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c4,roc_auc,lightgbm,5,-0.00424,0.0625,0
+fewshot_cm4 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c4,roc_auc,random_forest,5,-0.00067,0.0625,0
+fewshot_cm4 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c4,roc_auc,xgboost,5,-0.00409,0.0625,0
+fewshot_cm4 - fewshot_rand,class coverage: early-day class mix vs random labels,late_c4,roc_auc,pooled,15,-0.003,6e-05,0
+fewshot_c4 - fewshot_rand,early-day labels vs random labels,late_c4,mcc,lightgbm,5,-0.2804,0.0625,0
+fewshot_c4 - fewshot_rand,early-day labels vs random labels,late_c4,mcc,random_forest,5,-0.11211,0.0625,0
+fewshot_c4 - fewshot_rand,early-day labels vs random labels,late_c4,mcc,xgboost,5,-0.30089,0.0625,0
+fewshot_c4 - fewshot_rand,early-day labels vs random labels,late_c4,mcc,pooled,15,-0.23113,6e-05,0
+fewshot_c4 - fewshot_rand,early-day labels vs random labels,late_c4,roc_auc,lightgbm,5,-0.0065,0.0625,0
+fewshot_c4 - fewshot_rand,early-day labels vs random labels,late_c4,roc_auc,random_forest,5,-0.00103,0.0625,0
+fewshot_c4 - fewshot_rand,early-day labels vs random labels,late_c4,roc_auc,xgboost,5,-0.00603,0.0625,0
+fewshot_c4 - fewshot_rand,early-day labels vs random labels,late_c4,roc_auc,pooled,15,-0.00452,6e-05,0
+fewshot_c4 - source,early-day labels vs none,late_c4,mcc,lightgbm,5,0.28188,0.0625,5
+fewshot_c4 - source,early-day labels vs none,late_c4,mcc,random_forest,5,0.21521,0.0625,5
+fewshot_c4 - source,early-day labels vs none,late_c4,mcc,xgboost,5,0.21757,0.0625,5
+fewshot_c4 - source,early-day labels vs none,late_c4,mcc,pooled,15,0.23822,6e-05,15
+fewshot_c4 - source,early-day labels vs none,late_c4,roc_auc,lightgbm,5,0.01602,0.0625,5
+fewshot_c4 - source,early-day labels vs none,late_c4,roc_auc,random_forest,5,0.01619,0.0625,5
+fewshot_c4 - source,early-day labels vs none,late_c4,roc_auc,xgboost,5,0.00987,0.0625,5
+fewshot_c4 - source,early-day labels vs none,late_c4,roc_auc,pooled,15,0.01403,6e-05,15
+fewshot_c4 - source_thr_c4,retraining vs threshold re-tuning (early labels),late_c4,mcc,lightgbm,5,0.21763,0.125,4
+fewshot_c4 - source_thr_c4,retraining vs threshold re-tuning (early labels),late_c4,mcc,random_forest,5,0.01297,0.8125,2
+fewshot_c4 - source_thr_c4,retraining vs threshold re-tuning (early labels),late_c4,mcc,xgboost,5,-0.00281,1.0,3
+fewshot_c4 - source_thr_c4,retraining vs threshold re-tuning (early labels),late_c4,mcc,pooled,15,0.07593,0.13538,9
+fewshot_c4 - source_thr_c4,retraining vs threshold re-tuning (early labels),late_c4,roc_auc,lightgbm,5,0.01602,0.0625,5
+fewshot_c4 - source_thr_c4,retraining vs threshold re-tuning (early labels),late_c4,roc_auc,random_forest,5,0.01619,0.0625,5
+fewshot_c4 - source_thr_c4,retraining vs threshold re-tuning (early labels),late_c4,roc_auc,xgboost,5,0.00987,0.0625,5
+fewshot_c4 - source_thr_c4,retraining vs threshold re-tuning (early labels),late_c4,roc_auc,pooled,15,0.01403,6e-05,15
+fewshot_c4 - target_c4,source data on top of early-day labels,late_c4,mcc,lightgbm,5,-0.26629,0.0625,0
+fewshot_c4 - target_c4,source data on top of early-day labels,late_c4,mcc,random_forest,5,-0.10294,0.0625,0
+fewshot_c4 - target_c4,source data on top of early-day labels,late_c4,mcc,xgboost,5,-0.2416,0.0625,0
+fewshot_c4 - target_c4,source data on top of early-day labels,late_c4,mcc,pooled,15,-0.20361,6e-05,0
+fewshot_c4 - target_c4,source data on top of early-day labels,late_c4,roc_auc,lightgbm,5,-0.00611,0.0625,0
+fewshot_c4 - target_c4,source data on top of early-day labels,late_c4,roc_auc,random_forest,5,0.00037,0.4375,3
+fewshot_c4 - target_c4,source data on top of early-day labels,late_c4,roc_auc,xgboost,5,-0.00493,0.0625,0
+fewshot_c4 - target_c4,source data on top of early-day labels,late_c4,roc_auc,pooled,15,-0.00356,0.00537,3
+selftrain - source,self-training vs source only,late_c4,mcc,lightgbm,5,0.00419,0.0625,5
+selftrain - source,self-training vs source only,late_c4,mcc,random_forest,5,-0.03831,0.125,1
+selftrain - source,self-training vs source only,late_c4,mcc,xgboost,5,0.00137,1.0,2
+selftrain - source,self-training vs source only,late_c4,mcc,pooled,15,-0.01092,0.33026,8
+selftrain - source,self-training vs source only,late_c4,roc_auc,lightgbm,5,-0.04724,0.0625,0
+selftrain - source,self-training vs source only,late_c4,roc_auc,random_forest,5,0.0073,0.0625,5
+selftrain - source,self-training vs source only,late_c4,roc_auc,xgboost,5,-0.02462,0.0625,0
+selftrain - source,self-training vs source only,late_c4,roc_auc,pooled,15,-0.02152,0.00836,5
